@@ -1,5 +1,5 @@
 {
-	"version": "13.09.00.5777412",
+	"version": "13.10.00.5893614",
 	"characters": [
 		{
 			"description":
@@ -107,7 +107,7 @@
 							"pt-BR": "EQUIPE um <whitebold>Wingman</> destrutível. DISPARE para lançar. <debuffred>Persegue</> o primeiro inimigo que vê, <debuffred>causando Concussão</> no impacto. Use o DISPARO ALTERNATIVO para que o <whitebold>Wingman</> plante ou desarme em um Ponto de Spike direcionado.\r\n\r\nDepois, transforma-se em um <whitebold>Glóbulo</>.",
 							"ru-RU": "Выбирает уничтожаемого <whitebold>Бегуна</>. Нажмите кнопку ОГОНЬ, чтобы послать его вперед. <debuffred>Преследует</> первого увиденного врага и <debuffred>оглушает</> его при столкновении. Нажмите кнопку АЛЬТ. ОГОНЬ, чтобы <whitebold>Бегун</> установил или обезвредил Spike на выбранной точке.\r\n\r\nПревращается в <whitebold>протосферу</>.",
 							"th-TH": "ติดตั้ง <whitebold>Wingman</> ที่ทำลายได้ กดยิงเพื่อปล่อยออกไปข้างหน้า <debuffred>ไล่ล่า</>ศัตรูคนแรกที่เห็น และมอบสถานะ<debuffred>กระทบกระเทือน</>เมื่อเข้าถึงตัว กดโหมดยิงเสริมเพื่อสั่งให้ <whitebold>Wingman</> วางหรือปลดชนวน Spike ในไซต์วางระเบิดเป้าหมาย\r\n\r\nเปลี่ยนไปเป็น<whitebold>ก้อนกลม</>",
-							"tr-TR": "Yok edilebilir bir <whitebold>Kankuş</> KUŞAN. İleri göndermek için ATEŞ ET. Gördüğü ilk düşmanı <debuffred>takip eder</> ve çarptığında <debuffred>sersemletir</>. Hedeflenen bir bölgede <whitebold>Kankuş</> ile Spike kurmak veya imha etmek için ALT. ATIŞ kullan.\r\n\r\n<whitebold>Küre</> haline geri döner.",
+							"tr-TR": "Yok edilebilir bir <whitebold>Kankuş</> KUŞAN. İleri göndermek için ATEŞ ET. Gördüğü ilk düşmanı <debuffred>kovalar</> ve çarptığında <debuffred>sersemletir</>. Hedeflenen bir bölgede <whitebold>Kankuş</> ile Spike kurmak veya imha etmek için ALT. ATIŞ kullan.\r\n\r\n<whitebold>Küre</> haline geri döner.",
 							"vi-VN": "TRANG BỊ một <whitebold>Wingman</> có thể bị phá hủy. BẮN để phóng nó ra trước. <debuffred>Đuổi theo</> kẻ địch đầu tiên nhìn thấy, <debuffred>làm choáng</> khi va chạm. BẮN PHỤ để <whitebold>Wingman</> đặt hoặc gỡ tại khu vực đặt Spike chỉ định.\r\n\r\nTiêu biến thành một <whitebold>Tiểu Thể</>.",
 							"zh-CN": "【装备】可被摧毁的宠物<whitebold>皮蛋</>。按【射击】将其放出。皮蛋会<debuffred>追击</>看到的首名敌人，并在碰撞时造成<debuffred>震荡</>。按【辅助射击】派<whitebold>皮蛋</>前往指定的爆能器部署区，部署或拆除爆能器。\r\n\r\n技能失效后，皮蛋将变回<whitebold>球体</>。",
 							"zh-TW": "「裝備」一隻可被摧毀的<whitebold>鳥人</>。點擊「攻擊」，即可向前放出。<debuffred>追蹤</>發現的第一位敵人，碰撞時<debuffred>造成暈眩</>。使用「輔助攻擊」指派<whitebold>鳥人</>在指定的據點安裝或拆除輻能核心。\r\n\r\n變回<whitebold>球體</>。"
@@ -148,7 +148,7 @@
 						"localizedByCulture":
 						{
 							"ar-AE": "تجهّز بالمخلوقة <whitebold>ديزي</> القابلة للتدمير. أطلق لرميها. تطلق بلازما على الأعداء ضمن خط الرؤية وتتسبب في <debuffred>إعمائهم</>.\r\n\r\nتعود إلى <whitebold>كريّة</>.",
-							"de-DE": "RÜSTE einen zerstörbaren <whitebold>Dizzy</> AUS. FEUERE, um ihn zu werfen. Feuert Plasma auf Gegner in Sichtweite und <debuffred>blendet</> sie.\r\n\r\nVerwandelt sich in eine <whitebold>Kugel</> zurück.",
+							"de-DE": "RÜSTE eine zerstörbare <whitebold>Dizzy</> AUS. FEUERE, um sie zu werfen. Feuert Plasma auf Gegner in Sichtweite und <debuffred>blendet</> sie.\r\n\r\nVerwandelt sich in eine <whitebold>Kugel</> zurück.",
 							"en-US": "EQUIP a destructible <whitebold>Dizzy</>. FIRE to throw. Fires plasma at enemies in line of sight, <debuffred>blinding</> them.\r\n\r\nReverts to a <whitebold>Globule</>.",
 							"es-ES": "EQUIPA una <whitebold>Dizzy</> destructible. DISPARA para lanzarla. Dispara plasma a los enemigos en su campo de visión y los <debuffred>ciega</>.\r\n\r\nVuelve a ser un <whitebold>glóbulo</>.",
 							"es-MX": "EQUIPA un <whitebold>Vértigo</> destructible. DISPARA para lanzarlo. Dispara plasma a los enemigos en su línea de visión y los <debuffred>ciega</>.\r\n\r\nVuelve a su forma de <whitebold>Glóbulo</>.",
@@ -256,7 +256,7 @@
 						"localizedByCulture":
 						{
 							"ar-AE": "تجهّز بالمخلوقة <whitebold>ثراش</> القابلة للتدمير. أطلق للتحكم بها. أطلق مجددًا للانقضاض والانفجار، مما يتسبب في <debuffred>احتجاز</> جميع اللاعبين. أطلق أثناء الانقضاض للتفجير مبكرًا.\r\n\r\nتعود إلى <whitebold>كريّة</> مرة واحدة فقط.",
-							"de-DE": "RÜSTE einen zerstörbaren <whitebold>Thrash</> AUS. FEUERE, um die Kontrolle zu übernehmen. FEUERE erneut, um nach vorne zu springen, zu explodieren und alle Spieler zu <debuffred>hindern</>. FEUERE beim Springen, um die Explosion vorzeitig auszulösen.\r\n\r\nVerwandelt sich nur einmal in eine <whitebold>Kugel</> zurück.",
+							"de-DE": "RÜSTE eine zerstörbare <whitebold>Thrash</> AUS. FEUERE, um die Kontrolle zu übernehmen. FEUERE erneut, um nach vorne zu springen, zu explodieren und alle Spieler zu <debuffred>hindern</>. FEUERE beim Springen, um die Explosion vorzeitig auszulösen.\r\n\r\nVerwandelt sich nur einmal in eine <whitebold>Kugel</> zurück.",
 							"en-US": "EQUIP a destructible <whitebold>Thrash</>. FIRE to take control. FIRE again to lunge and explode, <debuffred>detaining</> all players. FIRE while lunging to explode early.\r\n\r\nReverts to a <whitebold>Globule</> only once.",
 							"es-ES": "EQUIPA una <whitebold>Thrash</> destructible. DISPARA para controlarla. DISPARA de nuevo para que se lance y explote, lo que <debuffred>detiene</> a todos los jugadores. DISPARA mientras se lanza para que explote antes.\r\n\r\nVuelve a ser un <whitebold>glóbulo</> solo una vez.",
 							"es-MX": "EQUIPA una <whitebold>Paliza</> destructible. DISPARA para tomar el control. DISPARA de nuevo para arremeter y detonar, lo que <debuffred>detiene</> a todos los jugadores. DISPARA mientras arremetes para explotarla antes.\r\n\r\nVuelve a su forma de <whitebold>Glóbulo</> solo una vez.",
@@ -432,7 +432,7 @@
 							"ko-KR": "<whitebold>포박</>을 장착합니다. 발사하면 던집니다. 재사용 시 지면에 일찍 떨어집니다. 지면에 닿으면 적의 <debuffred>청력을 약화</>시키고 <debuffred>부패</>시키며 <debuffred>속박</>합니다.",
 							"pl-PL": "WYPOSAŻ <whitebold>Przejęcie</>. STRZEL, by rzucić. AKTYWUJ PONOWNIE, aby spadło wcześniej. Po wylądowaniu <debuffred>ogłusz</>, <debuffred>nałóż rozpad</> i <debuffred>uwięź</> wrogów.",
 							"pt-BR": "EQUIPE <whitebold>Clausura</>. DISPARE para lançar. REATIVE para fazer cair antes. Ao aterrissar, <debuffred>ensurdece</>, <debuffred>deteriora</> e <debuffred>prende</> os inimigos.",
-							"ru-RU": "Выбирает <whitebold>Захват</>. Нажмите кнопку ОГОНЬ для броска. Нажмите кнопку умения снова, чтобы уронить сферу раньше. При приземлении <debuffred>лишает слуха</>, накладывает <debuffred>порчу</> и <debuffred>удерживает</> врагов.",
+							"ru-RU": "Выбирает <whitebold>Захват</>. Нажмите кнопку ОГОНЬ для броска. Нажмите кнопку умения снова, чтобы уронить сферу раньше. При приземлении <debuffred>лишает слуха</> и <debuffred>удерживает</> врагов, а также накладывает <debuffred>порчу</>.",
 							"th-TH": "ติดตั้ง <whitebold>Seize</> กดยิงเพื่อขว้าง กดใช้งานอีกครั้งเพื่อปล่อยก่อนกำหนด เมื่อตกถึงพื้น จะมอบสถานะ<debuffred>จำกัดการได้ยิน</> <debuffred>เสื่อมสลาย</> และ<debuffred>ตรึง</>แก่ศัตรู",
 							"tr-TR": "<whitebold>Mıhla</>'yı KUŞAN. Fırlatmak için ATEŞ ET. Erkenden bırakmak için TEKRAR ETKİNLEŞTİR. Yere indiğinde rakipleri <debuffred>sağırlaştırır</>, onlara <debuffred>çürüme</> uygular ve onları <debuffred>bağlar</>.",
 							"vi-VN": "TRANG BỊ <whitebold>Bẫy Ác Mộng</>. BẮN để ném. TÁI KÍCH HOẠT để thả sớm. Khi tiếp đất, <debuffred>vô hiệu hóa thính giác</>, <debuffred>phân rã</> và <debuffred>giữ chân</> kẻ địch.",
@@ -482,7 +482,7 @@
 							"fr-FR": "ÉQUIPEZ-vous d'un <whitebold>Hanteur</> destructible. TIREZ pour le lancer. RÉACTIVEZ pour le faire tomber prématurément. À l'atterrissage, le <whitebold>Hanteur</> <debuffred>marque</> et <debuffred>révèle</> les ennemis à portée et dans son champ de vision.",
 							"id-ID": "EQUIP <whitebold>Haunt</> yang bisa dihancurkan. Tekan FIRE untuk melempar. AKTIFKAN ULANG untuk menjatuhkannya lebih awal. Saat mendarat, <debuffred>menandai</> dan <debuffred>mengungkap</> musuh di dalam jangkauan dan garis pandang.",
 							"it-IT": "EQUIPAGGIA un <whitebold>Tormento</> distruttibile. Usa il FUOCO per lanciarlo. RIATTIVA per farlo cadere in anticipo. All'impatto, <debuffred>MARCHIA</> e <debuffred>RIVELA</> i nemici a portata e nel campo visivo.",
-							"ja-JP": "破壊可能な<whitebold>ホウント</>を構える。「発射」で投げる。「再発動」で早めに落下する。着弾すると、範囲内の敵と視界に入った敵を<debuffred>マーク</>して<debuffred>露見</>状態にする。",
+							"ja-JP": "破壊可能な<whitebold>ホウント</>を構える。「発射」で投げる。「再発動」で早めに落下する。着弾すると、範囲内の敵と視界に入った敵を<debuffred>マーク</>して<debuffred>露見状態</>にする。",
 							"ko-KR": "파괴 가능한 <whitebold>귀체</>를 장착합니다. 발사하면 던집니다. 재사용 시 지면에 일찍 떨어집니다. 지면에 닿으면 범위 내 시야에 들어온 적을 <debuffred>표시</>하고 <debuffred>위치를 드러냅니다</>.",
 							"pl-PL": "WYPOSAŻ możliwego do zniszczenia <whitebold>Prześladowcę</>. STRZEL, by rzucić. AKTYWUJ PONOWNIE, aby spadł wcześniej. Po wylądowaniu <debuffred>oznacza</> i <debuffred>ujawnia</> wrogów w zasięgu i polu widzenia.",
 							"pt-BR": "EQUIPE um <whitebold>Assombrar</> destrutível. DISPARE para lançar. REATIVE para fazer cair antes. Ao aterrissar, <debuffred>marca</> e <debuffred>revela</> inimigos no alcance e na linha de visão.",
@@ -542,7 +542,7 @@
 							"pt-BR": "EQUIPE um <whitebold>Espreitador</> destrutível. DISPARE para lançar. SEGURE O DISPARO para guiar em direção à sua retícula. <debuffred>Persegue</> o primeiro inimigo ou <whitebold>rastros sinistros</> que vê, causando <debuffred>Visão Turva</> no impacto.",
 							"ru-RU": "Выбирает уничтожаемого <whitebold>Хищника</>. Нажмите кнопку ОГОНЬ, чтобы послать его вперед. Удерживайте кнопку ОГОНЬ, чтобы он двигался в направлении вашего прицела. Хищник <debuffred>преследует</> первого увиденного противника или идет по первому увиденному <whitebold>следу ужаса</>, <debuffred>ограничивая обзор</> при столкновении.",
 							"th-TH": "ติดตั้ง <whitebold>Prowler</> ที่ทำลายได้ กดยิงเพื่อปล่อยออกไปข้างหน้า กดยิงค้างไว้เพื่อควบคุมทิศทางตามตำแหน่งเป้าเล็งของคุณ <debuffred>ไล่ล่า</>ศัตรูคนแรกหรือ <whitebold>Terror Trail</> ที่เห็น และมอบสถานะ<debuffred>จำกัดการมองเห็น</>เมื่อเข้าถึงตัว",
-							"tr-TR": "Yok edilebilir bir <whitebold>Ecel</> KUŞAN. İleri göndermek için ATEŞ ET. Nişangâhının baktığı tarafa doğru yönlendirmek için ATEŞ ET'i BASILI TUT. Gördüğü ilk düşmanı veya <whitebold>Dehşet İzi</>'ni <debuffred>takip eder</> ve çarptığında <debuffred>görüş kısıtlar</>.",
+							"tr-TR": "Yok edilebilir bir <whitebold>Ecel</> KUŞAN. İleri göndermek için ATEŞ ET. Nişangâhının baktığı tarafa doğru yönlendirmek için ATEŞ DÜĞMESİNİ BASILI TUT. Gördüğü ilk düşmanı veya <whitebold>Dehşet İzi</>'ni <debuffred>kovalar</> ve çarptığında <debuffred>görüş kısıtlar</>.",
 							"vi-VN": "TRANG BỊ một <whitebold>Dạ Quỷ</> có thể bị phá hủy. BẮN để phóng nó ra trước. GIỮ BẮN để điều khiển hướng di chuyển theo tâm ngắm của bạn. <debuffred>Đuổi theo</> kẻ địch hoặc <whitebold>Dấu Vết Kinh Hoàng</> đầu tiên mà nó nhìn thấy, <debuffred>hạn chế tầm nhìn</> của địch khi va chạm.",
 							"zh-CN": "【装备】可被摧毁的<whitebold>黯兽</>。按【射击】将其放出。【按住射击】可使其朝你准星的方向移动。黯兽会<debuffred>追击</>看到的首名敌人或追踪<whitebold>魇迹</>，并在碰撞时造成<debuffred>视野收缩</>。 ",
 							"zh-TW": "「裝備」一隻可被摧毀的<whitebold>潛行夢魔</>。點擊「攻擊」，即可向前放出。長按「攻擊」依照十字準星的方向轉彎。<debuffred>追蹤</>目擊的第一位敵人或<whitebold>恐懼軌跡</>，命中時對其施加<debuffred>限制視野</>效果。"
@@ -594,9 +594,9 @@
 							"ko-KR": "<whitebold>황혼</>을 장착합니다. 발사하면 전방으로 파동을 보내 적의 <debuffred>청력을 약화</>시키고 <debuffred>부패</>시키며 <debuffred>표시</>합니다.",
 							"pl-PL": "WYPOSAŻ <whitebold>Zmrok</>. STRZEL, by posłać falę, która <debuffred>ogłusza</>, <debuffred>nakłada rozpad</> i <debuffred>oznacza</> wrogów.",
 							"pt-BR": "EQUIPE <whitebold>Véu da Noite</>. DISPARE para enviar uma onda que <debuffred>ensurdece</>, <debuffred>deteriora</> e <debuffred>marca</> os inimigos.",
-							"ru-RU": "Выбирает <whitebold>Тьму</>. Нажмите кнопку ОГОНЬ, чтобы выпустить волну, которая <debuffred>лишает слуха</>, накладывает <debuffred>порчу</> и <debuffred>помечает</> врагов.",
+							"ru-RU": "Выбирает <whitebold>Тьму</>. Нажмите кнопку ОГОНЬ, чтобы выпустить волну, которая <debuffred>лишает слуха</> и <debuffred>помечает</> врагов, а также накладывает <debuffred>порчу</>.",
 							"th-TH": "ติดตั้ง <whitebold>Nightfall</> ยิงเพื่อปล่อยคลื่นไปข้างหน้า ซึ่งจะมอบสถานะ<debuffred>จำกัดการได้ยิน</> <debuffred>เสื่อมสลาย</> และ<debuffred>ทำเครื่องหมาย</>แก่ศัตรู",
-							"tr-TR": "<whitebold>Gece Karanlığı</>'nı KUŞAN. Düşmanları <debuffred>sağırlaştıran</>, onlara <debuffred>çürüme</> uygulayan ve onları <debuffred>işaretleyen</> bir dalga göndermek için ATEŞ ET.",
+							"tr-TR": "<whitebold>Gece Karanlığı</>'nı KUŞAN. Düşmanları <debuffred>sağırlaştıran</>, onlara <debuffred>çürüme</> uygulayan ve onları <debuffred>işaretleyen</> bir dalgayı ileri göndermek için ATEŞ ET.",
 							"vi-VN": "TRANG BỊ <whitebold>Bóng Đêm Bao Trùm</>. BẮN để phóng ra một làn sóng về phía trước, giúp <debuffred>vô hiệu hóa thính giác</>, <debuffred>phân rã</> và <debuffred>đánh dấu</> kẻ địch.",
 							"zh-CN": "【装备】<whitebold>夜临</>。按【射击】向前释放一道能量波，<debuffred>标记</>敌人，并对其施加<debuffred>致聋</>和<debuffred>腐坏</>效果。",
 							"zh-TW": "「裝備」<whitebold>夜幕降臨</>。點擊「攻擊」向前釋放一道湧浪，會<debuffred>致聾</>、<debuffred>侵蝕</>並<debuffred>標記</>敵人。"
@@ -815,7 +815,7 @@
 							"pt-BR": "EQUIPE <whitebold>Falha Tectônica</>. SEGURE O DISPARO para aumentar a distância. SOLTE para detonar uma zona que causa <debuffred>Concussão</> a todos os jogadores.",
 							"ru-RU": "Выбирает <whitebold>Трещину</>. Удерживайте кнопку ОГОНЬ, чтобы увеличить расстояние. Отпустите кнопку, чтобы устроить взрыв, который <debuffred>оглушает</> всех игроков в зоне поражения.",
 							"th-TH": "ติดตั้ง <whitebold>Fault Line</> กดยิงค้างไว้เพื่อเพิ่มระยะ ปล่อยเพื่อระเบิดพื้นที่ที่จะมอบสถานะ<debuffred>กระทบกระเทือน</>แก่ผู้เล่นทุกคน",
-							"tr-TR": "<whitebold>Fay Hattı</>'nı KUŞAN. Mesafeyi arttırmak için ATEŞ ET'i BASILI TUT. Tüm oyuncuları <debuffred>sersemleten</> bir alan patlatmak için SERBEST BIRAK.",
+							"tr-TR": "<whitebold>Fay Hattı</>'nı KUŞAN. Mesafeyi arttırmak için ATEŞ DÜĞMESİNİ BASILI TUT. Tüm oyuncuları <debuffred>sersemleten</> bir alan patlatmak için SERBEST BIRAK.",
 							"vi-VN": "TRANG BỊ <whitebold>Địa Chấn</>. GIỮ BẮN để tăng khoảng cách. THẢ RA để kích nổ một khu vực <debuffred>làm choáng</> tất cả người chơi.",
 							"zh-CN": "【装备】<whitebold>山崩地陷</>。【按住射击】可增加射程。【松开】可引爆一片区域，使范围内的所有玩家受到<debuffred>震荡</>。",
 							"zh-TW": "「裝備」<whitebold>震動斷層</>。長按「攻擊」以增加距離。放開以引爆一個區域，<debuffred>暈眩</>所有玩家。"
@@ -923,7 +923,7 @@
 							"pt-BR": "EQUIPE <whitebold>Onda Trovejante</>. DISPARE para lançar uma onda que causa <debuffred>Concussão</> e <debuffred>lança ao ar</> todos os jogadores.",
 							"ru-RU": "Выбирает <whitebold>Раскат грома</>. Нажмите кнопку ОГОНЬ, чтобы выпустить волну, которая <debuffred>оглушает</> и <debuffred>подбрасывает</> всех игроков.",
 							"th-TH": "ติดตั้ง <whitebold>Rolling Thunder</> ยิงเพื่อปล่อยคลื่นไปข้างหน้า ซึ่งจะมอบสถานะ<debuffred>กระทบกระเทือน</>และ<debuffred>กระแทกให้ลอยขึ้น</>แก่ผู้เล่นทุกคน",
-							"tr-TR": "<whitebold>Zelzele</>'yi KUŞAN. Tüm oyuncuları <debuffred>sersemleten</> ve <debuffred>havaya savuran</> bir dalga göndermek için ATEŞ ET.",
+							"tr-TR": "<whitebold>Zelzele</>'yi KUŞAN. Tüm oyuncuları <debuffred>sersemleten</> ve <debuffred>havaya savuran</> bir dalgayı ileri göndermek için ATEŞ ET.",
 							"vi-VN": "TRANG BỊ <whitebold>Đại Địa Chấn</>. BẮN để phóng về phía trước một làn sóng <debuffred>làm choáng</> và <debuffred>hất tung</> tất cả người chơi.",
 							"zh-CN": "【装备】<whitebold>惊雷卷地</>。按【射击】向前释放一道地震波，<debuffred>击飞</>和<debuffred>震荡</>范围内的所有玩家。",
 							"zh-TW": "「裝備」<whitebold>撼地轟雷</>。點擊「攻擊」向前釋放一道湧浪，使所有玩家<debuffred>暈眩</>且<debuffred>擊飛</>他們。"
@@ -1075,7 +1075,7 @@
 						"localizedByCulture":
 						{
 							"ar-AE": "تجهّز بقدرة <whitebold>شبكة الحاجز</>. أطلق لرميها. عند الهبوط، تنشئ علامات قابلة للتدمير يتم تدعيمها بعد فترة قصيرة. تشكل هذه العلامات حواجز تعيق حركة اللاعبين.",
-							"de-DE": "RÜSTE <whitebold>Gitterbarriere</> AUS. FEUERE, um sie zu werfen. Erzeuge bei der Landung zerstörbare Markierungen, die sich nach einer Verzögerung verstärken. Die Markierungen bilden Barrieren, die die Bewegung von Spielern blockieren.",
+							"de-DE": "RÜSTE <whitebold>Gitterbarriere</> AUS. FEUERE, um sie zu werfen. Erzeugt bei der Landung zerstörbare Markierungen, die sich nach einer Verzögerung verstärken. Die Markierungen bilden Barrieren, die die Bewegung von Spielern blockieren.",
 							"en-US": "EQUIP <whitebold>Barrier Mesh</>. FIRE to throw. On landing, create destructible markers that fortify after a delay. These markers form barriers that block player movement.",
 							"es-ES": "EQUIPA <whitebold>Malla barrera</>. DISPARA para lanzarla. Al aterrizar, crea indicadores que se pueden destruir y se fortifican tras un breve periodo de tiempo. Estos indicadores forman barreras que bloquean el movimiento de los jugadores.",
 							"es-MX": "EQUIPA <whitebold>Malla Protectora</>. DISPARA para lanzar. Al aterrizar, crea marcadores destructibles que se fortifican tras un breve lapso. Estos marcadores forman barreras que bloquean el movimiento de los jugadores.",
@@ -1463,7 +1463,7 @@
 							"fr-FR": "ÉQUIPEZ-vous d'un <whitebold>Drone furtif</> destructible. TIREZ pour prendre le contrôle. TIREZ de nouveau pour <debuffred>révéler</> et <debuffred>neutraliser</> les ennemis à portée et dans la ligne de mire.",
 							"id-ID": "EQUIP <whitebold>Stealth Drone</> yang bisa dihancurkan. Tekan FIRE untuk mengambil kendali. Tekan FIRE lagi untuk <debuffred>mengungkap</> dan <debuffred>menekan</> musuh di sekitar yang ada dalam jangkauan dan garis pandang.",
 							"it-IT": "EQUIPAGGIA un <whitebold>Drone invisibile</> distruttibile. Usa il FUOCO per assumerne il controllo. Usa di nuovo il FUOCO per <debuffred>RIVELARE</> e <debuffred>SOPPRIMERE</> i nemici vicini a portata e nel campo visivo.",
-							"ja-JP": "破壊可能な<whitebold>ステルスドローン</>を構える。「発射」で操作する。もう一度「発射」で範囲内の敵と視界に入った敵を<debuffred>露見</>と<debuffred>抑制</>状態にする。",
+							"ja-JP": "破壊可能な<whitebold>ステルスドローン</>を構える。「発射」で操作する。もう一度「発射」で範囲内の敵と視界に入った敵を<debuffred>露見</>と<debuffred>抑制状態</>にする。",
 							"ko-KR": "파괴 가능한 <whitebold>잠입 드론</>을 장착합니다. 발사하면 조종합니다. 다시 발사하면 범위 내 시야에 들어온 주변 적의 <debuffred>위치를 드러내고</> <debuffred>제압</>합니다.",
 							"pl-PL": "WYPOSAŻ możliwego do zniszczenia <whitebold>Skrytodrona</>. STRZEL, by przejąć kontrolę. STRZEL ponownie, by <debuffred>ujawnić</> i <debuffred>stłumić</> pobliskich wrogów w zasięgu i polu widzenia.",
 							"pt-BR": "EQUIPE um <whitebold>Drone Furtivo</> destrutível. DISPARE para assumir o controle. DISPARE novamente para <debuffred>revelar</> e <debuffred>suprimir</> inimigos no alcance e na linha de visão.",
@@ -1688,7 +1688,7 @@
 							"pt-BR": "EQUIPE um <whitebold>Bumba</> destrutível. DISPARE para lançar. <debuffred>Persegue</> o primeiro inimigo que vê, explodindo e causando <debuffred>dano</> aos inimigos no impacto.",
 							"ru-RU": "Выбирает уничтожаемый <whitebold>Бомботрон</>. Нажмите кнопку ОГОНЬ, чтобы выпустить его. <debuffred>Преследует</> первого увиденного врага, взрывается и наносит <debuffred>урон</> врагам при столкновении.",
 							"th-TH": "ติดตั้ง <whitebold>Boom Bot</> ที่ทำลายได้ กดยิงเพื่อปล่อยออกไปข้างหน้า <debuffred>ไล่ล่า</>ศัตรูคนแรกที่เห็น จากนั้นจะระเบิดและสร้าง<debuffred>ความเสียหาย</>แก่ศัตรูเมื่อเข้าถึงตัว",
-							"tr-TR": "Yok edilebilir bir <whitebold>Bombot</> KUŞAN. İleri göndermek için ATEŞ ET. Gördüğü ilk düşmanı <debuffred>takip eder</> ve çarptığında patlayarak düşmanlara <debuffred>hasar</> verir.",
+							"tr-TR": "Yok edilebilir bir <whitebold>Bombot</> KUŞAN. İleri göndermek için ATEŞ ET. Gördüğü ilk düşmanı <debuffred>kovalar</> ve çarptığında patlayarak düşmanlara <debuffred>hasar</> verir.",
 							"vi-VN": "TRANG BỊ một <whitebold>Robot Bộc Phá</> có thể bị phá hủy. BẮN để phóng nó ra trước. <debuffred>Đuổi theo</> kẻ địch đầu tiên nhìn thấy, phát nổ và gây <debuffred>sát thương</> lên kẻ địch khi va chạm.",
 							"zh-CN": "【装备】可被摧毁的<whitebold>花车巡游</>。按【射击】将其放出。<debuffred>追击</>看到的首名敌人，并在碰撞时爆炸，对敌人造成<debuffred>伤害</>。",
 							"zh-TW": "「裝備」一個可被摧毀的<whitebold>爆破機器人</>。點擊「攻擊」，即可向前放出。<debuffred>追蹤</>發現的第一位敵人，碰撞時爆炸並對敵人造成<debuffred>傷害</>。"
@@ -2228,7 +2228,7 @@
 							"fr-FR": "ÉQUIPEZ-vous d'un <whitebold>POINT/zéro</> destructible. TIREZ pour le lancer. Il émet des pulsations sur toute surface, <debuffred>neutralisant</> les ennemis à portée.",
 							"id-ID": "EQUIP <whitebold>ZERO/point</> yang bisa dihancurkan. Tekan FIRE untuk melempar. Berdenyut saat mengenai permukaan apa pun, <debuffred>menekan</> musuh di dalam jangkauan.",
 							"it-IT": "EQUIPAGGIA uno <whitebold>ZERO//point</> distruttibile. Usa il FUOCO per lanciarlo. Quando si conficca in una superficie, emette impulsi, <debuffred>SOPPRIMENDO</> i nemici a portata.",
-							"ja-JP": "破壊可能な<whitebold>ゼロ/ポイント</>を構える。「発射」で投げる。何らかの表面に触れるとパルスを放ち、範囲内の敵を<debuffred>抑制</>状態にする。",
+							"ja-JP": "破壊可能な<whitebold>ゼロ/ポイント</>を構える。「発射」で投げる。何らかの表面に触れるとパルスを放ち、範囲内の敵を<debuffred>抑制状態</>にする。",
 							"ko-KR": "파괴 가능한 <whitebold>제로/포인트</>를 장착합니다. 발사하면 던집니다. 표면에 닿으면 파동을 내보내 범위 내의 적을 <debuffred>제압</>합니다.",
 							"pl-PL": "WYPOSAŻ możliwy do zniszczenia <whitebold>punkt/ZERO</>. STRZEL, by rzucić. Pulsuje na każdej powierzchni, <debuffred>tłumiąc</> wrogów w zasięgu.",
 							"pt-BR": "EQUIPE um <whitebold>PONTO/zero</> destrutível. DISPARE para lançar. Pulsa em qualquer superfície, <debuffred>suprimindo</> inimigos dentro do alcance.",
@@ -2278,14 +2278,14 @@
 							"de-DE": "Du erhältst SOFORT <teal>überladen</> und sendest wiederholt einen Impuls aus, der Gegner in Reichweite <debuffred>unterdrückt</>.\r\n\r\n<teal>Überladen</> gewährt <teal>Kampf-Stim</>. Wenn KAY/O <debuffred>tödlichen Schaden</> erleidet, geht er zu Boden und kann restabilisiert werden.",
 							"en-US": "INSTANTLY gain <teal>overloaded</> and repeatedly send out a pulse that <debuffred>suppresses</> enemies within range.\r\n\r\n<teal>Overloaded</> grants <teal>combat stim</>. Upon taking <debuffred>lethal damage</>, KAY/O is downed and can be re-stabilized.",
 							"es-ES": "Otorga <teal>sobrecarga</> AL INSTANTE y emite repetidamente un pulso que <debuffred>suprime</> a los enemigos al alcance.\r\n\r\n<teal>Sobrecarga</> otorga un <teal>estimulante de combate</>. Al recibir <debuffred>daño letal</>, KAY/O queda abatido y se le puede reestabilizar.",
-							"es-MX": "Obtén una <teal>sobrecarga</> AL INSTANTE y emite pulsos continuos que <debuffred>suprimen</> a los enemigos dentro del alcance.\r\n\r\n<teal>Sobrecarga</> otorga <teal>potenciador de combate</>. Al recibir <debuffred>daño letal</>, KAY/O cae derribado y sus aliados pueden volver a estabilizarlo.",
+							"es-MX": "Obtén una <teal>sobrecarga</> AL INSTANTE y emite pulsos continuos que <debuffred>suprimen</> a los enemigos dentro del alcance.\r\n\r\n<teal>Sobrecarga</> otorga un <teal>potenciador de combate</>. Al recibir <debuffred>daño letal</>, KAY/O cae derribado y sus aliados pueden volver a estabilizarlo.",
 							"fr-FR": "La compétence atteint INSTANTANÉMENT l'état de <teal>surcharge</> et émet à plusieurs reprises une impulsion qui <debuffred>neutralise</> les ennemis à portée.\r\n\r\n<teal>Surchargé</> octroie un effet de <teal>stimulant de combat</>. Lorsqu'il subit des <debuffred>dégâts mortels</>, KAY/O est mis à terre et peut être réanimé.",
 							"id-ID": "SEKETIKA mendapatkan <teal>overloaded</> dan berulang kali memancarkan gelombang yang <debuffred>menekan</> musuh di dalam jangkauan.\r\n\r\nStatus <teal>overloaded</> memberikan <teal>combat stim</>. Saat menerima <debuffred>damage mematikan</>, KAY/O akan tumbang dan bisa distabilkan kembali.",
 							"it-IT": "Ottieni IMMEDIATAMENTE <teal>sovraccarico</> ed emetti ripetutamente un impulso che <debuffred>SOPPRIME</> i nemici a portata.\r\n\r\n<teal>Sovraccarico</> fornisce un effetto <teal>ENERGIZZANTE</>. Quando subisce <debuffred>danni letali</>, KAY/O viene atterrato e può essere rianimato.",
-							"ja-JP": "<teal>オーバーロード</>状態になり、範囲内の敵を<debuffred>抑制</>状態にするパルスを繰り返し放つ。\r\n\r\n<teal>オーバーロード</>状態では、<teal>バトルスティム</>を獲得する。<debuffred>致命的なダメージ</>を受けると、KAY/Oがダウン状態になる。ダウン状態は、再安定化によって復活可能。",
+							"ja-JP": "<teal>オーバーロード状態</>になり、範囲内の敵を<debuffred>抑制状態</>にするパルスを繰り返し放つ。\r\n\r\n<teal>オーバーロード状態</>では、<teal>バトルスティム</>を獲得する。<debuffred>致命的なダメージ</>を受けると、KAY/Oがダウン状態になる。ダウン状態は、再安定化によって復活可能。",
 							"ko-KR": "즉시 <teal>과충전</> 상태가 되고, 범위 내 적을 <debuffred>제압</>하는 파동을 반복해서 내보냅니다.\r\n\r\n<teal>과충전</>된 동안 <teal>전투 자극제</> 효과를 얻습니다. <debuffred>치명적인 피해</>를 입으면 케이/오가 쓰러지지만, 다시 안정화할 수 있습니다.",
 							"pl-PL": "NATYCHMIAST zyskaj <teal>przeciążenie</> i wielokrotnie wyślij impuls, który <debuffred>tłumi</> wrogów w zasięgu.\r\n\r\n<teal>Przeciążenie</> zapewnia <teal>stymulant bitewny</>. Po otrzymaniu <debuffred>śmiertelnych obrażeń</> KAY/O zostaje powalony i może zostać ustabilizowany.",
-							"pt-BR": "Receba INSTANTANEAMENTE <teal>Sobrecarga</> e emite pulsos repetidos que <debuffred>suprimem</> inimigos no alcance.\r\n\r\n<teal>Sobrecarga</> concede <teal>Estimulante de Combate</>. Ao sofrer <debuffred>dano letal</>, KAY/O é derrubado e pode ser reestabilizado.",
+							"pt-BR": "Receba <teal>Sobrecarga</> INSTANTANEAMENTE e emita pulsos repetidos que <debuffred>suprimem</> inimigos no alcance.\r\n\r\n<teal>Sobrecarga</> concede <teal>Estimulante de Combate</>. Ao sofrer <debuffred>dano letal</>, KAY/O é derrubado e pode ser reestabilizado.",
 							"ru-RU": "Мгновенно <teal>заряжается</> и создает несколько импульсов, которые <debuffred>подавляют</> врагов в зоне действия.\r\n\r\nВ состоянии <teal>заряженности</> получает <teal>боевой стимулятор</>. При получении <debuffred>смертельного урона</> KAY/O переходит в режим ожидания и может быть снова стабилизирован.",
 							"th-TH": "ได้รับสถานะ<teal>โอเวอร์โหลด</>ทันที และปล่อยคลื่นพลังเป็นระยะ ๆ เพื่อ<debuffred>ยับยั้งพลัง</>ศัตรูที่อยู่ในระยะ\r\n\r\nสถานะ<teal>โอเวอร์โหลด</>จะมอบ <teal>Combat Stim</> เมื่อได้รับ<debuffred>ความเสียหายถึงตาย</> KAY/O จะล้มลงและชุบชีวิตได้",
 							"tr-TR": "ANINDA <teal>aşırı yükleme</> kazanır ve art arda dalga yayarak menzil içindeki rakipleri <debuffred>sindirir</>.\r\n\r\n<teal>Aşırı yükleme</>, <teal>kuvvetli savaş etkisi</> sağlar. KAY/O <debuffred>ölümcül hasar</> aldığında çöker ve yeniden stabil hale getirilebilir.",
@@ -2453,7 +2453,7 @@
 							"pt-BR": "EQUIPE uma <whitebold>Luz Desbravadora</>. DISPARE para lançar. SEGURE O DISPARO para guiar em direção à sua retícula. REATIVE para detonar, <debuffred>cegando</> quem estiver olhando.",
 							"ru-RU": "Выбирает <whitebold>Путеводный свет</>. Нажмите кнопку ОГОНЬ, чтобы выпустить его вперед. Удерживайте кнопку ОГОНЬ, чтобы он двигался в направлении вашего прицела. Нажмите кнопку умения снова, чтобы взорвать его и <debuffred>ослепить</> всех игроков, смотрящих на взрыв.",
 							"th-TH": "ติดตั้ง <whitebold>Guiding Light</> กดยิงเพื่อปล่อยออกไปข้างหน้า กดยิงค้างไว้เพื่อควบคุมทิศทางตามตำแหน่งเป้าเล็งของคุณ กดใช้งานอีกครั้งเพื่อให้ระเบิด และ<debuffred>แฟลช</>ใส่ผู้เล่นทุกคนที่มองอยู่",
-							"tr-TR": "<whitebold>Kılavuz Işık</>'ı KUŞAN. İleri göndermek için ATEŞ ET. Nişangâhının baktığı tarafa doğru yönlendirmek için ATEŞ ET'i BASILI TUT. Ona bakan tüm oyuncuları <debuffred>flaşlamak</> için TEKRAR ETKİNLEŞTİR.",
+							"tr-TR": "<whitebold>Kılavuz Işık</>'ı KUŞAN. İleri göndermek için ATEŞ ET. Nişangâhının baktığı tarafa doğru yönlendirmek için ATEŞ DÜĞMESİNİ BASILI TUT. Ona bakan tüm oyuncuları <debuffred>flaşlamak</> için TEKRAR ETKİNLEŞTİR.",
 							"vi-VN": "TRANG BỊ một lưu vật <whitebold>Ánh Sáng Dẫn Đường</>. BẮN để phóng nó ra trước. GIỮ BẮN để điều khiển hướng di chuyển theo tâm ngắm của bạn. TÁI KÍCH HOẠT để kích nổ, <debuffred>làm lóa mắt</> tất cả người chơi nhìn vào.",
 							"zh-CN": "【装备】<whitebold>引路之隼</>。按【射击】将其放出。【按住射击】可使其朝你准星的方向移动。【再次激活】即可将其引爆，<debuffred>致盲</>所有目击它的玩家。",
 							"zh-TW": "「裝備」一個<whitebold>引導之鷹</>。點擊「攻擊」，即可向前放出。長按「攻擊」依照十字準星的方向轉彎。「再次啟動」可引爆，對所有看著它的玩家施加<debuffred>致盲</>效果。"
@@ -2507,7 +2507,7 @@
 							"pt-BR": "EQUIPE <whitebold>Reflorescer</>. SEGURE o DISPARO para <teal>curar</> aliados no alcance e na sua linha de visão. Usa uma reserva de cura limitada.\r\n\r\nNão pode curar a si.",
 							"ru-RU": "Выбирает <whitebold>Новую поросль</>. Удерживайте кнопку ОГОНЬ, чтобы <teal>лечить</> союзников в зоне действия и в пределах прямой видимости. Запас лечения ограничен.\r\n\r\nНе может лечить себя.",
 							"th-TH": "ติดตั้ง <whitebold>Regrowth</> กดยิงค้างไว้เพื่อ<teal>ฮีล</>เพื่อนร่วมทีมในระยะและรัศมีการมองเห็น ใช้ปริมาณการฮีลที่มีจำกัด\r\n\r\nฮีลตนเองไม่ได้",
-							"tr-TR": "<whitebold>Doğanın Şifası</>'nı KUŞAN. Menzil içinde ve görüş hattındaki silah arkadaşlarını <teal>iyileştirmek</> için ATEŞ ET'i BASILI TUT. Sınırlı bir şifa gücü kullanır.\r\n\r\nKendini iyileştiremez.",
+							"tr-TR": "<whitebold>Doğanın Şifası</>'nı KUŞAN. Menzil içinde ve görüş hattındaki silah arkadaşlarını <teal>iyileştirmek</> için ATEŞ DÜĞMESİNİ BASILI TUT. Şifa gücü sınırlıdır.\r\n\r\nKendini iyileştiremez.",
 							"vi-VN": "TRANG BỊ <whitebold>Bừng Sức Sống</>. GIỮ BẮN để <teal>hồi máu</> cho đồng minh trong phạm vi và ở trong tầm nhìn. Khả năng hồi phục có mức giới hạn.\r\n\r\nKhông thể tự hồi máu.",
 							"zh-CN": "【装备】<whitebold>愈生之息</>。【按住射击】可<teal>治疗</>技能范围内且在视线内的队友。治疗池储量有限。\r\n\r\n无法治疗自己。",
 							"zh-TW": "「裝備」<whitebold>萌芽重生</>。長按「攻擊」<teal>治療</>範圍和視野內的友軍。使用有限的治療能量條。\r\n\r\n無法治療自己。"
@@ -2555,13 +2555,13 @@
 							"fr-FR": "ÉQUIPEZ-vous de <whitebold>Traqueurs</> destructibles. TIREZ pour envoyer jusqu'à trois <whitebold>Traqueurs</>. Les <whitebold>Traqueurs</> <debuffred>pourchassent</> les trois ennemis les plus proches, les <debuffred>rendant myopes</> et les <debuffred>ralentissant</> à l'impact.",
 							"id-ID": "EQUIP <whitebold>Seekers</> yang bisa dihancurkan. Tekan FIRE untuk mengirim hingga tiga <whitebold>Seekers</>. <debuffred>Mengejar</> tiga musuh terdekat, menerapkan <debuffred>nearsight</> dan <debuffred>slow</> saat mengenai target.",
 							"it-IT": "EQUIPAGGIA <whitebold>Cercatori</> distruttibili. Usa il FUOCO per mandare in missione fino a tre <whitebold>Cercatori</>. I Cercatori <debuffred>inseguono</> i tre nemici più vicini, <debuffred>ANNEBBIANDO</> e <debuffred>RALLENTANDO</> all'impatto.",
-							"ja-JP": "破壊可能な<whitebold>シーカー</>を構える。「発射」で<whitebold>シーカー</>を最大3つ放つ。最も近くにいる敵3体を<debuffred>追いかけ</>て、着弾すると対象を<debuffred>視界悪化</>状態と<debuffred>スロウ状態</>にする。",
+							"ja-JP": "破壊可能な<whitebold>シーカー</>を構える。「発射」で<whitebold>シーカー</>を最大3つ放つ。最も近くにいる敵3体を<debuffred>追いかけ</>て、着弾すると対象を<debuffred>視界悪化状態</>と<debuffred>スロウ状態</>にする。",
 							"ko-KR": "파괴 가능한 <whitebold>추적자</>를 장착합니다. 발사하면 <whitebold>추적자</>를 최대 세 개 보냅니다. 가장 가까운 적 세 명을 <debuffred>추격</>하며, 부딪히면 <debuffred>시야를 제한</>하고 <debuffred>둔화</>시킵니다.",
 							"pl-PL": "WYPOSAŻ możliwe do zniszczenia <whitebold>Szperacze</>. STRZEL, by wysłać do trzech <whitebold>Szperaczy</>. <debuffred>Ścigają</> trzech najbliższych wrogów, nakładając na nich <debuffred>krótkowzroczność</> i <debuffred>spowalniając</> ich przy trafieniu.",
 							"pt-BR": "EQUIPE <whitebold>Rastreadores</> destrutíveis. DISPARE para lançar até três <whitebold>Rastreadores</>. <debuffred>Persegue</> os três inimigos mais próximos, causando <debuffred>Visão Turva</> e <debuffred>Lentidão</> no impacto.",
 							"ru-RU": "Выбирает уничтожаемых <whitebold>Ищеек</>. Нажмите кнопку ОГОНЬ, чтобы выпустить до трех <whitebold>Ищеек</>, которые <debuffred>преследуют</> трех ближайших врагов, <debuffred>ограничивая обзор</> и <debuffred>замедляя</> при столкновении.",
 							"th-TH": "ติดตั้ง <whitebold>Seekers</> ที่ทำลายได้ กดยิงเพื่อส่ง <whitebold>Seekers</> ออกไปได้สูงสุดสามตัว <debuffred>ไล่ล่า</>ศัตรูสามคนที่อยู่ใกล้ที่สุด มอบสถานะ<debuffred>จำกัดการมองเห็น</>และ<debuffred>สโลว์</>เมื่อเข้าถึงตัว",
-							"tr-TR": "Yok edilebilir <whitebold>İzsürenler</> KUŞAN. En fazla üç <whitebold>İzsüren</> göndermek için ATEŞ ET. En yakındaki üç düşmanı <debuffred>takip eder</>, çarptığında onların <debuffred>görüşlerini kısıtlar</> ve onları <debuffred>yavaşlatır</>.",
+							"tr-TR": "Yok edilebilir <whitebold>İzsürenler</> KUŞAN. En fazla üç <whitebold>İzsüren</> göndermek için ATEŞ ET. En yakındaki üç düşmanı <debuffred>kovalar</>, çarptığında onların <debuffred>görüşlerini kısıtlar</> ve onları <debuffred>yavaşlatır</>.",
 							"vi-VN": "TRANG BỊ <whitebold>Tinh Linh Dò Đường</> có thể bị phá hủy. BẮN để phóng ra tối đa ba <whitebold>Tinh Linh Dò Đường</>. <debuffred>Đuổi theo</> ba kẻ địch gần nhất, <debuffred>hạn chế tầm nhìn</> và <debuffred>làm chậm</> kẻ địch khi va chạm.",
 							"zh-CN": "【装备】可被摧毁的<whitebold>追猎之灵</>。按【射击】可派出最多三个<whitebold>追猎之灵</>。追猎之灵会<debuffred>追击</>距离最近的三名敌人，并在碰撞时使其<debuffred>视野收缩</>和<debuffred>减速</>。",
 							"zh-TW": "「裝備」可被摧毀的<whitebold>追獵精靈</>。點擊「攻擊」可派出最多三個<whitebold>追獵精靈</>。<debuffred>追蹤</>距離最近的三名敵人，命中時對其施加<debuffred>限制視野</>和<debuffred>緩速</>效果。"
@@ -2774,7 +2774,7 @@
 							"fr-FR": "ÉQUIPEZ-vous d'un <whitebold>Fil de détente</> destructible. TIREZ pour placer un fil entre les surfaces. Le <whitebold>Fil de détente</> <teal>devient furtif</> après avoir été posé. Le fil se déclenche lorsque des ennemis entrent en contact avec, les <debuffred>attache</>, puis, après un délai, <debuffred>les révèle</> si le <whitebold>Fil de détente</> n'est pas détruit.\r\n\r\nPeut être ramassé.",
 							"id-ID": "EQUIP <whitebold>Trapwire</> yang bisa dihancurkan. Tekan FIRE untuk memasang kawat di antara dua permukaan. <whitebold>Trapwire</> <teal>tersembunyi</> setelah dipasang. Aktif saat musuh menyentuhnya, <debuffred>mengikat</> musuh, dan setelah beberapa saat, <debuffred>mengungkap</> posisi mereka jika <whitebold>Trapwire</> tidak dihancurkan.\r\n\r\nBisa diambil.",
 							"it-IT": "EQUIPAGGIA un <whitebold>Protocollo di cattura</> distruttibile. Usa il FUOCO per posizionare un cavo tra le superfici. <whitebold>Protocollo di cattura</> <teal>diventa invisibile</> dopo il posizionamento. Si attiva quando i nemici vi entrano in contatto, <debuffred>LEGANDOLI</> e, dopo un breve ritardo, <debuffred>RIVELANDOLI</> se il <whitebold>Protocollo di cattura</> non viene distrutto.\r\n\r\nPuò essere raccolto.",
-							"ja-JP": "破壊可能な<whitebold>トラップワイヤー</>を構える。「発射」で表面と表面の間にワイヤーを設置する。<whitebold>トラップワイヤー</>は設置後、<teal>透明になる</>。敵が接触すると発動し、敵を<debuffred>束縛</>し、少ししても<whitebold>トラップワイヤー</>が破壊されていなければ<debuffred>露見</>状態にする。\r\n\r\n回収可能。",
+							"ja-JP": "破壊可能な<whitebold>トラップワイヤー</>を構える。「発射」で表面と表面の間にワイヤーを設置する。<whitebold>トラップワイヤー</>は設置後、<teal>透明になる</>。敵が接触すると発動し、敵を<debuffred>束縛</>し、少ししても<whitebold>トラップワイヤー</>が破壊されていなければ<debuffred>露見状態</>にする。\r\n\r\n回収可能。",
 							"ko-KR": "파괴 가능한 <whitebold>함정</>을 장착합니다. 발사하면 두 표면 사이에 와이어를 설치합니다. <whitebold>함정</>은 설치 후 <teal>은신</> 상태가 됩니다. 적이 닿으면 발동하며, 적을 <debuffred>속박</>합니다. <whitebold>함정</>이 파괴되지 않으면 잠시 후 적의 <debuffred>위치를 드러냅니다</>.\r\n\r\n회수할 수 있습니다.",
 							"pl-PL": "WYPOSAŻ możliwego do zniszczenia <whitebold>Potykacza</>. STRZEL, by umieścić linkę między powierzchniami. <whitebold>Potykacz</> <teal>ukrywa się</> po umieszczeniu. Aktywuje się, gdy wrogowie wejdą z nim w kontakt, <debuffred>unieruchamiając</> ich, a po chwili <debuffred>ujawniając</>, jeśli <whitebold>Potykacz</> nie zostanie zniszczony.\r\n\r\nMożna podnieść.",
 							"pt-BR": "EQUIPE um <whitebold>Fio-Armadilha</> destrutível. DISPARE para posicionar um fio entre superfícies. O <whitebold>Fio-Armadilha</> entra em <teal>furtividade</> após ser posicionado. Ele é acionado quando inimigos entram em contato, <debuffred>prendendo-os</> e, após um breve intervalo, <debuffred>revelando-os</> se o <whitebold>Fio-Armadilha</> não for destruído.\r\n\r\nPode ser recolhido.",
@@ -2824,7 +2824,7 @@
 							"de-DE": "AKTIVIERE bei einem anvisierten toten Gegner. Nach einer Verzögerung werden lebende Gegner zweimal <debuffred>geknipst</>.",
 							"en-US": "ACTIVATE on a targeted dead enemy. After a delay, <debuffred>snapshot</> living enemies twice.",
 							"es-ES": "ACTIVA sobre un enemigo muerto seleccionado. Tras un breve lapso, <debuffred>revela brevemente</> a los enemigos con vida dos veces.",
-							"es-MX": "ACTÍVALO sobre el enemigo muerto seleccionado. Tras un breve lapso, <debuffred>toma</> dos veces una imagen de los enemigos con vida.",
+							"es-MX": "ACTÍVALO sobre el enemigo muerto seleccionado. Tras un breve lapso, <debuffred>revela</> dos veces una imagen de la ubicación de los enemigos con vida.",
 							"fr-FR": "ACTIVEZ sur un ennemi mort ciblé. Après un délai, les ennemis vivants sont <debuffred>révélés</> deux fois.",
 							"id-ID": "AKTIFKAN pada target musuh yang sudah mati. Setelah beberapa saat, ambil <debuffred>snapshot</> musuh yang masih hidup dua kali.",
 							"it-IT": "ATTIVA su un nemico morto selezionato. Dopo un breve ritardo, <debuffred>INDIVIDUA</> due volte i nemici vivi.",
@@ -2945,7 +2945,7 @@
 							"pt-BR": "EQUIPE uma <whitebold>Flecha de Choque</>. DISPARE para lançar uma flecha que explode em qualquer superfície, causando <debuffred>dano</> a todos os jogadores. SEGURE O DISPARO para aumentar a velocidade da flecha. Use o DISPARO ALTERNATIVO para adicionar até dois ricochetes à flecha.",
 							"ru-RU": "Выбирает <whitebold>Шоковую стрелу</>. Нажмите кнопку ОГОНЬ, чтобы выпустить стрелу, которая взрывается при столкновении с любой поверхностью и наносит <debuffred>урон</> всем игрокам. Удерживайте кнопку ОГОНЬ, чтобы ускорить стрелу. Нажатие кнопки АЛЬТ. ОГОНЬ позволяет стреле отскакивать от поверхностей до двух раз.",
 							"th-TH": "ติดตั้ง <whitebold>Shock Bolt</> กดยิงเพื่อปล่อยลูกธนูสายฟ้าที่จะระเบิดบนทุกพื้นผิว สร้าง<debuffred>ความเสียหาย</>แก่ผู้เล่นทุกคน กดยิงค้างไว้เพื่อเพิ่มความเร็วของลูกธนูสายฟ้า กดโหมดยิงเสริมเพื่อเพิ่มจำนวนการเด้งได้สูงสุดสองครั้ง",
-							"tr-TR": "Bir <whitebold>Şok Oku</> KUŞAN. Herhangi bir yüzeye çarptığında patlayarak tüm oyunculara <debuffred>hasar</> veren bir ok fırlatmak için ATEŞ ET. Okun hızını arttırmak için ATEŞ ET'i BASILI TUT. İki kereye kadar sektirmek için ALT. ATIŞ kullan.",
+							"tr-TR": "Bir <whitebold>Şok Oku</> KUŞAN. Herhangi bir yüzeye çarptığında patlayarak tüm oyunculara <debuffred>hasar</> veren bir ok fırlatmak için ATEŞ ET. Okun hızını arttırmak için ATEŞ DÜĞMESİNİ BASILI TUT. İki kereye kadar sektirmek için ALT. ATIŞ kullan.",
 							"vi-VN": "TRANG BỊ một cây cung <whitebold>Sốc Điện</>. BẮN để bắn ra mũi tên điện sẽ phát nổ trên bất kỳ bề mặt nào, gây <debuffred>sát thương</> lên tất cả người chơi. GIỮ BẮN để tăng vận tốc của mũi tên điện. BẮN PHỤ để tăng thêm tối đa hai lần nảy.",
 							"zh-CN": "【装备】<whitebold>雷击箭</>。按【射击】射出箭矢，箭矢在触碰到任意表面后爆炸，对范围内的所有玩家造成<debuffred>伤害</>。【按住射击】可提升箭矢速度。按【辅助射击】可增加弹跳次数，最多两次。",
 							"zh-TW": "「裝備」一支<whitebold>震波箭</>。點擊「攻擊」射出一支箭矢，碰到任何表面時爆炸，對所有玩家造成<debuffred>傷害</>。長按「攻擊」可提升箭矢飛行速度。點擊「輔助攻擊」可彈射最多兩次。"
@@ -2993,13 +2993,13 @@
 							"fr-FR": "ÉQUIPEZ-vous d'une <whitebold>Flèche de reconnaissance</> destructible. TIREZ pour décocher une flèche qui <debuffred>révèle</> à plusieurs reprises les ennemis à portée et dans la ligne de mire. MAINTENEZ LE TIR pour augmenter la vélocité de la flèche. Utilisez le TIR SECONDAIRE pour ajouter jusqu'à deux rebonds à cette flèche.",
 							"id-ID": "EQUIP <whitebold>Recon Bolt</> yang bisa dihancurkan. Tekan FIRE untuk menembakkan bolt yang secara berulang <debuffred>mengungkap</> musuh di sekitar dalam jangkauan dan garis pandang. Tekan HOLD FIRE untuk menambah kecepatan bolt. Tekan ALT FIRE untuk menambahkan sampai dua pantulan.",
 							"it-IT": "EQUIPAGGIA una <whitebold>Freccia sonar</> distruttibile. Usa il FUOCO per scoccare un dardo che <debuffred>RIVELA</> ripetutamente i nemici vicini a portata e nel campo visivo. TIENI PREMUTO il FUOCO per aumentare la velocità del dardo. Usa il FUOCO ALTERNATIVO per aggiungere fino a due rimbalzi.",
-							"ja-JP": "破壊可能な<whitebold>リコンボルト</>を構える。「発射」でボルトを発射する。ボルトは範囲内の敵と視界に入った敵を繰り返し<debuffred>露見</>状態にする。「発射長押し」で速度を上げることができる。「オルト射撃」で最大2回バウンド可能にする。",
+							"ja-JP": "破壊可能な<whitebold>リコンボルト</>を構える。「発射」でボルトを発射する。ボルトは範囲内の敵と視界に入った敵を繰り返し<debuffred>露見状態</>にする。「発射長押し」で速度を上げることができる。「オルト射撃」で最大2回バウンド可能にする。",
 							"ko-KR": "파괴 가능한 <whitebold>정찰용 화살</>을 장착합니다. 발사하면 화살을 쏩니다. 화살은 반복해서 범위 내 시야에 들어온 주변 적의 <debuffred>위치를 드러냅니다</>. 발사를 길게 누르면 화살의 속도가 빨라집니다. 보조 공격 시 화살이 최대 두 번 튕깁니다.",
 							"pl-PL": "WYPOSAŻ możliwą do zniszczenia <whitebold>Strzałę Zwiadowczą</>. STRZEL, by wystrzelić bełt, który wielokrotnie <debuffred>ujawnia</> pobliskich wrogów w zasięgu i w polu widzenia. PRZYTRZYMAJ STRZAŁ, by zwiększyć prędkość pocisku. Naciśnij ALT. STRZAŁ, by zwiększyć liczbę odbić strzały o maksymalnie dwa.",
 							"pt-BR": "EQUIPE uma <whitebold>Flecha Rastreadora</> destrutível. DISPARE para atirar uma flecha que <debuffred>revela</> inimigos no alcance e na linha de visão repetidamente. SEGURE O DISPARO para aumentar a velocidade da flecha. Use o DISPARO ALTERNATIVO para adicionar até dois ricochetes à flecha.",
 							"ru-RU": "Выбирает уничтожаемую <whitebold>Разведстрелу</>. Нажмите кнопку ОГОНЬ, чтобы выпустить стрелу, несколько раз <debuffred>раскрывающую</> ближайших врагов в зоне действия и в пределах прямой видимости. Удерживайте кнопку ОГОНЬ, чтобы ускорить стрелу. Нажатие кнопки АЛЬТ. ОГОНЬ позволяет стреле отскакивать от поверхностей до двух раз.",
 							"th-TH": "ติดตั้ง <whitebold>Recon Bolt</> ที่ทำลายได้ กดยิงเพื่อปล่อยลูกศรไฟฟ้าที่จะ<debuffred>เปิดเผยตำแหน่ง</>ศัตรูที่อยู่ใกล้เคียงในระยะและรัศมีการมองเห็นเป็นระยะ ๆ กดยิงค้างไว้เพื่อเพิ่มความเร็วของลูกธนูสายฟ้า กดโหมดยิงเสริมเพื่อเพิ่มจำนวนการเด้งได้สูงสุดสองครั้ง",
-							"tr-TR": "Yok edilebilir bir <whitebold>Keşif Oku</> KUŞAN. Menzil içinde ve görüş hattındaki yakın düşmanları art arda <debuffred>açığa çıkaran</> bir ok atmak için ATEŞ ET. Okun hızını arttırmak için ATEŞ ET'i BASILI TUT. İki kereye kadar sektirmek için ALT. ATIŞ kullan.",
+							"tr-TR": "Yok edilebilir bir <whitebold>Keşif Oku</> KUŞAN. Menzil içinde ve görüş hattındaki yakın düşmanları devamlı <debuffred>açığa çıkaran</> bir ok atmak için ATEŞ ET. Okun hızını arttırmak için ATEŞ DÜĞMESİNİ BASILI TUT. İki kereye kadar sektirmek için ALT. ATIŞ kullan.",
 							"vi-VN": "TRANG BỊ một <whitebold>Tên Do Thám</> có thể bị phá hủy. BẮN để bắn ra một mũi tên liên tục <debuffred>làm lộ diện</> kẻ địch ở gần trong phạm vi và ở trong tầm nhìn. GIỮ BẮN để tăng vận tốc của mũi tên điện. BẮN PHỤ để tăng thêm tối đa hai lần nảy.",
 							"zh-CN": "【装备】可被摧毁的<whitebold>寻敌箭</>。按【射击】射出箭矢，持续<debuffred>揭露</>技能范围及其视线范围内的附近敌人。【按住射击】可提升箭矢速度。按【辅助射击】可增加弹跳次数，最多两次。",
 							"zh-TW": "「裝備」一支可被摧毀的<whitebold>偵察箭</>。點擊「攻擊」射出一支箭矢，持續<debuffred>揭露</>範圍內且在視線內的敵人。長按「攻擊」可提升箭矢飛行速度。點擊「輔助攻擊」可彈射最多兩次。"
@@ -3047,7 +3047,7 @@
 							"fr-FR": "ÉQUIPEZ-vous d'un <whitebold>Drone rapace</> destructible. TIREZ pour prendre le contrôle. TIREZ à nouveau pour décocher une fléchette qui <debuffred>révèle</> les ennemis à plusieurs reprises.",
 							"id-ID": "EQUIP <whitebold>Owl Drone</> yang bisa dihancurkan. Tekan FIRE untuk mengambil kendali. Tekan FIRE lagi untuk menembakkan anak panah yang berulang kali <debuffred>mengungkap</> posisi musuh.",
 							"it-IT": "EQUIPAGGIA un <whitebold>Drone sorvegliante</> distruttibile. Usa il FUOCO per assumerne il controllo. Usa di nuovo il FUOCO per sparare un dardo che <debuffred>RIVELA</> ripetutamente i nemici.",
-							"ja-JP": "破壊可能な<whitebold>オウルドローン</>を構える。「発射」で操作する。もう一度「発射」でダーツを発射する。このダーツは敵を繰り返し<debuffred>露見</>状態にする。",
+							"ja-JP": "破壊可能な<whitebold>オウルドローン</>を構える。「発射」で操作する。もう一度「発射」でダーツを発射する。このダーツは敵を繰り返し<debuffred>露見状態</>にする。",
 							"ko-KR": "파괴 가능한 <whitebold>올빼미 드론</>을 장착합니다. 발사하면 조종합니다. 다시 발사하면 반복해서 적의 <debuffred>위치를 드러내는</> 다트를 발사합니다.",
 							"pl-PL": "WYPOSAŻ możliwy do zniszczenia <whitebold>Sowi Dron</>. STRZEL, by przejąć kontrolę. STRZEL ponownie, by wystrzelić strzałkę, która cyklicznie <debuffred>ujawnia</> wrogów.",
 							"pt-BR": "EQUIPE um <whitebold>Drone Coruja</> destrutível. DISPARE para assumir o controle. DISPARE novamente para atirar um dardo que <debuffred>revela</> os inimigos repetidamente.",
@@ -3101,7 +3101,7 @@
 							"fr-FR": "ÉQUIPEZ-vous de <whitebold>Fureur du chasseur</>. TIREZ pour lancer une zone qui inflige des <debuffred>dégâts</>. Peut être déclenchée jusqu'à deux fois supplémentaires.\r\n\r\nLes ennemis touchés sont <debuffred>révélés</> à Sova.",
 							"id-ID": "EQUIP <whitebold>Hunter’s Fury</>. Tekan FIRE untuk menembakkan sebuah zona yang menghasilkan <debuffred>damage</>. Bisa ditembakkan hingga dua kali lagi.\r\n\r\nMusuh yang terkena akan <debuffred>terlihat</> oleh Sova.",
 							"it-IT": "EQUIPAGGIA <whitebold>Furia del cacciatore</>. Usa il FUOCO per generare davanti a te una zona che infligge <debuffred>danni</>. Può essere attivato fino ad altre due volte.\r\n\r\nI nemici colpiti vengono <debuffred>RIVELATI</> a Sova.",
-							"ja-JP": "<whitebold>ハンターズフューリー</>を構える。「発射」で<debuffred>ダメージを与える</>ゾーンを形成する。最大2回まで追加で発動可能。\r\n\r\n命中した敵はソーヴァからは<debuffred>露見</>状態になる。",
+							"ja-JP": "<whitebold>ハンターズフューリー</>を構える。「発射」で<debuffred>ダメージを与える</>ゾーンを形成する。最大2回まで追加で発動可能。\r\n\r\n命中した敵はソーヴァからは<debuffred>露見状態</>になる。",
 							"ko-KR": "<whitebold>사냥꾼의 분노</>를 장착합니다. 발사하면 해당 구역에 <debuffred>피해</>를 입힙니다. 최대 두 번 더 발사할 수 있습니다.\r\n\r\n적중당한 적은 소바에게 <debuffred>위치를 드러냅니다</>.",
 							"pl-PL": "WYPOSAŻ <whitebold>Furię Łowcy</>. STRZEL, by wystrzelić w strefę, która zadaje <debuffred>obrażenia</>. Można użyć jeszcze dwa razy.\r\n\r\nTrafieni wrogowie zostają <debuffred>ujawnieni</> Sovie.",
 							"pt-BR": "EQUIPE <whitebold>Fúria do Caçador</>. DISPARE para lançar uma zona que causa <debuffred>dano</>. Pode ser disparada mais duas vezes.\r\n\r\nInimigos atingidos são <debuffred>revelados</> para Sova.",
@@ -3320,7 +3320,7 @@
 							"fr-FR": "ÉQUIPEZ-vous d'<whitebold>Harmonisation</>. TIREZ sur un allié ciblé pour octroyer un effet de <teal>stimulant de combat</> et d'<teal>accélération</> à cet allié ainsi qu'à vous-même. En cas d'élimination pendant que cette compétence est active, le <teal>buff</> se réinitialise si les deux joueurs <whitebold>harmonisés</> sont toujours en vie. Utilisez le TIR SECONDAIRE pour lancer cette compétence sur vous-même sans réinitialisation.",
 							"id-ID": "EQUIP <whitebold>Harmonize</>. Tekan FIRE ke sekutu yang ditarget untuk memberikan <teal>combat stim</> dan <teal>haste</> kepada mereka dan dirimu sendiri. Saat mendapatkan kill saat efek masih aktif, <teal>buff</> akan di-refresh jika kedua pemain yang <whitebold>Harmonize</> masih hidup. Tekan ALT FIRE untuk cast ke diri sendiri tanpa refresh.",
 							"it-IT": "EQUIPAGGIA <whitebold>Armonizzazione</>. Usa il FUOCO su un alleato selezionato per fornire un effetto <teal>ENERGIZZANTE</> e <teal>VELOCITÀ</> all'alleato e a te. Quando ottieni uccisioni mentre è attiva, rinnova il <teal>potenziamento</> se entrambi i giocatori <whitebold>ARMONIZZATI</> sono ancora vivi. Usa il FUOCO ALTERNATIVO per lanciare su se stessi senza ricarica.",
-							"ja-JP": "<whitebold>ハーモナイズ</>を構える。指定した味方に「発射」すると、その味方と自分に<teal>バトルスティム</>と<teal>移動速度上昇</>を付与する。<whitebold>ハーモナイズ</>を受けたエージェントが両方生存している状態でキルできた場合、<teal>バフ</>の効果が延長される。「オルト射撃」で自分自身に効果を付与できるが、その場合は延長は行われない。",
+							"ja-JP": "<whitebold>ハーモナイズ</>を構える。指定した味方に「発射」すると、その味方と自分に<teal>バトルスティム</>と<teal>移動速度上昇</>を付与する。発動中かつ<whitebold>ハーモナイズ</>を受けたエージェントが両方生存している状態でキルできた場合、<teal>バフ</>の効果が延長される。「オルト射撃」で自分自身に効果を付与できるが、その場合は延長は行われない。",
 							"ko-KR": "<whitebold>화음</>을 장착합니다. 아군을 조준해 발사하면 대상 아군과 자신에게 <teal>전투 자극제</> 및 <teal>이동 속도 상승</> 효과를 부여합니다. <whitebold>화음</> 효과를 가진 두 플레이어 모두 생존해 있을 경우 활성화된 상태에서 적을 처치하면 <teal>이로운 효과</>가 초기화됩니다. 보조 공격 시 재사용 대기시간 초기화 없이 자신에게 사용합니다.",
 							"pl-PL": "WYPOSAŻ <whitebold>Harmonizację</>. STRZEL do wybranego sojusznika, aby zapewnić <teal>stymulant bitewny</> i <teal>przyspieszenie</> jemu oraz sobie. Po zabójstwie w czasie działania efektu odnów <teal>wzmocnienie</>, jeśli obaj <whitebold>zharmonizowani</> gracze wciąż żyją. Naciśnij ALT. STRZAŁ, by użyć na sobie bez odnowienia.",
 							"pt-BR": "EQUIPE <whitebold>Harmonia</>. DISPARE em um aliado para conceder <teal>Estimulante de Combate</> e <teal>aceleração</> a vocês. Ao obter abates enquanto o efeito está ativo, o <teal>fortalecimento</> é redefinido se ambas as pessoas <whitebold>Harmonizadas</> ainda estiverem vivas. Use o DISPARO ALTERNATIVO para autoconjurar sem redefinição.",
@@ -3380,7 +3380,7 @@
 							"pt-BR": "EQUIPE <whitebold>Melodia Sísmica</>. DISPARE para enviar uma zona que <debuffred>ensurdece</>, <debuffred>empurra para trás</> e causa <debuffred>Lentidão</> a todos os jogadores.",
 							"ru-RU": "Выбирает <whitebold>Басовый удар</>. Нажмите кнопку ОГОНЬ, чтобы запустить зону, которая <debuffred>лишает слуха</>, <debuffred>отбрасывает</> и <debuffred>замедляет</> всех игроков.",
 							"th-TH": "ติดตั้ง <whitebold>Bassquake</> กดยิงเพื่อปล่อยพื้นที่ออกไปข้างหน้า ซึ่งจะมอบสถานะ<debuffred>จำกัดการได้ยิน</> <debuffred>กระแทกให้ถอยหลัง</> และ<debuffred>สโลว์</>แก่ผู้เล่นทุกคน",
-							"tr-TR": "<whitebold>Bas Depremi</>'ni KUŞAN. Tüm oyuncuları <debuffred>sağırlaştıran</>, <debuffred>geri savuran</> ve <debuffred>yavaşlatan</> bir alan göndermek için ATEŞ ET.",
+							"tr-TR": "<whitebold>Bas Depremi</>'ni KUŞAN. Tüm oyuncuları <debuffred>sağırlaştıran</>, <debuffred>geri savuran</> ve <debuffred>yavaşlatan</> bir alanı ileri göndermek için ATEŞ ET.",
 							"vi-VN": "TRANG BỊ <whitebold>Âm Chấn</>. BẮN để phóng về phía trước một vùng <debuffred>vô hiệu hóa thính giác</>, <debuffred>đẩy lùi</> và <debuffred>làm chậm</> tất cả người chơi.",
 							"zh-CN": "【装备】<whitebold>音脉强袭</>。按【射击】向前释放一片区域，<debuffred>击退</>范围内的所有玩家，并对其造成<debuffred>致聋</>和<debuffred>减速</>效果。",
 							"zh-TW": "「裝備」<whitebold>低音震盪</>。點擊「攻擊」向前生成一個區域，會<debuffred>致聾</>、<debuffred>擊退</>並<debuffred>緩速</>所有玩家。"
@@ -3545,7 +3545,7 @@
 							"pt-BR": "EQUIPE um <whitebold>Robô de Alarme</> destrutível. DISPARE para posicionar. O <whitebold>Robô de Alarme</> entra em <teal>furtividade</> após ser posicionado. Ele é ativado por inimigos visíveis próximos no alcance. <debuffred>Persegue</> o primeiro inimigo que vê, explodindo e aplicando <debuffred>Vulnerável</>.\r\n\r\nPode ser recuperado.",
 							"ru-RU": "Выбирает уничтожаемого <whitebold>Тревогобота</>. Нажмите кнопку ОГОНЬ, чтобы разместить. <whitebold>Тревогобот</> <teal>скрыт</> после установки. Срабатывает при обнаружении видимых врагов в зоне действия. <debuffred>Преследует</> первого увиденного врага, затем взрывается, нанося урон и делая противника <debuffred>уязвимым</>.\r\n\r\nМожно отозвать.",
 							"th-TH": "ติดตั้ง <whitebold>Alarmbot</> ที่ทำลายได้ กดยิงเพื่อวาง <whitebold>Alarmbot</> จะ<teal>ซ่อนตัว</>หลังจากวาง ทำงานเมื่อศัตรูที่มองเห็นได้อยู่ในระยะใกล้เคียง <debuffred>ไล่ล่า</>ศัตรูคนแรกที่เห็น จากนั้นจะระเบิดและมอบสถานะ<debuffred>เปราะบาง</>\r\n\r\nเรียกคืนได้",
-							"tr-TR": "Yok edilebilir bir <whitebold>Alarm Botu</> KUŞAN. Yerleştirmek için ATEŞ ET. <whitebold>Alarm Botu</> yerleştirildikten sonra <teal>görünmez olur</>. Menzil içindeki görünür düşmanların yakınında tetiklenir. Gördüğü ilk düşmanı <debuffred>takip eder</> ve patlayarak <debuffred>savunmasız</> bırakır.\r\n\r\nGeri alınabilir.",
+							"tr-TR": "Yok edilebilir bir <whitebold>Alarm Botu</> KUŞAN. Yerleştirmek için ATEŞ ET. <whitebold>Alarm Botu</> yerleştirildikten sonra <teal>görünmez olur</>. Menzil içindeki görünür düşmanların yakınında tetiklenir. Gördüğü ilk düşmanı <debuffred>kovalar</> ve patlayarak <debuffred>savunmasız</> bırakır.\r\n\r\nGeri alınabilir.",
 							"vi-VN": "TRANG BỊ một <whitebold>Robot Báo Động</> có thể bị phá hủy. BẮN để đặt. <whitebold>Robot Báo Động</> <teal>tàng hình</> sau khi được đặt. Kích hoạt khi có kẻ địch lộ diện ở gần trong phạm vi. <debuffred>Đuổi theo</> kẻ địch đầu tiên nhìn thấy, phát nổ và gây hiệu ứng <debuffred>suy yếu</>.\r\n\r\nCó thể thu lại.",
 							"zh-CN": "【装备】可被摧毁的<whitebold>自动哨兵</>。按【射击】进行部署。<whitebold>自动哨兵</>会在放置后进入<teal>隐形</>状态。附近范围内出现可见的敌人时触发。自动哨兵会<debuffred>追击</>看到的首名敌人，引发爆炸并施加<debuffred>易伤</>效果。\r\n\r\n此道具可以被召回。",
 							"zh-TW": "「裝備」一架可被摧毀的<whitebold>電偵追擊號</>。點擊「攻擊」放置。<whitebold>電偵追擊號</>在放置後會<teal>進入匿蹤</>。範圍內發現敵人時觸發。<debuffred>追蹤</>發現的第一位敵人，碰撞時爆炸並對敵人造成<debuffred>衰弱</>效果。\r\n\r\n可被召回。"
@@ -3751,7 +3751,7 @@
 						"localizedByCulture":
 						{
 							"ar-AE": "تجهّز بقدرة <whitebold>المد العالي</>. أطلق لترسل إلى الأمام جدارًا يحجب الرؤية وكذلك <debuffred>يبطئ</> جميع اللاعبين الذين يلامسونه. تابع الضغط على زر الإطلاق للتوجيه باتجاه مؤشر تصويب سلاحك. استخدم الإطلاق البديل للإيقاف مبكرًا.",
-							"de-DE": "RÜSTE <whitebold>Flut</> AUS. FEUERE, um eine Sicht blockierende Mauer nach vorn zu entsenden, die alle Spieler <debuffred>verlangsamt</>, die mit ihr in Kontakt kommen. HALTE FEUERN, um in Richtung deines Fadenkreuzes zu steuern. ALT. FEUERMODUS, um vorzeitig zu beenden.",
+							"de-DE": "RÜSTE <whitebold>Flut</> AUS. FEUERE, um eine sichtblockierende Mauer nach vorn zu entsenden, die alle Spieler <debuffred>verlangsamt</>, die mit ihr in Kontakt kommen. HALTE FEUERN, um in Richtung deines Fadenkreuzes zu steuern. ALT. FEUERMODUS, um vorzeitig zu beenden.",
 							"en-US": "EQUIP <whitebold>High Tide</>. FIRE to send forward a vision-blocking wall that <debuffred>slows</> all players who come in contact. HOLD FIRE to steer towards your crosshair. ALT FIRE to stop early.",
 							"es-ES": "EQUIPA <whitebold>Marea alta</>. DISPARA para lanzar hacia delante un muro que bloquea la visión y <debuffred>ralentiza</> a los jugadores que entren en contacto con él. MANTÉN PULSADO DISPARAR para dirigirla en la dirección de la mira. Utiliza el DISPARO ALTERNATIVO para detenerlo antes de tiempo.",
 							"es-MX": "EQUIPA la habilidad <whitebold>Marea Alta</>. DISPARA para lanzar un muro que bloquea la visión y <debuffred>ralentiza</> a los jugadores que lo atraviesan. MANTÉN PRESIONADO EL DISPARO para dirigirlo en la dirección de tu retícula. Usa el DISPARO SECUNDARIO para detener el muro antes.",
@@ -3764,7 +3764,7 @@
 							"pt-BR": "EQUIPE <whitebold>Maré Alta</>. DISPARE para lançar uma parede à frente que bloqueia a visão e <debuffred>causa Lentidão</> a quem entrar em contato com ela. SEGURE O DISPARO para guiar em direção à sua retícula. Use o DISPARO ALTERNATIVO para parar antes.",
 							"ru-RU": "Выбирает <whitebold>Гребень волны</>. Нажмите кнопку ОГОНЬ, чтобы создать стену, блокирующую обзор и <debuffred>замедляющую</> всех игроков, которые с ней соприкасаются. Удерживайте кнопку ОГОНЬ, чтобы стена двигалась в направлении вашего прицела. Нажмите кнопку АЛЬТ. ОГОНЬ, чтобы прекратить создание стены.",
 							"th-TH": "ติดตั้ง <whitebold>High Tide</> กดยิงเพื่อปล่อยกำแพงบดบังทัศนวิสัยออกไปข้างหน้า ซึ่งจะ<debuffred>สโลว์</>ผู้เล่นทุกคนที่สัมผัสโดน กดยิงค้างไว้เพื่อควบคุมทิศทางตามตำแหน่งเป้าเล็งของคุณ กดโหมดยิงเสริมเพื่อหยุดก่อนกำหนด",
-							"tr-TR": "<whitebold>Taşkın</>'ı KUŞAN. Görüşü engelleyen ve temas eden tüm oyuncuları <debuffred>yavaşlatan</> bir duvarı ileri doğru göndermek için ATEŞ ET. Nişangâhının baktığı tarafa doğru yönlendirmek için ATEŞ ET'i BASILI TUT. Erken durdurmak için ALT. ATIŞ kullan.",
+							"tr-TR": "<whitebold>Taşkın</>'ı KUŞAN. Görüş engelleyen ve temas eden tüm oyuncuları <debuffred>yavaşlatan</> bir duvarı ileri göndermek için ATEŞ ET. Nişangâhının baktığı tarafa doğru yönlendirmek için ATEŞ DÜĞMESİNİ BASILI TUT. Erken durdurmak için ALT. ATIŞ kullan.",
 							"vi-VN": "TRANG BỊ <whitebold>Thủy Triều Dâng Trào</>. BẮN để phóng ra phía trước một bức tường chắn tầm nhìn sẽ <debuffred>làm chậm</> tất cả người chơi chạm vào. GIỮ BẮN để điều khiển hướng di chuyển theo tâm ngắm của bạn. BẮN PHỤ để ngắt sớm.",
 							"zh-CN": "【装备】<whitebold>狂潮</>。按【射击】向前发射一道可阻挡视野的水墙，并使所有接触到的玩家<debuffred>减速</>。【按住射击】可使其朝你准星的方向移动。按【辅助射击】可提前中断。",
 							"zh-TW": "「裝備」<whitebold>上古水牆</>。點擊「攻擊」向前釋放一面阻擋視線的牆，對所有接觸的玩家施加<debuffred>緩速</>。長按「攻擊」依照十字準星的方向轉彎。點擊「輔助攻擊」可提前停止。"
@@ -3812,7 +3812,7 @@
 							"fr-FR": "ÉQUIPEZ-vous de <whitebold>Tempête déferlante</>. TIREZ pour la lancer. Elle explose à l'atterrissage, <debuffred>rend myope</> et <debuffred>ralentit</> tous les joueurs.",
 							"id-ID": "EQUIP <whitebold>Storm Surge</>. Tekan FIRE untuk melempar. Meledak saat mendarat, menerapkan <debuffred>nearsight</> dan <debuffred>slow</> ke semua pemain.",
 							"it-IT": "EQUIPAGGIA <whitebold>Impeto tempestoso</>. Usa il FUOCO per lanciarlo. Esplode all'impatto, <debuffred>ANNEBBIANDO</> e <debuffred>RALLENTANDO</> tutti i giocatori.",
-							"ja-JP": "<whitebold>ストームサージ</>を構える。「発射」で投げる。着弾時に爆発し、すべてのエージェントを<debuffred>視界悪化</>状態と<debuffred>スロウ</>状態にする。",
+							"ja-JP": "<whitebold>ストームサージ</>を構える。「発射」で投げる。着弾時に爆発し、すべてのエージェントを<debuffred>視界悪化状態</>と<debuffred>スロウ状態</>にする。",
 							"ko-KR": "<whitebold>폭풍 쇄도</>를 장착합니다. 발사하면 던집니다. 지면에 닿으면 폭발하여 모든 플레이어의 <debuffred>시야를 제한</>하고 <debuffred>둔화</>시킵니다.",
 							"pl-PL": "WYPOSAŻ <whitebold>Burzowe Przepięcie</>. STRZEL, by rzucić. Eksploduje przy lądowaniu, nakładając <debuffred>krótkowzroczność</> i <debuffred>spowalniając</> wszystkich graczy.",
 							"pt-BR": "EQUIPE um <whitebold>Temporal</>. DISPARE para lançar. Explode ao aterrissar, causando <debuffred>Visão Turva</> e <debuffred>Lentidão</> a todos os jogadores.",
@@ -3872,7 +3872,7 @@
 							"pt-BR": "ENTRE nas Profundezas. REATIVE para lançar uma fumaça. SEGURE o DISPARO/DISPARO ALTERNATIVO para ajustar a distância. RECARREGUE para alternar a visão. Após conjurar, REATIVE para transformar a fumaça em um escudo destrutível.",
 							"ru-RU": "Опускается на глубину. Нажмите кнопку умения еще раз, чтобы создать дымовую завесу. Регулируйте дальность, удерживая кнопку ОГОНЬ или АЛЬТ. ОГОНЬ. Нажмите кнопку ПЕРЕЗАРЯДКИ, чтобы сменить вид. После применения нажмите кнопку умения еще раз, чтобы превратить завесу в уничтожаемый щит.",
 							"th-TH": "เข้าสู่ The Deep กดใช้งานอีกครั้งเพื่อปล่อยควัน กดยิง/โหมดยิงเสริมค้างไว้เพื่อปรับเปลี่ยนระยะทาง กดรีโหลดเพื่อสับเปลี่ยนมุมมอง หลังจากร่ายแล้ว กดใช้งานอีกครั้งเพื่อเปลี่ยนควันให้กลายเป็นโล่ที่ทำลายได้",
-							"tr-TR": "Derinliklere GİR. Duman kullanmak için TEKRAR ETKİNLEŞTİR. Mesafeyi ayarlamak için ATEŞ ET'i veya ALT. ATIŞ'ı BASILI TUT. Görünüşü değiştirmek için DOLDURMA'ya bas. Kullandıktan sonra dumanı yok edilebilir bir kalkana dönüştürmek için TEKRAR ETKİNLEŞTİR.",
+							"tr-TR": "Derinliklere GİR. Duman kullanmak için TEKRAR ETKİNLEŞTİR. Mesafeyi ayarlamak için ATEŞ veya ALT. ATIŞ DÜĞMESİNİ BASILI TUT. Görüşü değiştirmek için DOLDURMA DÜĞMESİNE BAS. Kullandıktan sonra dumanı yok edilebilir bir kalkana dönüştürmek için TEKRAR ETKİNLEŞTİR.",
 							"vi-VN": "TIẾN VÀO Vực Sâu. TÁI KÍCH HOẠT để tung khói. GIỮ BẮN/BẮN PHỤ để điều chỉnh khoảng cách. THAY ĐẠN để chuyển đổi góc nhìn. Sau khi tung chiêu, TÁI KÍCH HOẠT để biến cụm khói thành một lá chắn có thể bị phá hủy.",
 							"zh-CN": "【进入】深海视界。【再次激活】即可释放烟雾。按住【射击】/【辅助射击】可调整距离。按【换弹】可切换视野。释放后，【再次激活】即可将烟雾转化为可被摧毁的护盾。",
 							"zh-TW": "進入深淵。「再次啟動」來釋放煙霧。長按「攻擊」/「輔助攻擊」來調整距離。點擊「填彈」切換視角。施放後，「再次啟動」可將煙霧轉化為可被摧毀的護盾。"
@@ -3913,20 +3913,20 @@
 						"localizedByCulture":
 						{
 							"ar-AE": "تجهّز بقدرة <whitebold>تصفية الحساب</>. أطلق لتدفع إلى الأمام جدارًا يحجب الرؤية ويسبب <debuffred>ضعف البصر</> وكذلك <debuffred>الإبطاء</> لجميع اللاعبين الذين يلامسونه. أعد التفعيل لإيقاف الجدار مبكرًا.",
-							"de-DE": "RÜSTE <whitebold>Gissung</> AUS. FEUERE, um eine Sicht blockierende Mauer nach vorn zu schieben, die bei allen Spielern, die mit ihr in Kontakt kommen, für <debuffred>eingeschränkte Sicht</> sorgt und sie <debuffred>verlangsamt</>. REAKTIVIERE, um die Mauer vorzeitig aufzuheben.",
+							"de-DE": "RÜSTE <whitebold>Gissung</> AUS. FEUERE, um eine sichtblockierende Mauer nach vorn zu schieben, die bei allen Spielern, die mit ihr in Kontakt kommen, für <debuffred>eingeschränkte Sicht</> sorgt und sie <debuffred>verlangsamt</>. REAKTIVIERE, um die Mauer vorzeitig aufzuheben.",
 							"en-US": "EQUIP <whitebold>Reckoning</>. FIRE to push forward a vision-blocking wall that <debuffred>nearsights</> and <debuffred>slows</> all players who come in contact. REACTIVATE to stop the wall early.",
 							"es-ES": "EQUIPA <whitebold>Ajuste de cuentas</>. DISPARA para lanzar hacia delante un muro que <debuffred>limita la visión</> y <debuffred>ralentiza</> a los jugadores que entren en contacto con él. REACTIVA la habilidad para detener el muro antes.",
 							"es-MX": "EQUIPA la habilidad <whitebold>Cataclismo</>. DISPARA para lanzar un muro que bloquea la visión, <debuffred>ofusca</> y <debuffred>ralentiza</> a los jugadores que entren en contacto. REACTIVA para detener el muro antes.",
 							"fr-FR": "ÉQUIPEZ-vous de <whitebold>Raz-de-marée</>. TIREZ pour envoyer un mur bloquant la vision qui <debuffred>rend myopes</> et <debuffred>ralentit</> tous les joueurs au contact. RÉACTIVEZ pour arrêter le mur prématurément.",
 							"id-ID": "EQUIP <whitebold>Reckoning</>. Tekan FIRE untuk push dinding penghalang pandangan yang menerapkan <debuffred>nearsight</> dan <debuffred>slow</> ke semua pemain yang bersentuhan dengannya. AKTIFKAN ULANG untuk menghentikan dinding lebih awal.",
 							"it-IT": "EQUIPAGGIA <whitebold>Resa dei conti</>. Usa il FUOCO per proiettare in avanti un muro che blocca la visuale e <debuffred>ANNEBBIA</> e <debuffred>RALLENTA</> tutti i giocatori che lo attraversano. RIATTIVA per fermare il muro in anticipo.",
-							"ja-JP": "<whitebold>レコニング</>を構える。「発射」で前方に進む視界を防ぐ壁を発生させる。壁に当たったエージェントに<debuffred>視界悪化</>状態と<debuffred>スロウ</>状態を付与する。「再発動」で早めに壁を停止できる。",
+							"ja-JP": "<whitebold>レコニング</>を構える。「発射」で前方に進む視界を防ぐ壁を発生させる。壁に当たったエージェントに<debuffred>視界悪化状態</>と<debuffred>スロウ状態</>を付与する。「再発動」で早めに壁を停止できる。",
 							"ko-KR": "<whitebold>심판</>을 장착합니다. 발사하면 시야를 차단하는 장벽을 전방으로 내보냅니다. 장벽에 닿은 모든 플레이어는 <debuffred>시야가 제한</>되고 <debuffred>둔화</>됩니다. 재사용 시 장벽이 일찍 멈춥니다.",
 							"pl-PL": "WYPOSAŻ <whitebold>Rozrachunek</>. STRZEL, by postawić przed sobą blokującą wizję ścianę, która nakłada <debuffred>krótkowzroczność</> i <debuffred>spowalnia</> wszystkich graczy mających z nią kontakt. AKTYWUJ PONOWNIE, aby spowodować wcześniejsze zatrzymanie ściany.",
 							"pt-BR": "EQUIPE <whitebold>Acerto de Contas</>. DISPARE para lançar uma parede à frente que bloqueia a visão e causa <debuffred>Visão Turva</> e <debuffred>Lentidão</> a quem entrar em contato com ela. REATIVE para interromper a parede antes.",
-							"ru-RU": "Выбирает <whitebold>Расчет курса</>. Нажмите кнопку ОГОНЬ, чтобы создать блокирующую обзор стену, которая <debuffred>ограничивает обзор</> всем игрокам и <debuffred>замедляет</> их при контакте. Нажмите кнопку умения снова, чтобы прекратить создание стены.",
+							"ru-RU": "Выбирает <whitebold>Расчет курса</>. Нажмите кнопку ОГОНЬ, чтобы создать блокирующую обзор стену, которая <debuffred>замедляет</> всех игроков при контакте и <debuffred>ограничивает им обзор</>. Нажмите кнопку умения снова, чтобы прекратить создание стены.",
 							"th-TH": "ติดตั้ง <whitebold>Reckoning</> กดยิงเพื่อดันกำแพงบดบังทัศนวิสัยไปข้างหน้า ซึ่งจะมอบสถานะ<debuffred>จำกัดการมองเห็น</>และ<debuffred>สโลว์</>แก่ผู้เล่นทุกคนที่สัมผัสโดน กดใช้งานอีกครั้งเพื่อหยุดกำแพงก่อนกำหนด",
-							"tr-TR": "<whitebold>Kaynama Noktası</>'nı KUŞAN. Görüşü engelleyen ve temas eden tüm oyuncuların <debuffred>görüşünü kısıtlayıp</> <debuffred>yavaşlatan</> bir duvar göndermek için ATEŞ ET. Duvarı erken durdurmak için TEKRAR ETKİNLEŞTİR.",
+							"tr-TR": "<whitebold>Kaynama Noktası</>'nı KUŞAN. Görüş engelleyen ve temas eden tüm oyuncuların <debuffred>görüşünü kısıtlayıp</> <debuffred>yavaşlatan</> bir duvarı ileri göndermek için ATEŞ ET. Duvarı erken durdurmak için TEKRAR ETKİNLEŞTİR.",
 							"vi-VN": "TRANG BỊ <whitebold>Thủy Nộ</>. BẮN để phóng ra phía trước một bức tường chắn tầm nhìn sẽ <debuffred>hạn chế tầm nhìn</> và <debuffred>làm chậm</> tất cả người chơi chạm vào. TÁI KÍCH HOẠT để dừng tường sớm.",
 							"zh-CN": "【装备】<whitebold>怒涛</>。按【射击】向前推出一道可阻挡视野的水墙，并使所有接触到的玩家<debuffred>视野收缩</>和<debuffred>减速</>。【再次激活】即可使水墙提前停止。",
 							"zh-TW": "「裝備」<whitebold>湧泉審判</>。點擊「攻擊」向前釋放一面<debuffred>限制視野</>的牆，對所有接觸的玩家施加<debuffred>緩速</>效果。「再次啟動」可讓牆面提前停止前進。"
@@ -4689,7 +4689,7 @@
 							"ko-KR": "<whitebold>진형 붕괴</>를 장착합니다. 발사하면 던집니다. 보조 공격 시 <whitebold>진형 붕괴</>를 준비합니다. 재사용 시 조준점 방향으로 <whitebold>진형 붕괴</>를 유도합니다. 표면에 닿거나 일정 시간이 지나면 폭발하며, 모든 플레이어를 중심으로 <debuffred>끌어당깁니다</>. 플레이어가 표면이나 다른 플레이어와 충돌하면 <debuffred>뇌진탕</>을 일으킵니다.\r\n\r\n2킬마다 초기화됩니다.",
 							"pl-PL": "WYPOSAŻ <whitebold>Przemieszczenie</>. STRZEL, by rzucić. Naciśnij ALT. STRZAŁ, aby je przygotować. AKTYWUJ PONOWNIE, aby skierować je w stronę celownika. Wybucha po zetknięciu z dowolną powierzchnią lub po chwili, <debuffred>przyciągając</> wszystkich graczy do środka. Zderzenie z powierzchnią lub innym graczem powoduje <debuffred>ogłuszenie</>.\r\n\r\nOdnawia się co dwa zabójstwa.",
 							"pt-BR": "EQUIPE <whitebold>Deslocamento</>. DISPARE para lançar ou use o DISPARO ALTERNATIVO para preparar. REATIVE para direcionar para a sua retícula. Explode em qualquer superfície ou após um tempo, <debuffred>puxando</> todos os jogadores em direção ao centro e causando <debuffred>Concussão</> se colidirem com uma superfície ou com outro jogador.\r\n\r\nA habilidade é redefinida a cada dois abates.",
-							"ru-RU": "Выбирает <whitebold>Смещение</>. Нажмите кнопку ОГОНЬ для броска. Нажмите кнопку АЛЬТ. ОГОНЬ для подготовки. Нажмите кнопку умения снова, чтобы заряд двигался в направлении вашего прицела. После задержки или на любой поверхности взрывается, <debuffred>притягивая</> всех игроков к центру и <debuffred>оглушая</> их при столкновении с поверхностью или другим игроком.\r\n\r\nВосстанавливается после каждых двух убийств.",
+							"ru-RU": "Выбирает <whitebold>Движущую силу</>. Нажмите кнопку ОГОНЬ для броска. Нажмите кнопку АЛЬТ. ОГОНЬ для подготовки. Нажмите кнопку умения снова, чтобы заряд двигался в направлении вашего прицела. После задержки или на любой поверхности взрывается, <debuffred>притягивая</> всех игроков к центру и <debuffred>оглушая</> их при столкновении с поверхностью или другим игроком.\r\n\r\nВосстанавливается после каждых двух убийств.",
 							"th-TH": "ติดตั้ง <whitebold>Displacement</> กดยิงเพื่อขว้าง กดโหมดยิงเสริมเพื่อเตรียมพร้อมแทน กดใช้อีกครั้งเพื่อควบคุมให้พุ่งไปยังเป้าเล็งของคุณ ระเบิดเมื่อกระทบกับพื้นผิวใด ๆ หรือหลังจากดีเลย์ครู่หนึ่ง <debuffred>ดึง</>ผู้เล่นทั้งหมดเข้าสู่จุดศูนย์กลางและมอบสถานะ<debuffred>กระทบกระเทือน</>ให้เมื่อชนเข้ากับพื้นผิวใด ๆ หรือผู้เล่นคนอื่น\r\n\r\nรีเซ็ตทุก ๆ สองคิล",
 							"tr-TR": "<whitebold>Yerinden Et</>'i KUŞAN. Fırlatmak için ATEŞ ET. Hazırlamak içinse ALT. ATIŞ kullan. Nişangâhının baktığı tarafa doğru yönlendirmek için TEKRAR ETKİNLEŞTİR. Herhangi bir yüzeye çarptığında veya kısa bir gecikmeden sonra patlayarak tüm oyuncuları merkeze doğru <debuffred>çeker</> ve bir yüzeye ya da başka bir oyuncuya çarpmaları halinde onları <debuffred>sersemletir</>.\r\n\r\nHer iki skorda bir sıfırlanır.",
 							"vi-VN": "TRANG BỊ <whitebold>Chuyển Dời</>. BẮN để ném. BẮN PHỤ để chuẩn bị. TÁI KÍCH HOẠT để định hướng nó về phía tâm ngắm. Phát nổ khi chạm bất kỳ bề mặt nào hoặc sau một khoảng trễ, <debuffred>kéo</> tất cả người chơi vào tâm và <debuffred>làm choáng</> nếu họ va chạm với bất kỳ bề mặt hoặc người chơi nào khác.\r\n\r\nHồi lại sau mỗi 2 mạng hạ gục.",
@@ -4715,7 +4715,7 @@
 							"ko-KR": "진형 붕괴",
 							"pl-PL": "Przemieszczenie",
 							"pt-BR": "Deslocamento",
-							"ru-RU": "Смещение",
+							"ru-RU": "Движущая сила",
 							"th-TH": "Displacement",
 							"tr-TR": "YERİNDEN ET",
 							"vi-VN": "Chuyển Dời",
@@ -4745,7 +4745,7 @@
 							"pt-BR": "Crie INSTANTANEAMENTE uma âncora. Se Hush estiver no ar, levita brevemente no lugar. Após um intervalo, se lança na direção da âncora.",
 							"ru-RU": "Мгновенно создает якорь. Если Hush находится в воздухе, то некоторое время парит на месте. После задержки Hush делает рывок к якорю.",
 							"th-TH": "สร้างจุดยึดขึ้นมาทันที ถ้า Hush อยู่กลางอากาศ จะลอยอยู่กับที่เป็นเวลาสั้น ๆ หลังจากดีเลย์ครู่หนึ่ง จะพุ่งตัวไปในทิศทางนั้น",
-							"tr-TR": "ANINDA bir dayanak noktası oluştur. Hush havadaysa kısa süreliğine olduğu yerde havada asılı kalır. Kısa bir gecikmenin ardından ona doğru atılır.",
+							"tr-TR": "ANINDA bir çekim noktası oluştur. Hush havadaysa kısa süreliğine olduğu yerde havada asılı kalır. Kısa bir gecikmenin ardından ona doğru atılır.",
 							"vi-VN": "LẬP TỨC tạo một mỏ neo. Nếu Hush đang ở trên không, Hush sẽ lơ lửng tại chỗ trong chốc lát. Sau một khoảng trễ, lao về phía mỏ neo.",
 							"zh-CN": "【立即】创造一个锚点。如果遐思位于空中，将短暂在原地悬浮。短暂延迟后，飞向锚点。",
 							"zh-TW": "立即建立錨點。如果靜在空中，會短暫於原地飄浮。短暫延遲後，朝錨點快速移動。"
@@ -4964,7 +4964,7 @@
 							"pt-BR": "EQUIPE <whitebold>Labareda</>. DISPARE para lançar uma parede de <whitebold>fogo</> que bloqueia a visão e causa <debuffred>dano</> a todos os jogadores. SEGURE O DISPARO para guiar em direção à sua retícula.",
 							"ru-RU": "Выбирает <whitebold>Пекло</>. Нажмите кнопку ОГОНЬ, чтобы создать <whitebold>огненную</> стену, блокирующую обзор и наносящую <debuffred>урон</> всем игрокам. Удерживайте кнопку ОГОНЬ, чтобы стена двигалась в направлении вашего прицела.",
 							"th-TH": "ติดตั้ง <whitebold>Blaze</> กดยิงเพื่อปล่อยกำแพง<whitebold>ไฟ</>ที่บดบังทัศนวิสัยไปข้างหน้า ซึ่งจะสร้าง<debuffred>ความเสียหาย</>แก่ผู้เล่นทุกคน กดยิงค้างไว้เพื่อควบคุมทิศทางตามตำแหน่งเป้าเล็งของคุณ",
-							"tr-TR": "<whitebold>Ateşten Duvar</>'ı KUŞAN. Görüş engelleyen ve tüm oyunculara <debuffred>hasar</> veren bir <whitebold>ateş</> duvarın göndermek için ATEŞ ET. Nişangâhının baktığı tarafa doğru yönlendirmek için ATEŞ ET'i BASILI TUT.",
+							"tr-TR": "<whitebold>Ateşten Duvar</>'ı KUŞAN. Görüş engelleyen ve tüm oyunculara <debuffred>hasar</> veren bir <whitebold>ateş</> duvarını ileri göndermek için ATEŞ ET. Nişangâhının baktığı tarafa doğru yönlendirmek için ATEŞ DÜĞMESİNİ BASILI TUT.",
 							"vi-VN": "TRANG BỊ <whitebold>Tường Lửa</>. BẮN để phóng về phía trước một bức tường <whitebold>lửa</> chắn tầm nhìn, gây <debuffred>sát thương</> lên tất cả người chơi. GIỮ BẮN để điều khiển hướng di chuyển theo tâm ngắm của bạn.",
 							"zh-CN": "【装备】<whitebold>火冒三丈</>。按【射击】向前发射一道可阻挡视野的<whitebold>火焰</>墙，对穿过它的所有玩家造成<debuffred>伤害</>。【按住射击】可使其朝你准星的方向移动。",
 							"zh-TW": "「裝備」<whitebold>燃焰之牆</>。點擊「攻擊」向前釋放一面阻擋視線的<whitebold>火焰</>牆，對所有玩家造成<debuffred>傷害</>。長按「攻擊」依照十字準星的方向轉彎。"
@@ -5393,13 +5393,13 @@
 							"fr-FR": "Obtenez INSTANTANÉMENT <teal>Évolution</>.\r\n\r\n<teal>Évolution</> octroie des effets de <teal>stimulant de combat</>, de <teal>soins</> continus et d'<teal>immunité</> à tous les malus et dégâts, à l'exception des armes.",
 							"id-ID": "SEKETIKA mendapatkan <teal>evolution</>.\r\n\r\n<teal>Evolution</> memberikan <teal>combat stim</>, <teal>healing</> terus-menerus, dan <teal>immunity</> terhadap semua debuff dan damage, kecuali senjata.",
 							"it-IT": "Ottieni IMMEDIATAMENTE <teal>Evoluzione</>.\r\n\r\n<teal>Evoluzione</> fornisce un effetto <teal>ENERGIZZANTE</>, <teal>CURE CONTINUE</> e <teal>IMMUNITÀ</> a ogni forma di debilitazione e di danni, ma non alle armi.",
-							"ja-JP": "<teal>エヴォリューション</>状態になる。\r\n\r\n<teal>エヴォリューション</>になると<teal>バトルスティム</>を獲得し、継続的に<teal>回復</>し、武器によるものを除くすべてのデバフやダメージを<teal>無効化</>する。",
+							"ja-JP": "<teal>エヴォリューション状態</>になる。\r\n\r\n<teal>エヴォリューション</>になると<teal>バトルスティム</>を獲得し、継続的に<teal>回復</>し、武器によるものを除くすべてのデバフやダメージを<teal>無効化</>する。",
 							"ko-KR": "즉시 <teal>진화</> 상태가 됩니다.\r\n\r\n<teal>진화</> 상태에서는 <teal>전투 자극제</> 및 지속적인 <teal>체력 회복</> 효과를 얻고 무기를 제외한 모든 해로운 효과와 피해에 <teal>면역</>이 됩니다.",
 							"pl-PL": "NATYCHMIAST zyskaj <teal>ewolucję</>.\r\n\r\n<teal>Ewolucja</> zapewnia <teal>stymulant bitewny</>, ciągłe <teal>leczenie</> oraz <teal>odporność</> na wszystkie osłabienia i obrażenia z wyjątkiem tych od broni.",
-							"pt-BR": "Receba INSTANTANEAMENTE <teal>Evolução</>.\r\n\r\n<teal>Evolução</> concede <teal>Estimulante de Combate</>, <teal>cura</> contínua e <teal>imunidade</> a todos os efeitos negativos e dano, exceto de armas.",
+							"pt-BR": "Receba <teal>Evolução</> INSTANTANEAMENTE.\r\n\r\n<teal>Evolução</> concede <teal>Estimulante de Combate</>, <teal>cura</> contínua e <teal>imunidade</> a todos os efeitos negativos e dano, exceto de armas.",
 							"ru-RU": "Мгновенно начинает <teal>мутировать</>.\r\n\r\n<teal>Эволюция</> дает эффект <teal>боевого стимулятора</>, постепенно восстанавливает <teal>здоровье</> и дает <teal>невосприимчивость</> ко всем отрицательным эффектам и видам урона, за исключением урона от оружия.",
 							"th-TH": "ได้รับ<teal>วิวัฒนาการ</>ทันที\r\n\r\n<teal>วิวัฒนาการ</>จะมอบ <teal>Combat Stim</> <teal>การฮีล</>อย่างต่อเนื่อง และมี<teal>ภูมิคุ้มกัน</>ต่อดีบัฟและความเสียหายทั้งหมด ยกเว้นอาวุธ",
-							"tr-TR": "ANINDA <teal>Evrim</> kazan.\r\n\r\n<teal>Evrim</> sayesinde <teal>kuvvetli savaş etkisi</>, sürekli <teal>iyileşme</> ve silahlar hariç tüm zayıflatmalara ve hasara karşı <teal>bağışıklık</> elde edersin.",
+							"tr-TR": "ANINDA <teal>evrim</> kazan.\r\n\r\n<teal>Evrim</> sayesinde <teal>kuvvetli savaş etkisi</>, sürekli <teal>iyileşme</> ve silahlar hariç tüm zayıflatmalara ve hasara karşı <teal>bağışıklık</> elde edersin.",
 							"vi-VN": "LẬP TỨC nhận <teal>tiến hóa</>.\r\n\r\n<teal>Tiến Hóa</> trao <teal>cường hóa hỏa lực</>, <teal>hồi máu</> liên tục và <teal>miễn nhiễm</> với mọi hiệu ứng bất lợi và sát thương, ngoại trừ vũ khí.",
 							"zh-CN": "【立即】进入<teal>进化</>状态。\r\n\r\n<teal>进化</>状态会提供<teal>作战强化</>、持续<teal>治疗</>，并使你<teal>免疫</>除武器外的减益效果和伤害。",
 							"zh-TW": "立即獲得<teal>終極突變</>。\r\n\r\n<teal>終極突變</>會施加<teal>激發戰意</>、持續<teal>治療</>，並且<teal>免疫</>所有減益效果與傷害，武器除外。"
@@ -5451,7 +5451,7 @@
 							"ko-KR": "파괴 가능한 <whitebold>목조르기</>를 장착합니다. 발사하면 던집니다. <whitebold>목조르기</>는 지면에 닿으면 <teal>은신</> 상태가 됩니다. 적이 범위 내 시야에 들어오면 발동하여 적의 <debuffred>청력을 약화</>시키고 <debuffred>부패</>시키며 <debuffred>속박</>합니다.\r\n\r\n구매 단계에서는 회수할 수 있습니다.",
 							"pl-PL": "WYPOSAŻ możliwe do zniszczenia <whitebold>Przyduszenie</>. STRZEL, by rzucić. <whitebold>Przyduszenie</> <teal>ukrywa się</> po wylądowaniu. Aktywuje się na pobliskich, widocznych wrogach w zasięgu, <debuffred>ogłuszając</>, <debuffred>nakładając rozpad</> i <debuffred>unieruchamiając</> ich.\r\n\r\nMożna wycofać podczas FAZY ZAKUPÓW.",
 							"pt-BR": "EQUIPE uma <whitebold>Imobilidade</> destrutível. DISPARE para lançar. A <whitebold>Imobilidade</> entra em <teal>furtividade</> após aterrissar. Ela é ativada por inimigos visíveis no alcance, <debuffred>ensurdecendo</>, <debuffred>deteriorando</> e <debuffred>prendendo</>-os.\r\n\r\nPode ser recuperada durante a FASE DE COMPRA.",
-							"ru-RU": "Выбирает уничтожаемое <whitebold>Удушение</>. Нажмите кнопку ОГОНЬ для броска. <whitebold>Удушение</> <teal>скрыто</> после приземления. Срабатывает при наличии видимых врагов в области действия, <debuffred>лишая слуха</> и накладывая на них <debuffred>порчу</>, а также <debuffred>удерживая</> противников.\r\n\r\nМожно отозвать во время фазы покупок.",
+							"ru-RU": "Выбирает уничтожаемое <whitebold>Удушение</>. Нажмите кнопку ОГОНЬ для броска. <whitebold>Удушение</> <teal>скрыто</> после приземления. Срабатывает при наличии видимых врагов в области действия, <debuffred>лишая слуха</> и <debuffred>удерживая</> противников, а также накладывая на них <debuffred>порчу</>.\r\n\r\nМожно отозвать во время фазы покупок.",
 							"th-TH": "ติดตั้ง <whitebold>Chokehold</> ที่ทำลายได้ กดยิงเพื่อขว้าง <whitebold>Chokehold</> จะ<teal>ซ่อนตัว</>หลังจากตกถึงพื้น ทำงานเมื่อศัตรูที่มองเห็นได้อยู่ในระยะใกล้เคียง มอบสถานะ<debuffred>ถูกจำกัดการได้ยิน</> <debuffred>เสื่อมสลาย</> และ<debuffred>ตรึง</>แก่ศัตรู\r\n\r\nเรียกคืนได้ในช่วงการซื้อ",
 							"tr-TR": "Yok edilebilir bir <whitebold>Darboğaz</> KUŞAN. Fırlatmak için ATEŞ ET. <whitebold>Darboğaz</> yerleştirildikten sonra <teal>görünmez olur</>. Menzil içindeki görünür düşmanların yakınında tetiklenerek düşmanları <debuffred>sağır eder</>, onlara <debuffred>çürüme</> uygular ve onları <debuffred>bağlar</>.\r\n\r\nSATIN ALMA EVRESİ'nde geri alınabilir.",
 							"vi-VN": "TRANG BỊ một <whitebold>Khóa Cứng</> có thể bị phá hủy. BẮN để ném. <whitebold>Khóa Cứng</> <teal>tàng hình</> sau khi đáp xuống. Kích hoạt khi có kẻ địch lộ diện ở gần trong phạm vi, <debuffred>vô hiệu hóa thính giác</>, <debuffred>phân rã</> và <debuffred>giữ chân</> kẻ địch.\r\n\r\nCó thể thu lại trong GIAI ĐOẠN MUA ĐỒ.",
@@ -6147,27 +6147,27 @@
 				{
 					"description":
 					{
-						"defaultText": "EQUIP an <whitebold>Undercut</>. FIRE to send it forward. Applies <debuffred>suppress</> and <debuffred>vulnerable</> to all players.",
+						"defaultText": "EQUIP <whitebold>Undercut</>. FIRE to send it forward. Applies <debuffred>suppress</> and <debuffred>vulnerable</> to all players.",
 						"localizedByCulture":
 						{
 							"ar-AE": "تجهّز بقدرة <whitebold>التقويض</>. أطلق لإرسالها نحو الأمام. تطبق تأثير <debuffred>القمع</> وتأثير <debuffred>الهشاشة</> على جميع اللاعبين.",
-							"de-DE": "RÜSTE einen <whitebold>Molekularblitz</> AUS. FEUERE, um ihn auszusenden. Belegt alle Spieler mit <debuffred>Unterdrückung</> und macht sie <debuffred>verwundbar</>.",
-							"en-US": "EQUIP an <whitebold>Undercut</>. FIRE to send it forward. Applies <debuffred>suppress</> and <debuffred>vulnerable</> to all players.",
+							"de-DE": "RÜSTE <whitebold>Molekularblitz</> AUS. FEUERE, um ihn auszusenden. Belegt alle Spieler mit <debuffred>Unterdrückung</> und macht sie <debuffred>verwundbar</>.",
+							"en-US": "EQUIP <whitebold>Undercut</>. FIRE to send it forward. Applies <debuffred>suppress</> and <debuffred>vulnerable</> to all players.",
 							"es-ES": "EQUIPA <whitebold>Socavar</>. DISPARA para lanzarlo hacia adelante. <debuffred>Suprime</> y aplica <debuffred>vulnerabilidad</> a todos los jugadores.",
 							"es-MX": "EQUIPA un <whitebold>Recorte</>. DISPARA para enviarlo hacia adelante. Aplica <debuffred>supresión</> y <debuffred>vulnerable</> a todos los jugadores.",
-							"fr-FR": "ÉQUIPEZ-vous de la compétence <whitebold>Sape</>. TIREZ pour la lancer devant vous. <debuffred>Neutralise</> et rend tous les joueurs <debuffred>vulnérables</>.",
+							"fr-FR": "ÉQUIPEZ-vous de <whitebold>Sape</>. TIREZ pour la lancer devant vous. <debuffred>Neutralise</> et rend tous les joueurs <debuffred>vulnérables</>.",
 							"id-ID": "EQUIP <whitebold>Undercut</>. Tekan FIRE untuk menerbangkannya ke depan. Menerapkan <debuffred>suppress</> dan <debuffred>vulnerable</> ke semua pemain.",
-							"it-IT": "EQUIPAGGIA una <whitebold>Riduzione</>. Usa il FUOCO per mandarla in avanti. Applica <debuffred>SOPPRESSIONE</> e <debuffred>VULNERABILITÀ</> a tutti i giocatori.",
-							"ja-JP": "<whitebold>アンダーカット</>を構える。「発射」で前方に放つ。すべてのエージェントに<debuffred>抑制</>状態と<debuffred>弱体化</>を付与する。",
+							"it-IT": "EQUIPAGGIA <whitebold>Riduzione</>. Usa il FUOCO per mandarla in avanti. Applica <debuffred>SOPPRESSIONE</> e <debuffred>VULNERABILITÀ</> a tutti i giocatori.",
+							"ja-JP": "<whitebold>アンダーカット</>を構える。「発射」で前方に放つ。すべてのエージェントに<debuffred>抑制状態</>と<debuffred>弱体化</>を付与する。",
 							"ko-KR": "<whitebold>약화</>를 장착합니다. 발사하면 전방으로 보냅니다. 모든 플레이어를 <debuffred>제압</>하고 <debuffred>취약</> 상태로 만듭니다.",
 							"pl-PL": "WYPOSAŻ <whitebold>Podcięcie</>. STRZEL, by wysłać do walki. Nakłada <debuffred>unieruchomienie</> i <debuffred>podatność</> na wszystkich graczy.",
-							"pt-BR": "EQUIPE uma <whitebold>Centelha Debilitante</>. DISPARE para lançar. Aplica <debuffred>Supressão</> e <debuffred>Vulnerável</> a todos os jogadores.",
+							"pt-BR": "EQUIPE <whitebold>Centelha Debilitante</>. DISPARE para lançar. Aplica <debuffred>Supressão</> e <debuffred>Vulnerável</> a todos os jogadores.",
 							"ru-RU": "Выбирает <whitebold>Дестабилизацию</>. Нажмите кнопку ОГОНЬ, чтобы запустить. <debuffred>Подавляет</> всех игроков и делает их <debuffred>уязвимыми</>.",
 							"th-TH": "ติดตั้ง <whitebold>Undercut</> กดยิงเพื่อปล่อยออกไปข้างหน้า มอบสถานะ<debuffred>ยับยั้งพลัง</>และ<debuffred>เปราะบาง</>แก่ผู้เล่นทุกคน",
 							"tr-TR": "<whitebold>Garez</>'i KUŞAN. İleri göndermek için ATEŞ ET. Tüm oyunculara <debuffred>sindirme</> uygular ve onları <debuffred>savunmasız</> bırakır.",
-							"vi-VN": "TRANG BỊ một tia <whitebold>Xuyên Tâm</>. BẮN để phóng nó ra trước. Gây <debuffred>áp chế</> và <debuffred>suy yếu</> lên tất cả người chơi.",
+							"vi-VN": "TRANG BỊ <whitebold>Xuyên Tâm</>. BẮN để phóng nó ra trước. Gây <debuffred>áp chế</> và <debuffred>suy yếu</> lên tất cả người chơi.",
 							"zh-CN": "【装备】<whitebold>稳态剥离</>。按【射击】将其放出。对范围内的所有玩家施加<debuffred>压制</>和<debuffred>易伤</>效果。",
-							"zh-TW": "「裝備」一個<whitebold>削減</>。點擊「攻擊」，即可向前放出。對所有玩家施加<debuffred>壓制</>和<debuffred>衰弱</>效果。"
+							"zh-TW": "「裝備」<whitebold>削減</>。點擊「攻擊」，即可向前放出。對所有玩家施加<debuffred>壓制</>和<debuffred>衰弱</>效果。"
 						}
 					},
 					"label": "0E38B510-41A8-5780-5E8F-568B2A4F2D6C_Ability1",
@@ -6218,7 +6218,7 @@
 							"pt-BR": "EQUIPE <whitebold>Contrato de Abate</>. DISPARE para lançar uma zona que puxa você e o primeiro inimigo atingido para um duelo.\r\n\r\nCanaliza <whitebold>Foco</> no início de um duelo.",
 							"ru-RU": "Выбирает <whitebold>Контракт на убийство</>. Нажмите кнопку ОГОНЬ, чтобы запустить зону, которая переносит вас и первого пораженного врага на арену для поединка.\r\n\r\nИнициирует <whitebold>фокусирование</> в начале дуэли.",
 							"th-TH": "ติดตั้ง <whitebold>Kill Contract</> กดยิงเพื่อปล่อยพื้นที่ออกไปข้างหน้า ซึ่งจะดึงตัวคุณและศัตรูคนแรกที่โดนเข้าไปสู่การดวล\r\n\r\nเข้าสู่สถานะ<whitebold>ตั้งสมาธิ</>เมื่อเริ่มต้นการดวล",
-							"tr-TR": "<whitebold>Kiralık Katil</>'i KUŞAN. İlk isabet ettiği düşmanı düelloya çeken bir alan göndermek için ATEŞ ET.\r\n\r\nDüelloların başlangıcında <whitebold>Odaklanmaya</> başlarsın.",
+							"tr-TR": "<whitebold>Kiralık Katil</>'i KUŞAN. İlk isabet ettiği düşmanı düelloya çeken bir alanı ileri göndermek için ATEŞ ET.\r\n\r\nDüelloların başlangıcında <whitebold>Odaklanmaya</> başlarsın.",
 							"vi-VN": "TRANG BỊ <whitebold>Giao Kèo Chết Chóc</>. BẮN để phóng về phía trước một vùng kéo bạn và kẻ địch đầu tiên trúng phải vào một trận đấu tay đôi.\r\n\r\nVận sức <whitebold>Tập Trung</> ở đầu trận đấu tay đôi.",
 							"zh-CN": "【装备】<whitebold>决斗通牒</>。按【射击】向前释放一片区域，将你和命中的首名敌人拉入一场一对一的决斗。\r\n\r\n在决斗开始时集中意念，进入<whitebold>心流</>状态。",
 							"zh-TW": "「裝備」<whitebold>決滅</>。點擊「攻擊」向前生成一個區域，將命中的第一位對手與自身拉進決鬥。\r\n\r\n在決鬥開始時施展<whitebold>專注</>。"
@@ -6339,7 +6339,7 @@
 						"localizedByCulture":
 						{
 							"ar-AE": "إجراء احتياطي",
-							"de-DE": "Vorsichtsmaßnahme",
+							"de-DE": "Vorsichtsmassnahme",
 							"en-US": "Contingency",
 							"es-ES": "Contingencia",
 							"es-MX": "Contingencia",
@@ -6374,7 +6374,7 @@
 							"fr-FR": "Une fois <whitebold>concentré</>, vous rechargez plus rapidement et vous faites apparaître des orbes d'énergie destructibles sur les ennemis morts qu'Iso a blessés ou tués.\r\n\r\nLorsque vous tirez sur un orbe d'énergie, vous recevez un bouclier qui absorbe une salve de dégâts et réinitialise la <whitebold>concentration</>.",
 							"id-ID": "Saat dalam kondisi <whitebold>Focus</>, reload lebih cepat dan munculkan bola energi yang bisa dihancurkan dari musuh yang telah diberi damage atau di-kill oleh Iso.\r\n\r\nSaat bola energi ditembakkan, berikan shield yang memblokir satu kali damage dan me-refresh <whitebold>Focus</>.",
 							"it-IT": "Durante la <whitebold>Concentrazione</>, Iso ricarica più velocemente e genera sfere di energia distruttibili dai nemici uccisi o danneggiati da lui.\r\n\r\nQuando colpisce una sfera di energia, ottiene uno scudo che blocca un singolo evento di danno e ripristina la <whitebold>Concentrazione</>.",
-							"ja-JP": "<whitebold>フォーカス</>中はリロードが速くなり、アイソが敵にダメージを与えたり倒したりすると破壊可能なエネルギーオーブが生成される。\r\n\r\nエネルギーオーブを撃つと、次に受けるダメージを1回分無効化するシールドを獲得し、<whitebold>フォーカス</>状態が更新される。",
+							"ja-JP": "<whitebold>フォーカス</>中はリロードが速くなり、アイソが敵にダメージを与えたり倒したりすると破壊可能なエネルギーオーブが生成される。\r\n\r\nエネルギーオーブを撃つと、次に受けるダメージを1回分無効化するシールドを獲得し、<whitebold>フォーカス状態</>が更新される。",
 							"ko-KR": "<whitebold>집중</> 상태가 되면 재장전이 빨라지며, 아이소가 처치하거나 아이소에게 피해를 입고 쓰러진 적에게서 파괴 가능한 에너지 구슬이 생성됩니다.\r\n\r\n에너지 구슬을 쏘면 모든 유형의 피해를 한 번 흡수하는 보호막을 얻고 <whitebold>집중</> 상태가 초기화됩니다.",
 							"pl-PL": "Gdy Iso jest w stanie <whitebold>skupienia</>, przeładowuje szybciej i tworzy możliwe do zniszczenia kule energii z martwych wrogów, którym zadał obrażenia lub których zabił.\r\n\r\nGdy kula energii zostanie wystrzelona, przyznaje osłonkę, która blokuje jedno wystąpienie obrażeń, i odnawia <whitebold>skupienie</>.",
 							"pt-BR": "Enquanto estiver com <whitebold>Foco</>, recarregará mais rápido e criará orbes de energia destrutíveis a partir de inimigos que sofrerem dano de Iso ou forem abatidos por ele.\r\n\r\nAo destruir um orbe de energia, recebe um escudo que bloqueia uma instância de dano e renova o <whitebold>Foco</>.",
@@ -6647,7 +6647,7 @@
 							"fr-FR": "ÉQUIPEZ-vous de <whitebold>Trouble-fête</>. TIREZ pour le lancer. Il explose à l'atterrissage, <debuffred>désagrégeant</> tous les joueurs.",
 							"id-ID": "EQUIP <whitebold>Meddle</>. Tekan FIRE untuk melempar. Meledak saat mendarat, membuat semua pemain terkena <debuffred>decay</>.",
 							"it-IT": "EQUIPAGGIA <whitebold>Interferenza</>. Usa il FUOCO per lanciarlo. Esplode all'impatto, <debuffred>DETERIORANDO</> tutti i giocatori coinvolti.",
-							"ja-JP": "<whitebold>メドル</>を構える。「発射」で投げる。着弾時に爆発し、すべてのエージェントを<debuffred>衰弱</>状態にする。",
+							"ja-JP": "<whitebold>メドル</>を構える。「発射」で投げる。着弾時に爆発し、すべてのエージェントを<debuffred>衰弱状態</>にする。",
 							"ko-KR": "<whitebold>간섭</>을 장착합니다. 발사하면 던집니다. 지면에 닿으면 폭발하여 모든 플레이어를 <debuffred>부패</>시킵니다.",
 							"pl-PL": "WYPOSAŻ <whitebold>Zamęt</>. STRZEL, by rzucić. Eksploduje przy lądowaniu, <debuffred>nakładając rozpad</> na wszystkich graczy.",
 							"pt-BR": "EQUIPE <whitebold>Desvitalização</>. DISPARE para lançar. Explode ao aterrissar, <debuffred>deteriorando</> todos os jogadores.",
@@ -6758,7 +6758,7 @@
 							"fr-FR": "Consommez INSTANTANÉMENT du carburant pour obtenir de l'<teal>accélération</>. RÉACTIVEZ pour annuler. Utilisez TIR SECONDAIRE pour glisser vers l'avant ou dans votre direction de déplacement.\r\n\r\nLa glissade se réinitialise toutes les 2 éliminations.",
 							"id-ID": "SEKETIKA menggunakan fuel untuk mendapatkan <teal>haste</>. AKTIFKAN ULANG untuk membatalkan. Tekan ALT FIRE untuk meluncur ke depan atau ke arah gerakanmu.\r\n\r\nLuncuran direset tiap dua kill.",
 							"it-IT": "Consuma IMMEDIATAMENTE carburante per ottenere <teal>VELOCITÀ</>. RIATTIVA per annullare. Usa il FUOCO ALTERNATIVO per scivolare in avanti o nella direzione in cui ti muovi.\r\n\r\nLa scivolata si ripristina ogni due uccisioni.",
-							"ja-JP": "燃料を消費して<teal>移動速度が増す</>状態になる。「再発動」でキャンセルする。「オルト射撃」で前方か移動している方向にスライディングする。\r\n\r\nスライディングは敵を2回キルするたびにリセットされる。",
+							"ja-JP": "燃料を消費して<teal>移動速度が増す状態</>になる。「再発動」でキャンセルする。「オルト射撃」で前方か移動している方向にスライディングする。\r\n\r\nスライディングは敵を2回キルするたびにリセットされる。",
 							"ko-KR": "즉시 배터리 게이지를 소모해 <teal>이동 속도 상승</> 효과를 얻습니다. 재사용 시 취소됩니다. 보조 공격 시 전방 또는 이동 방향으로 슬라이드합니다.\r\n\r\n슬라이드는 2킬마다 초기화됩니다.",
 							"pl-PL": "NATYCHMIAST zużyj paliwo, aby zyskać <teal>przyspieszenie</>. AKTYWUJ PONOWNIE, by anulować. Naciśnij ALT. STRZAŁ, by ślizgać się do przodu lub w kierunku ruchu.\r\n\r\nOdnawia się co dwa zabójstwa.",
 							"pt-BR": "Consuma combustível INSTANTANEAMENTE para receber <teal>aceleração</>. REATIVE para cancelar. Use o DISPARO ALTERNATIVO para deslizar para a frente ou na direção do seu movimento.\r\n\r\nO deslize é redefinido a cada dois abates.",
@@ -7091,7 +7091,7 @@
 							"pt-BR": "EQUIPE <whitebold>Distração</>. DISPARE para lançar um clone destrutível à frente. Use o DISPARO ALTERNATIVO para colocar um marcador na sua localização. INTERAJA para transformar o marcador em um clone.\r\n\r\nO clone anda continuamente para a frente e se vira na direção do primeiro inimigo que atirar nele, <debuffred>cegando</> quem estiver olhando para ele.",
 							"ru-RU": "Выбирает <whitebold>Приманку</>. Нажмите кнопку ОГОНЬ, чтобы послать вперед уничтожаемый клон. Нажмите кнопку АЛЬТ. ОГОНЬ, чтобы установить маячок в текущей точке. Взаимодействуйте с маячком, чтобы превратить его в клон.\r\n\r\nКлоны непрерывно идут вперед и поворачиваются в сторону первого врага, который по ним выстрелит, <debuffred>ослепляя</> всех игроков, смотрящих на них.",
 							"th-TH": "ติดตั้ง <whitebold>Fakeout</> กดยิงเพื่อปล่อยร่างโคลนที่ทำลายได้ออกไปข้างหน้า กดโหมดยิงเสริมเพื่อวางเครื่องหมายในตำแหน่งของคุณ กดโต้ตอบเพื่อเปลี่ยนเครื่องหมายให้เป็นร่างโคลน\r\n\r\nร่างโคลนจะเดินไปข้างหน้าอย่างต่อเนื่องและหันไปหาศัตรูคนแรกที่ยิงใส่ พร้อม<debuffred>แฟลช</>ใส่ผู้เล่นทุกคนที่มองอยู่",
-							"tr-TR": "<whitebold>Fake At</>'ı KUŞAN. İleriye yok edilebilir bir kopya göndermek için ATEŞ ET. Bulunduğun konuma bir işaret yerleştirmek için ALT. ATIŞ kullan. İşareti bir kopya haline getirmek için ETKİLEŞİME GİR.\r\n\r\nKopya sürekli ileri doğru yürür ve kendisine ateş eden ilk düşmana dönerek ona bakan tüm oyuncuları <debuffred>flaşlar</>.",
+							"tr-TR": "<whitebold>Fake At</>'ı KUŞAN. Yok edilebilir bir kopyayı ileri göndermek için ATEŞ ET. Bulunduğun konuma bir işaret yerleştirmek için ALT. ATIŞ kullan. İşareti bir kopya haline getirmek için ETKİLEŞİME GİR.\r\n\r\nKopya sürekli ileri doğru yürür ve kendisine ateş eden ilk düşmana dönerek ona bakan tüm oyuncuları <debuffred>flaşlar</>.",
 							"vi-VN": "TRANG BỊ <whitebold>Đánh Lạc Hướng</>. BẮN để phóng về phía trước một bản sao có thể bị phá hủy. BẮN PHỤ để đánh dấu tại vị trí của bạn. TƯƠNG TÁC để biến điểm đánh dấu thành một bản sao.\r\n\r\nBản sao liên tục tiến về phía trước và sẽ quay về phía kẻ địch đầu tiên bắn vào nó, <debuffred>làm lóa mắt</> tất cả người chơi nhìn vào.",
 							"zh-CN": "【装备】<whitebold>出其不意</>。按【射击】向前派出一个可被摧毁的镜像。按【辅助射击】在当前位置放置标记。与标记【互动】可将其转化为镜像。\r\n\r\n镜像会持续前进，并转向首名攻击它的敌人，<debuffred>致盲</>所有目击它的玩家。",
 							"zh-TW": "「裝備」<whitebold>聲東擊西</>。點擊「攻擊」往前派出一個可被摧毀的分身。點擊「輔助攻擊」，在你的位置放置標記。點擊「互動」即可將標記變成分身。\r\n\r\n分身會持續向前行走，並會轉向攻擊它的第一位敵人，對所有看著它的玩家施加<debuffred>致盲</>效果。"
@@ -7182,21 +7182,21 @@
 				{
 					"description":
 					{
-						"defaultText": "EQUIP <whitebold>Gatecrash</>. FIRE to send it forward. ALT FIRE to place. REACTIVATE to teleport to it. INTERACT to fake a teleport.\r\n\r\nResets every two kills.",
+						"defaultText": "EQUIP a <whitebold>Gatecrash</>. FIRE to send it forward. ALT FIRE to place. REACTIVATE to teleport to it. INTERACT to fake a teleport.\r\n\r\nResets every two kills.",
 						"localizedByCulture":
 						{
 							"ar-AE": "تجهّز بقدرة <whitebold>الاقتحام</>. أطلق لإرسالها نحو الأمام. استخدم الإطلاق البديل لوضعها. أعد التفعيل للانتقال بسرعة إليها. تفاعل لتنفيذ انتقال سريع وهمي.\r\n\r\nتتم إعادة ضبطها بعد كل عمليتي قتل.",
 							"de-DE": "RÜSTE <whitebold>Überraschungsbesuch</> AUS. FEUERE, um ihn auszusenden. ALT. FEUERMODUS, um ihn zu platzieren. REAKTIVIERE, um dich dorthin zu teleportieren. INTERAGIERE, um einen Teleport vorzutäuschen.\r\n\r\nWird nach jedem zweiten Kill zurückgesetzt.",
-							"en-US": "EQUIP <whitebold>Gatecrash</>. FIRE to send it forward. ALT FIRE to place. REACTIVATE to teleport to it. INTERACT to fake a teleport.\r\n\r\nResets every two kills.",
+							"en-US": "EQUIP a <whitebold>Gatecrash</>. FIRE to send it forward. ALT FIRE to place. REACTIVATE to teleport to it. INTERACT to fake a teleport.\r\n\r\nResets every two kills.",
 							"es-ES": "EQUIPA <whitebold>Infiltración</>. DISPARA para lanzarla hacia adelante. Utiliza el DISPARO ALTERNATIVO para colocarla. REACTIVA la habilidad para teleportarte hasta ella. INTERACTÚA para fingir una teleportación.\r\n\r\nSe reinicia cada dos asesinatos.",
-							"es-MX": "EQUIPA <whitebold>Infiltración</>. DISPARA para enviarla hacia adelante. Usa el DISPARO SECUNDARIO para colocarla. REACTIVA para teletransportarte a ella. INTERACTÚA para fingir una teletransportación.\r\n\r\nSe reinicia cada dos asesinatos.",
+							"es-MX": "EQUIPA <whitebold>Infiltración</>. DISPARA para enviarlo hacia adelante. Usa el DISPARO SECUNDARIO para colocarla. REACTIVA para teletransportarte a ella. INTERACTÚA para fingir una teletransportación.\r\n\r\nSe reinicia cada dos asesinatos.",
 							"fr-FR": "ÉQUIPEZ-vous de <whitebold>Visite surprise</>. TIREZ pour la lancer devant vous. Utilisez le TIR SECONDAIRE pour la placer. RÉACTIVEZ pour vous téléporter à l'emplacement de la compétence. INTERAGISSEZ pour simuler une téléportation.\r\n\r\nSe réinitialise toutes les 2 éliminations.",
 							"id-ID": "EQUIP <whitebold>Gatecrash</>. Tekan FIRE untuk menerbangkannya ke depan. Tekan ALT FIRE untuk menempatkan. AKTIFKAN ULANG untuk teleport ke sana. INTERAKSIKAN untuk memalsukan teleport.\r\n\r\nDireset tiap dua kill.",
-							"it-IT": "EQUIPAGGIA <whitebold>Infiltrazione</>. Usa il FUOCO per mandarla in missione. Usa il FUOCO ALTERNATIVO per piazzarla. RIATTIVA per teletrasportarti lì. INTERAGISCI per fingere un teletrasporto.\r\n\r\nSi ripristina ogni due uccisioni.",
+							"it-IT": "EQUIPAGGIA <whitebold>Infiltrazione</>. Usa il FUOCO per mandarla in avanti. Usa il FUOCO ALTERNATIVO per piazzarla. RIATTIVA per teletrasportarti lì. INTERAGISCI per fingere un teletrasporto.\r\n\r\nSi ripristina ogni due uccisioni.",
 							"ja-JP": "<whitebold>ゲートクラッシュ</>を構える。「発射」で前方に放つ。「オルト射撃」で設置する。「再発動」でゲートの位置にテレポートする。「インタラクト」でフェイクテレポートする。\r\n\r\n敵を2回キルするたびにリセットされる。",
 							"ko-KR": "<whitebold>관문 충돌</>을 장착합니다. 발사하면 전방으로 보냅니다. 보조 공격 시 설치합니다. 재사용 시 해당 위치로 순간이동합니다. 상호작용을 하면 순간이동 흉내를 냅니다.\r\n\r\n2킬마다 초기화됩니다.",
 							"pl-PL": "WYPOSAŻ <whitebold>Wtargnięcie</>. STRZEL, by wysłać do walki. Naciśnij ALT. STRZAŁ, by umieścić. AKTYWUJ PONOWNIE, by się tam teleportować. WEJDŹ W INTERAKCJĘ, by upozorować teleportację.\r\n\r\nOdnawia się co dwa zabójstwa.",
-							"pt-BR": "EQUIPE <whitebold>Passagem Dimensional</>. DISPARE para lançar. Use o DISPARO ALTERNATIVO para posicionar. REATIVE para se teleportar até o local. INTERAJA para fingir um teleporte.\r\n\r\nA habilidade é redefinida a cada dois abates.",
+							"pt-BR": "EQUIPE uma <whitebold>Passagem Dimensional</>. DISPARE para lançar. Use o DISPARO ALTERNATIVO para posicionar. REATIVE para se teleportar até o local. INTERAJA para fingir um teleporte.\r\n\r\nA habilidade é redefinida a cada dois abates.",
 							"ru-RU": "Выбирает <whitebold>Незваного гостя</>. Нажмите кнопку ОГОНЬ, чтобы послать вперед. Нажмите кнопку АЛЬТ. ОГОНЬ, чтобы разместить. Нажмите кнопку умения снова, чтобы телепортироваться к маячку. Взаимодействуйте, чтобы имитировать телепорт.\r\n\r\nВосстанавливается после каждых двух убийств.",
 							"th-TH": "ติดตั้ง <whitebold>Gatecrash</> กดยิงเพื่อปล่อยออกไปข้างหน้า กดโหมดยิงเสริมเพื่อวาง กดใช้งานอีกครั้งเพื่อเทเลพอร์ตไปหา กดโต้ตอบเพื่อเทเลพอร์ตหลอก\r\n\r\nรีเซ็ตทุก ๆ สองคิล",
 							"tr-TR": "<whitebold>Çatkapı</>'yı KUŞAN. İleri göndermek için ATEŞ ET. Yerleştirmek için ALT. ATIŞ kullan. Ona ışınlanmak için TEKRAR ETKİNLEŞTİR. Sahte ışınlanma yapmak için ETKİLEŞİME GİR.\r\n\r\nHer iki skorda bir sıfırlanır.",
@@ -7526,7 +7526,7 @@
 							"pt-BR": "EQUIPE <whitebold>Caminhos Convergentes</>. DISPARE para receber <teal>aceleração</> e lançar uma zona que <debuffred>retém</> todos os jogadores.",
 							"ru-RU": "Выбирает <whitebold>Схождение</>. Нажмите кнопку ОГОНЬ, чтобы повысить <teal>скорость</> и запустить зону, которая <debuffred>сдерживает</> всех игроков.",
 							"th-TH": "ติดตั้ง <whitebold>Convergent Paths</> กดยิงเพื่อรับ<teal>ความเร็ว</>และปล่อยพื้นที่ออกไปข้างหน้า ซึ่งจะมอบสถานะ<debuffred>ขัดขวาง</>แก่ผู้เล่นทุกคน",
-							"tr-TR": "<whitebold>Yakınsayan Işınlar</>'ı KUŞAN. <teal>Hız</> kazanmak ve tüm oyunculara <debuffred>ağırlaştırma</> uygulayan bir alan göndermek için ATEŞ ET.",
+							"tr-TR": "<whitebold>Yakınsayan Işınlar</>'ı KUŞAN. <teal>Hız</> kazanmak ve tüm oyunculara <debuffred>ağırlaştırma</> uygulayan bir alanı ileri göndermek için ATEŞ ET.",
 							"vi-VN": "TRANG BỊ <whitebold>Đích Đến Cuối Cùng</>. BẮN để nhận <teal>tăng tốc</> và phóng ra phía trước một vùng <debuffred>cản trở</> tất cả người chơi.",
 							"zh-CN": "【装备】<whitebold>时光修罗场</>。按【射击】获得<teal>加速</>，并向前释放一片区域，<debuffred>干扰</>范围内的所有玩家。",
 							"zh-TW": "「裝備」<whitebold>聚合之道</>。點擊「攻擊」來獲得<teal>加速</>，並向前生成一個會<debuffred>阻礙</>所有玩家的區域。"
@@ -7958,7 +7958,7 @@
 							"fr-FR": "Consommez INSTANTANÉMENT un <whitebold>orbe d'âme</> pour devenir brièvement <teal>intangible</>. RÉACTIVEZ pour annuler prématurément.\r\n\r\nLorsque l'ULTIME est activé, vous gagnez également de <teal>l'invisibilité</>.",
 							"id-ID": "SEKETIKA menggunakan <whitebold>Soul Orb</> untuk menjadi <teal>intangible</> sebentar. AKTIFKAN ULANG untuk membatalkan lebih awal.\r\n\r\nSaat ULTIMA aktif, kamu juga mendapatkan <teal>invisibility</>.",
 							"it-IT": "Consuma IMMEDIATAMENTE una <whitebold>sfera dell'anima</> per diventare <teal>INTANGIBILE</> per un breve periodo. RIATTIVA per annullare l'abilità in anticipo.\r\n\r\nQuando l'ULTIMA è attiva, ottieni anche <teal>INVISIBILITÀ</>.",
-							"ja-JP": "<whitebold>ソウルオーブ</>を1つ消費し、少しの間<teal>実体を持たない存在となる</>。「再発動」で早めにキャンセルする。\r\n\r\nアルティメット発動中、<teal>不可視</>状態になる。",
+							"ja-JP": "<whitebold>ソウルオーブ</>を1つ消費し、少しの間<teal>実体を持たない存在となる</>。「再発動」で早めにキャンセルする。\r\n\r\nアルティメット発動中、<teal>不可視状態</>になる。",
 							"ko-KR": "즉시 <whitebold>영혼 구슬</> 하나를 흡수하여 잠시 <teal>무형</> 상태가 됩니다. 재사용 시 일찍 종료됩니다.\r\n\r\n궁극기 활성화 중에는 <teal>투명</> 상태가 됩니다.",
 							"pl-PL": "NATYCHMIAST pochłoń <whitebold>Kulę Duszy</>, by na krótko zyskać <teal>nieuchwytność</>. AKTYWUJ PONOWNIE, by anulować wcześniej.\r\n\r\nGdy ULT jest aktywny, zyskujesz również <teal>niewidzialność</>.",
 							"pt-BR": "Consuma INSTANTANEAMENTE um <whitebold>Orbe de Alma</> para se tornar <teal>intangível</> por um curto período. REATIVE para cancelar mais cedo.\r\n\r\nEnquanto a ULTIMATE está ativa, você também recebe <teal>invisibilidade</>.",
@@ -8018,7 +8018,7 @@
 							"pt-BR": "EQUIPE um <whitebold>Olhar Voraz</> destrutível. DISPARE para lançar. Forma-se após um intervalo, causando <debuffred>Visão Turva</> aos inimigos que estiverem olhando.",
 							"ru-RU": "Выбирает уничтожаемый <whitebold>Злобный взгляд</>. Нажмите кнопку ОГОНЬ, чтобы выпустить его вперед. После задержки <debuffred>ограничивает обзор</> смотрящих на него врагов.",
 							"th-TH": "ติดตั้ง <whitebold>Leer</> ที่ทำลายได้ กดยิงเพื่อส่งออกไป หลังจากดีเลย์ชั่วครู่ จะก่อตัวขึ้น พร้อมมอบสถานะ<debuffred>จำกัดการมองเห็น</>แก่ศัตรูที่มองอยู่",
-							"tr-TR": "Yok edilebilir bir <whitebold>Kem Göz</> KUŞAN. İleri göndermek için ATEŞ ET. Kısa bir gecikmenin ardından oluşur ve ona bakan düşmanların <debuffred>görüşünü kısıtlar</>.",
+							"tr-TR": "Yok edilebilir bir <whitebold>Kem Göz</> KUŞAN. İleri göndermek için ATEŞ ET. Kısa bir gecikmenin ardından etkinleşir ve ona bakan düşmanların <debuffred>görüşünü kısıtlar</>.",
 							"vi-VN": "TRANG BỊ một con mắt <whitebold>Ánh Nhìn Hư Không</> có thể bị phá hủy. BẮN để phóng ra. Sau một khoảng trễ sẽ hình thành và <debuffred>hạn chế tầm nhìn</> kẻ địch nhìn vào.",
 							"zh-CN": "【装备】可被摧毁的<whitebold>睥睨</>。按【射击】放出。短暂延迟后成形，使目击它的敌人受到<debuffred>视野收缩</>。",
 							"zh-TW": "「裝備」一個可被摧毀的<whitebold>邪媚凝視</>。點擊「攻擊」放出。短暫延遲後，對所有看著它的敵人施加<debuffred>限制視野</>效果。"
@@ -8055,25 +8055,25 @@
 				{
 					"description":
 					{
-						"defaultText": "INSTANTLY gain <teal>Empress</>.\r\n\r\n<teal>Empress</> grants <teal>combat stim</>, endless <whitebold>Soul Orb</> consumption, and permanent <teal>overheal</>.",
+						"defaultText": "INSTANTLY gain <teal>empress</>.\r\n\r\n<teal>Empress</> grants <teal>combat stim</>, endless <whitebold>Soul Orb</> consumption, and permanent <teal>overheal</>.",
 						"localizedByCulture":
 						{
 							"ar-AE": "تكسب فورًا قدرة <teal>الإمبراطورة</>.\r\n\r\nتمنح <teal>الإمبراطورة</> <teal>محفزًا قتاليًا</> واستهلاكًا غير محدود لقدرة <whitebold>كرة الروح</> وكذلك <teal>علاجًا فائضًا</> دائمًا.",
 							"de-DE": "Du erhältst SOFORT <teal>Kaiserin</>.\r\n\r\n<teal>Kaiserin</> gewährt <teal>Kampf-Stim</>, endlosen Verbrauch von <whitebold>Seelenkugeln</> und permanente <teal>Überheilung</>.",
-							"en-US": "INSTANTLY gain <teal>Empress</>.\r\n\r\n<teal>Empress</> grants <teal>combat stim</>, endless <whitebold>Soul Orb</> consumption, and permanent <teal>overheal</>.",
+							"en-US": "INSTANTLY gain <teal>empress</>.\r\n\r\n<teal>Empress</> grants <teal>combat stim</>, endless <whitebold>Soul Orb</> consumption, and permanent <teal>overheal</>.",
 							"es-ES": "Obtiene <teal>Emperatriz</> AL INSTANTE.\r\n\r\n<teal>Emperatriz</> otorga un <teal>estimulante de combate</>, consumo ilimitado de <whitebold>orbes de alma</> y <teal>sobrecuración</> permanente.",
-							"es-MX": "Accede a <teal>La Emperatriz</> AL INSTANTE.\r\n\r\n<teal>La Emperatriz</> otorga un <teal>potenciador de combate</>, consumo infinito de <whitebold>Orbes de Alma</> y <teal>sobrecuración</> permanente.",
+							"es-MX": "Accede a <teal>La Emperatriz</> AL INSTANTE.\r\n\r\n<teal>La Emperatriz</> otorga <teal>potenciador de combate</>, consumo infinito de <whitebold>Orbes de Alma</> y <teal>sobrecuración</> permanente.",
 							"fr-FR": "Obtenez IMMÉDIATEMENT <teal>Impératrice</>.\r\n\r\n<teal>Impératrice</> confère un effet de <teal>stimulant de combat</>, une consommation infinie d'<whitebold>orbes d'âme</> et une <teal>surcharge de soins</> permanente.",
-							"id-ID": "SEKETIKA mendapatkan <teal>Empress</>.\r\n\r\n<teal>Empress</> memberikan <teal>combat stim</>, menggunakan <whitebold>Soul Orb</> tanpa batas, dan <teal>overheal</> permanen.",
+							"id-ID": "SEKETIKA mendapatkan <teal>empress</>.\r\n\r\n<teal>Empress</> memberikan <teal>combat stim</>, pengunaan <whitebold>Soul Orb</> tanpa batas, dan <teal>overheal</> permanen.",
 							"it-IT": "Ottieni IMMEDIATAMENTE <teal>Imperatrice</>.\r\n\r\n<teal>Imperatrice</> fornisce un effetto <teal>ENERGIZZANTE</>, consumo infinito di <whitebold>sfera dell'anima</> e <teal>SALUTE IN ECCESSO</> permanente.",
-							"ja-JP": "<teal>エンプレス</>状態になる。\r\n\r\n<teal>エンプレス</>状態では、<teal>バトルスティム</>、際限のない<whitebold>ソウルオーブ</>の消費、永続効果の<teal>オーバーヒール</>を得る。",
+							"ja-JP": "<teal>エンプレス状態</>になる。\r\n\r\n<teal>エンプレス状態</>では、<teal>バトルスティム</>、際限のない<whitebold>ソウルオーブ</>の消費、永続効果の<teal>オーバーヒール</>を得る。",
 							"ko-KR": "즉시 <teal>여제</> 상태가 됩니다.\r\n\r\n<teal>여제</> 상태에서는 <teal>전투 자극제</>, <whitebold>영혼 구슬</> 무제한 흡수, 영구 <teal>과다 회복</> 효과를 얻습니다.",
 							"pl-PL": "NATYCHMIAST zyskaj <teal>Cesarzową</>.\r\n\r\n<teal>Cesarzowa</> zapewnia <teal>stymulant bitewny</>, nieskończone pochłanianie <whitebold>Kul Duszy</> i trwałe <teal>nadmiarowe leczenie</>.",
 							"pt-BR": "Receba <teal>Imperatriz</> INSTANTANEAMENTE.\r\n\r\n<teal>Imperatriz</> concede <teal>Estimulante de Combate</>, consumo infinito de <whitebold>Orbes de Alma</> e <teal>Sobrecura</> permanente.",
-							"ru-RU": "Мгновенно активирует <teal>Императрицу</>.\r\n\r\n<teal>Императрица</> дает эффект <teal>боевого стимулятора</> и бесконечное использование <whitebold>сфер души</>, а также постоянное <teal>сверхлечение</>.",
+							"ru-RU": "Мгновенно активирует <teal>Императрицу</>.\r\n\r\n<teal>Императрица</> дает эффект <teal>боевого стимулятора</> и постоянное <teal>сверхлечение</>, а также позволяет бесконечно использовать <whitebold>сферы души</>.",
 							"th-TH": "ได้รับ <teal>Empress</> ทันที\r\n\r\n<teal>Empress</> จะมอบ <teal>Combat Stim</>, การใช้ <whitebold>Soul Orb</> ได้อย่างไม่จำกัด และ<teal>โอเวอร์ฮีล</>แบบถาวร",
-							"tr-TR": "ANINDA <teal>İmparatoriçe</> kazan.\r\n\r\n<teal>İmparatoriçe</> sayesinde <teal>kuvvetli savaş etkisi</>, sınırsız <whitebold>Ruh Küresi</> tüketimi ve kalıcı <teal>aşırı iyileştirme</> elde edersin.",
-							"vi-VN": "LẬP TỨC nhận <teal>Nữ Hoàng</>.\r\n\r\n<teal>Nữ Hoàng</> trao <teal>cường hóa hỏa lực</>, khả năng hấp thụ <whitebold>Linh Ngọc</> không giới hạn và <teal>hồi máu phụ trội</> vĩnh viễn.",
+							"tr-TR": "ANINDA <teal>imparatoriçe</> kazan.\r\n\r\n<teal>İmparatoriçe</> sayesinde <teal>kuvvetli savaş etkisi</>, sınırsız <whitebold>Ruh Küresi</> tüketimi ve kalıcı <teal>aşırı iyileştirme</> elde edersin.",
+							"vi-VN": "LẬP TỨC nhận <teal>nữ hoàng</>.\r\n\r\n<teal>Nữ Hoàng</> trao <teal>cường hóa hỏa lực</>, khả năng hấp thụ <whitebold>Linh Ngọc</> không giới hạn và <teal>hồi máu phụ trội</> vĩnh viễn.",
 							"zh-CN": "【立即】进入<teal>女皇旨令</>状态。\r\n\r\n<teal>女皇旨令</>会为你提供<teal>作战强化</>，允许无限次吞噬<whitebold>魂珠</>，并给予永久<teal>过量治疗</>。",
 							"zh-TW": "立即獲得<teal>無上女皇</>。\r\n\r\n<teal>無上女皇</>會施加<teal>激發戰意</>、無限<whitebold>魂體</>吸收，以及永久<teal>超量治療</>效果。"
 						}
@@ -8278,7 +8278,7 @@
 						"localizedByCulture":
 						{
 							"ar-AE": "ادخل طور رؤية الظلال. أعد التفعيل لإلقاء قدرة دخانية. تابع الضغط على زر الإطلاق/الإطلاق البديل لضبط المسافة. أعد التلقيم لتفعيل/تعطيل العرض.",
-							"de-DE": "TRITT in die Schattensicht ein. REAKTIVIERE, um Rauch zu aktivieren. HALTE FEUERN/ALT. FEUERMODUS, um die Distanz anzupassen. LADE NACH, um die Ansicht umzuschalten.",
+							"de-DE": "TRITT in die Schattensicht EIN. REAKTIVIERE, um Rauch zu aktivieren. HALTE FEUERN/ALT. FEUERMODUS, um die Distanz anzupassen. LADE NACH, um die Ansicht umzuschalten.",
 							"en-US": "ENTER Shadow Vision. REACTIVATE to cast a smoke. HOLD FIRE/ALT FIRE to adjust distance. RELOAD to toggle view.",
 							"es-ES": "ENTRA en la visión sombría. REACTIVA la habilidad para lanzar una nube de humo. MANTÉN PULSADO DISPARAR/DISPARO ALTERNATIVO para ajustar la distancia. RECARGA para cambiar de vista.",
 							"es-MX": "ENTRA en Visión Sombría. REACTIVA para lanzar humo. MANTÉN PRESIONADO EL DISPARO/DISPARO SECUNDARIO para modificar la distancia. RECARGA para cambiar la vista.",
@@ -8291,7 +8291,7 @@
 							"pt-BR": "ENTRE na Visão Sombria. REATIVE para lançar uma fumaça. SEGURE o DISPARO/DISPARO ALTERNATIVO para ajustar a distância. RECARREGUE para alternar a visão.",
 							"ru-RU": "Активирует Теневое зрение. Нажмите кнопку умения еще раз, чтобы создать дымовую завесу. Регулируйте дальность, удерживая кнопку ОГОНЬ или АЛЬТ. ОГОНЬ. Нажмите кнопку ПЕРЕЗАРЯДКИ, чтобы сменить вид.",
 							"th-TH": "เข้าสู่ Shadow Vision กดใช้งานอีกครั้งเพื่อปล่อยควัน กดยิง/โหมดยิงเสริมค้างไว้เพื่อปรับเปลี่ยนระยะทาง กดรีโหลดเพื่อสับเปลี่ยนมุมมอง",
-							"tr-TR": "Gölge Görüşü'ne GİR. Duman kullanmak için TEKRAR ETKİNLEŞTİR. Mesafeyi ayarlamak için ATEŞ ET'i veya ALT. ATIŞ'ı BASILI TUT. Görünüşü değiştirmek için DOLDURMA'ya bas.",
+							"tr-TR": "Gölge Görüşü'ne GİR. Duman kullanmak için TEKRAR ETKİNLEŞTİR. Mesafeyi ayarlamak için ATEŞ veya ALT. ATIŞ DÜĞMESİNİ BASILI TUT. Görüşü değiştirmek için DOLDURMA DÜĞMESİNE BAS.",
 							"vi-VN": "VÀO trạng thái Ảnh Nhãn. TÁI KÍCH HOẠT để tung khói. GIỮ BẮN/BẮN PHỤ để điều chỉnh khoảng cách. THAY ĐẠN để chuyển đổi góc nhìn.",
 							"zh-CN": "【进入】暗影视界。【再次激活】即可释放烟雾。按住【射击】/【辅助射击】可调整距离。按【换弹】可切换视野。",
 							"zh-TW": "進入暗影視界。「再次啟動」來釋放煙霧。長按「攻擊」/「輔助攻擊」來調整距離。點擊「填彈」切換視角。"
@@ -39407,6 +39407,99 @@
 					"vi-VN": "Vandal Torque",
 					"zh-CN": "荒土机兵 狂徒",
 					"zh-TW": "扭力全開 暴徒"
+				}
+			}
+		},
+		{
+			"weaponId": "9C82E19D-4575-0200-1A81-3EACF00CF872",
+			"defaultChromaId": "87873C31-4E20-C33E-019D-AFACD55A0CE4",
+			"chromas": [
+				{
+					"id": "87873C31-4E20-C33E-019D-AFACD55A0CE4",
+					"label": "87873C31-4E20-C33E-019D-AFACD55A0CE4",
+					"name":
+					{
+						"defaultText": "Snowfall Vandal",
+						"localizedByCulture":
+						{
+							"ar-AE": "تساقط الثلج فاندال",
+							"de-DE": "Vandal – Schneefall",
+							"en-US": "Snowfall Vandal",
+							"es-ES": "Vandal Snowfall",
+							"es-MX": "Vandal Nevada",
+							"fr-FR": "Vandal (Chute de neige)",
+							"id-ID": "Snowfall Vandal",
+							"it-IT": "Vandal Nevicata",
+							"ja-JP": "スノーフォール ヴァンダル",
+							"ko-KR": "스노우폴 밴달",
+							"pl-PL": "Vandal Śnieżny",
+							"pt-BR": "Vandal Nevada",
+							"ru-RU": "Vandal \"Снегопад\"",
+							"th-TH": "Snowfall Vandal",
+							"tr-TR": "Kar Diyarı Vandal",
+							"vi-VN": "Vandal Snowfall",
+							"zh-CN": "浪漫雪国//2.0 狂徒",
+							"zh-TW": "魔幻冬雪 暴徒"
+						}
+					}
+				}
+			],
+			"levels": [
+				{
+					"id": "9F9CBFCC-422A-0290-F472-AEA12681BD34",
+					"label": "9F9CBFCC-422A-0290-F472-AEA12681BD34",
+					"name":
+					{
+						"defaultText": "Snowfall Vandal",
+						"localizedByCulture":
+						{
+							"ar-AE": "تساقط الثلج فاندال",
+							"de-DE": "Vandal – Schneefall",
+							"en-US": "Snowfall Vandal",
+							"es-ES": "Vandal Snowfall",
+							"es-MX": "Vandal Nevada",
+							"fr-FR": "Vandal (Chute de neige)",
+							"id-ID": "Snowfall Vandal",
+							"it-IT": "Vandal Nevicata",
+							"ja-JP": "スノーフォール ヴァンダル",
+							"ko-KR": "스노우폴 밴달",
+							"pl-PL": "Vandal Śnieżny",
+							"pt-BR": "Vandal Nevada",
+							"ru-RU": "Vandal \"Снегопад\"",
+							"th-TH": "Snowfall Vandal",
+							"tr-TR": "Kar Diyarı Vandal",
+							"vi-VN": "Vandal Snowfall",
+							"zh-CN": "浪漫雪国//2.0 狂徒",
+							"zh-TW": "魔幻冬雪 暴徒"
+						}
+					}
+				}
+			],
+			"id": "9E7E9007-4945-A414-D5B3-EABBB551BE0E",
+			"label": "9E7E9007-4945-A414-D5B3-EABBB551BE0E",
+			"name":
+			{
+				"defaultText": "Snowfall Vandal",
+				"localizedByCulture":
+				{
+					"ar-AE": "تساقط الثلج فاندال",
+					"de-DE": "Vandal – Schneefall",
+					"en-US": "Snowfall Vandal",
+					"es-ES": "Vandal Snowfall",
+					"es-MX": "Vandal Nevada",
+					"fr-FR": "Vandal (Chute de neige)",
+					"id-ID": "Snowfall Vandal",
+					"it-IT": "Vandal Nevicata",
+					"ja-JP": "スノーフォール ヴァンダル",
+					"ko-KR": "스노우폴 밴달",
+					"pl-PL": "Vandal Śnieżny",
+					"pt-BR": "Vandal Nevada",
+					"ru-RU": "Vandal \"Снегопад\"",
+					"th-TH": "Snowfall Vandal",
+					"tr-TR": "Kar Diyarı Vandal",
+					"vi-VN": "Vandal Snowfall",
+					"zh-CN": "浪漫雪国//2.0 狂徒",
+					"zh-TW": "魔幻冬雪 暴徒"
 				}
 			}
 		},
@@ -121589,6 +121682,99 @@
 		},
 		{
 			"weaponId": "410B2E0B-4CEB-1321-1727-20858F7F3477",
+			"defaultChromaId": "7889FC36-4BA2-C071-0ADF-A7A541325417",
+			"chromas": [
+				{
+					"id": "7889FC36-4BA2-C071-0ADF-A7A541325417",
+					"label": "7889FC36-4BA2-C071-0ADF-A7A541325417",
+					"name":
+					{
+						"defaultText": "Snowfall Bandit",
+						"localizedByCulture":
+						{
+							"ar-AE": "تساقط الثلج بانديت",
+							"de-DE": "Bandit – Schneefall",
+							"en-US": "Snowfall Bandit",
+							"es-ES": "Bandit Snowfall",
+							"es-MX": "Bandit Nevada",
+							"fr-FR": "Bandit (Chute de neige)",
+							"id-ID": "Snowfall Bandit",
+							"it-IT": "Bandit Nevicata",
+							"ja-JP": "スノーフォール バンディット",
+							"ko-KR": "스노우폴 밴딧",
+							"pl-PL": "Bandit Śnieżny",
+							"pt-BR": "Bandit Nevada",
+							"ru-RU": "Bandit \"Снегопад\"",
+							"th-TH": "Snowfall Bandit",
+							"tr-TR": "Kar Diyarı Bandit",
+							"vi-VN": "Bandit Snowfall",
+							"zh-CN": "浪漫雪国//2.0 追猎",
+							"zh-TW": "魔幻冬雪 盜賊"
+						}
+					}
+				}
+			],
+			"levels": [
+				{
+					"id": "04D159F7-448A-C33A-9114-459A95711644",
+					"label": "04D159F7-448A-C33A-9114-459A95711644",
+					"name":
+					{
+						"defaultText": "Snowfall Bandit",
+						"localizedByCulture":
+						{
+							"ar-AE": "تساقط الثلج بانديت",
+							"de-DE": "Bandit – Schneefall",
+							"en-US": "Snowfall Bandit",
+							"es-ES": "Bandit Snowfall",
+							"es-MX": "Bandit Nevada",
+							"fr-FR": "Bandit (Chute de neige)",
+							"id-ID": "Snowfall Bandit",
+							"it-IT": "Bandit Nevicata",
+							"ja-JP": "スノーフォール バンディット",
+							"ko-KR": "스노우폴 밴딧",
+							"pl-PL": "Bandit Śnieżny",
+							"pt-BR": "Bandit Nevada",
+							"ru-RU": "Bandit \"Снегопад\"",
+							"th-TH": "Snowfall Bandit",
+							"tr-TR": "Kar Diyarı Bandit",
+							"vi-VN": "Bandit Snowfall",
+							"zh-CN": "浪漫雪国//2.0 追猎",
+							"zh-TW": "魔幻冬雪 盜賊"
+						}
+					}
+				}
+			],
+			"id": "19A38B38-47E0-C122-9094-8D9ACDE98E85",
+			"label": "19A38B38-47E0-C122-9094-8D9ACDE98E85",
+			"name":
+			{
+				"defaultText": "Snowfall Bandit",
+				"localizedByCulture":
+				{
+					"ar-AE": "تساقط الثلج بانديت",
+					"de-DE": "Bandit – Schneefall",
+					"en-US": "Snowfall Bandit",
+					"es-ES": "Bandit Snowfall",
+					"es-MX": "Bandit Nevada",
+					"fr-FR": "Bandit (Chute de neige)",
+					"id-ID": "Snowfall Bandit",
+					"it-IT": "Bandit Nevicata",
+					"ja-JP": "スノーフォール バンディット",
+					"ko-KR": "스노우폴 밴딧",
+					"pl-PL": "Bandit Śnieżny",
+					"pt-BR": "Bandit Nevada",
+					"ru-RU": "Bandit \"Снегопад\"",
+					"th-TH": "Snowfall Bandit",
+					"tr-TR": "Kar Diyarı Bandit",
+					"vi-VN": "Bandit Snowfall",
+					"zh-CN": "浪漫雪国//2.0 追猎",
+					"zh-TW": "魔幻冬雪 盜賊"
+				}
+			}
+		},
+		{
+			"weaponId": "410B2E0B-4CEB-1321-1727-20858F7F3477",
 			"defaultChromaId": "FD2F03BD-4DE4-653B-A33A-46800191601C",
 			"chromas": [
 				{
@@ -179358,6 +179544,99 @@
 		},
 		{
 			"weaponId": "C4883E50-4494-202C-3EC3-6B8A9284F00B",
+			"defaultChromaId": "784C6730-4C20-13B0-F77B-9E90E6809216",
+			"chromas": [
+				{
+					"id": "784C6730-4C20-13B0-F77B-9E90E6809216",
+					"label": "784C6730-4C20-13B0-F77B-9E90E6809216",
+					"name":
+					{
+						"defaultText": "Snowfall Marshal",
+						"localizedByCulture":
+						{
+							"ar-AE": "تساقط الثلج مارشال",
+							"de-DE": "Marshal – Schneefall",
+							"en-US": "Snowfall Marshal",
+							"es-ES": "Marshal Snowfall",
+							"es-MX": "Marshal Nevada",
+							"fr-FR": "Marshal (Chute de neige)",
+							"id-ID": "Snowfall Marshal",
+							"it-IT": "Marshal Nevicata",
+							"ja-JP": "スノーフォール マーシャル",
+							"ko-KR": "스노우폴 마샬",
+							"pl-PL": "Marshal Śnieżny",
+							"pt-BR": "Marshal Nevada",
+							"ru-RU": "Marshal \"Снегопад\"",
+							"th-TH": "Snowfall Marshal",
+							"tr-TR": "Kar Diyarı Marshal",
+							"vi-VN": "Marshal Snowfall",
+							"zh-CN": "浪漫雪国//2.0 飞将",
+							"zh-TW": "魔幻冬雪 警長"
+						}
+					}
+				}
+			],
+			"levels": [
+				{
+					"id": "E695D6F8-4832-3385-D1FD-B48F87624A59",
+					"label": "E695D6F8-4832-3385-D1FD-B48F87624A59",
+					"name":
+					{
+						"defaultText": "Snowfall Marshal",
+						"localizedByCulture":
+						{
+							"ar-AE": "تساقط الثلج مارشال",
+							"de-DE": "Marshal – Schneefall",
+							"en-US": "Snowfall Marshal",
+							"es-ES": "Marshal Snowfall",
+							"es-MX": "Marshal Nevada",
+							"fr-FR": "Marshal (Chute de neige)",
+							"id-ID": "Snowfall Marshal",
+							"it-IT": "Marshal Nevicata",
+							"ja-JP": "スノーフォール マーシャル",
+							"ko-KR": "스노우폴 마샬",
+							"pl-PL": "Marshal Śnieżny",
+							"pt-BR": "Marshal Nevada",
+							"ru-RU": "Marshal \"Снегопад\"",
+							"th-TH": "Snowfall Marshal",
+							"tr-TR": "Kar Diyarı Marshal",
+							"vi-VN": "Marshal Snowfall",
+							"zh-CN": "浪漫雪国//2.0 飞将",
+							"zh-TW": "魔幻冬雪 警長"
+						}
+					}
+				}
+			],
+			"id": "3ABD59E8-43AE-D32F-C150-3F84A8E6D27B",
+			"label": "3ABD59E8-43AE-D32F-C150-3F84A8E6D27B",
+			"name":
+			{
+				"defaultText": "Snowfall Marshal",
+				"localizedByCulture":
+				{
+					"ar-AE": "تساقط الثلج مارشال",
+					"de-DE": "Marshal – Schneefall",
+					"en-US": "Snowfall Marshal",
+					"es-ES": "Marshal Snowfall",
+					"es-MX": "Marshal Nevada",
+					"fr-FR": "Marshal (Chute de neige)",
+					"id-ID": "Snowfall Marshal",
+					"it-IT": "Marshal Nevicata",
+					"ja-JP": "スノーフォール マーシャル",
+					"ko-KR": "스노우폴 마샬",
+					"pl-PL": "Marshal Śnieżny",
+					"pt-BR": "Marshal Nevada",
+					"ru-RU": "Marshal \"Снегопад\"",
+					"th-TH": "Snowfall Marshal",
+					"tr-TR": "Kar Diyarı Marshal",
+					"vi-VN": "Marshal Snowfall",
+					"zh-CN": "浪漫雪国//2.0 飞将",
+					"zh-TW": "魔幻冬雪 警長"
+				}
+			}
+		},
+		{
+			"weaponId": "C4883E50-4494-202C-3EC3-6B8A9284F00B",
 			"defaultChromaId": "18C67B9A-419D-AA6D-224F-869F7E541FFF",
 			"chromas": [
 				{
@@ -189923,6 +190202,99 @@
 					"vi-VN": "Spectre Helix",
 					"zh-CN": "异鳞魔蛇 骇灵",
 					"zh-TW": "螺旋 惡靈"
+				}
+			}
+		},
+		{
+			"weaponId": "462080D1-4035-2937-7C09-27AA2A5C27A7",
+			"defaultChromaId": "9B1FC3FD-4760-5FAB-92F0-6D9F1704AC50",
+			"chromas": [
+				{
+					"id": "9B1FC3FD-4760-5FAB-92F0-6D9F1704AC50",
+					"label": "9B1FC3FD-4760-5FAB-92F0-6D9F1704AC50",
+					"name":
+					{
+						"defaultText": "Snowfall Spectre",
+						"localizedByCulture":
+						{
+							"ar-AE": "تساقط الثلج سبيكتر",
+							"de-DE": "Spectre – Schneefall",
+							"en-US": "Snowfall Spectre",
+							"es-ES": "Spectre Snowfall",
+							"es-MX": "Spectre Nevada",
+							"fr-FR": "Spectre (Chute de neige)",
+							"id-ID": "Snowfall Spectre",
+							"it-IT": "Spectre Nevicata",
+							"ja-JP": "スノーフォール スペクター",
+							"ko-KR": "스노우폴 스펙터",
+							"pl-PL": "Spectre Śnieżny",
+							"pt-BR": "Spectre Nevada",
+							"ru-RU": "Spectre \"Снегопад\"",
+							"th-TH": "Snowfall Spectre",
+							"tr-TR": "Kar Diyarı Spectre",
+							"vi-VN": "Spectre Snowfall",
+							"zh-CN": "浪漫雪国//2.0 骇灵",
+							"zh-TW": "魔幻冬雪 惡靈"
+						}
+					}
+				}
+			],
+			"levels": [
+				{
+					"id": "7FB704A8-493D-600C-2298-DE83D6AD2372",
+					"label": "7FB704A8-493D-600C-2298-DE83D6AD2372",
+					"name":
+					{
+						"defaultText": "Snowfall Spectre",
+						"localizedByCulture":
+						{
+							"ar-AE": "تساقط الثلج سبيكتر",
+							"de-DE": "Spectre – Schneefall",
+							"en-US": "Snowfall Spectre",
+							"es-ES": "Spectre Snowfall",
+							"es-MX": "Spectre Nevada",
+							"fr-FR": "Spectre (Chute de neige)",
+							"id-ID": "Snowfall Spectre",
+							"it-IT": "Spectre Nevicata",
+							"ja-JP": "スノーフォール スペクター",
+							"ko-KR": "스노우폴 스펙터",
+							"pl-PL": "Spectre Śnieżny",
+							"pt-BR": "Spectre Nevada",
+							"ru-RU": "Spectre \"Снегопад\"",
+							"th-TH": "Snowfall Spectre",
+							"tr-TR": "Kar Diyarı Spectre",
+							"vi-VN": "Spectre Snowfall",
+							"zh-CN": "浪漫雪国//2.0 骇灵",
+							"zh-TW": "魔幻冬雪 惡靈"
+						}
+					}
+				}
+			],
+			"id": "59AD51A9-4552-7E6C-D0F1-D6A7CA9A499C",
+			"label": "59AD51A9-4552-7E6C-D0F1-D6A7CA9A499C",
+			"name":
+			{
+				"defaultText": "Snowfall Spectre",
+				"localizedByCulture":
+				{
+					"ar-AE": "تساقط الثلج سبيكتر",
+					"de-DE": "Spectre – Schneefall",
+					"en-US": "Snowfall Spectre",
+					"es-ES": "Spectre Snowfall",
+					"es-MX": "Spectre Nevada",
+					"fr-FR": "Spectre (Chute de neige)",
+					"id-ID": "Snowfall Spectre",
+					"it-IT": "Spectre Nevicata",
+					"ja-JP": "スノーフォール スペクター",
+					"ko-KR": "스노우폴 스펙터",
+					"pl-PL": "Spectre Śnieżny",
+					"pt-BR": "Spectre Nevada",
+					"ru-RU": "Spectre \"Снегопад\"",
+					"th-TH": "Snowfall Spectre",
+					"tr-TR": "Kar Diyarı Spectre",
+					"vi-VN": "Spectre Snowfall",
+					"zh-CN": "浪漫雪国//2.0 骇灵",
+					"zh-TW": "魔幻冬雪 惡靈"
 				}
 			}
 		},
@@ -220477,6 +220849,99 @@
 		},
 		{
 			"weaponId": "2F59173C-4BED-B6C3-2191-DEA9B58BE9C7",
+			"defaultChromaId": "D4009D79-4291-DB41-0E7E-6782E96D6E76",
+			"chromas": [
+				{
+					"id": "D4009D79-4291-DB41-0E7E-6782E96D6E76",
+					"label": "D4009D79-4291-DB41-0E7E-6782E96D6E76",
+					"name":
+					{
+						"defaultText": "Snowfall Axe",
+						"localizedByCulture":
+						{
+							"ar-AE": "فأس تساقط الثلج",
+							"de-DE": "Axt – Schneefall",
+							"en-US": "Snowfall Axe",
+							"es-ES": "Hacha Snowfall",
+							"es-MX": "Hacha Nevada",
+							"fr-FR": "Hache (Chute de neige)",
+							"id-ID": "Snowfall Axe",
+							"it-IT": "Ascia Nevicata",
+							"ja-JP": "スノーフォール アックス",
+							"ko-KR": "스노우폴 도끼",
+							"pl-PL": "Topór Śnieżny",
+							"pt-BR": "Machado Nevado",
+							"ru-RU": "Топор \"Снегопад\"",
+							"th-TH": "Snowfall Axe",
+							"tr-TR": "Kar Diyarı Baltası",
+							"vi-VN": "Ares Snowfall",
+							"zh-CN": "雪夜奇境",
+							"zh-TW": "魔幻冬雪 戰斧"
+						}
+					}
+				}
+			],
+			"levels": [
+				{
+					"id": "25E8CE76-4535-BDD1-26F5-6AB4471654E3",
+					"label": "25E8CE76-4535-BDD1-26F5-6AB4471654E3",
+					"name":
+					{
+						"defaultText": "Snowfall Axe",
+						"localizedByCulture":
+						{
+							"ar-AE": "فأس تساقط الثلج",
+							"de-DE": "Axt – Schneefall",
+							"en-US": "Snowfall Axe",
+							"es-ES": "Hacha Snowfall",
+							"es-MX": "Hacha Nevada",
+							"fr-FR": "Hache (Chute de neige)",
+							"id-ID": "Snowfall Axe",
+							"it-IT": "Ascia Nevicata",
+							"ja-JP": "スノーフォール アックス",
+							"ko-KR": "스노우폴 도끼",
+							"pl-PL": "Topór Śnieżny",
+							"pt-BR": "Machado Nevado",
+							"ru-RU": "Топор \"Снегопад\"",
+							"th-TH": "Snowfall Axe",
+							"tr-TR": "Kar Diyarı Baltası",
+							"vi-VN": "Ares Snowfall",
+							"zh-CN": "雪夜奇境",
+							"zh-TW": "魔幻冬雪 戰斧"
+						}
+					}
+				}
+			],
+			"id": "6E8CDB91-47E8-079F-23CF-BD81BC1EC6E1",
+			"label": "6E8CDB91-47E8-079F-23CF-BD81BC1EC6E1",
+			"name":
+			{
+				"defaultText": "Snowfall Axe",
+				"localizedByCulture":
+				{
+					"ar-AE": "فأس تساقط الثلج",
+					"de-DE": "Axt – Schneefall",
+					"en-US": "Snowfall Axe",
+					"es-ES": "Hacha Snowfall",
+					"es-MX": "Hacha Nevada",
+					"fr-FR": "Hache (Chute de neige)",
+					"id-ID": "Snowfall Axe",
+					"it-IT": "Ascia Nevicata",
+					"ja-JP": "スノーフォール アックス",
+					"ko-KR": "스노우폴 도끼",
+					"pl-PL": "Topór Śnieżny",
+					"pt-BR": "Machado Nevado",
+					"ru-RU": "Топор \"Снегопад\"",
+					"th-TH": "Snowfall Axe",
+					"tr-TR": "Kar Diyarı Baltası",
+					"vi-VN": "Ares Snowfall",
+					"zh-CN": "雪夜奇境",
+					"zh-TW": "魔幻冬雪 戰斧"
+				}
+			}
+		},
+		{
+			"weaponId": "2F59173C-4BED-B6C3-2191-DEA9B58BE9C7",
 			"defaultChromaId": "AB3D2950-426A-9B94-193D-65B53348386A",
 			"chromas": [
 				{
@@ -228605,6 +229070,64 @@
 					"vi-VN": "Thẻ Ăn Mừng Năm Rắn",
 					"zh-CN": "灵蛇贺春 卡面",
 					"zh-TW": "蝮蛇慶典 玩家卡面"
+				}
+			}
+		},
+		{
+			"id": "7B986FB5-4F86-3E9A-5DC7-A29E5B7711D9",
+			"label": "7B986FB5-4F86-3E9A-5DC7-A29E5B7711D9",
+			"name":
+			{
+				"defaultText": "drag path Card",
+				"localizedByCulture":
+				{
+					"ar-AE": "بطاقة مسار الزحف",
+					"de-DE": "Banner „Zugpfad“",
+					"en-US": "drag path Card",
+					"es-ES": "Tarjeta Arrastre",
+					"es-MX": "Tarjeta Arrastre",
+					"fr-FR": "Carte Souvenirs indélébiles",
+					"id-ID": "Card drag path",
+					"it-IT": "Carta Solco nel terreno",
+					"ja-JP": "ドラッグパス カード",
+					"ko-KR": "발자취 카드",
+					"pl-PL": "Karta „ścieżka ciągania”",
+					"pt-BR": "Card Memórias de Outrora",
+					"ru-RU": "Карточка \"След прошлого\"",
+					"th-TH": "การ์ด drag path",
+					"tr-TR": "Geride Kalan İz Kartı",
+					"vi-VN": "Thẻ Kéo Đường",
+					"zh-CN": "留痕之路 卡面",
+					"zh-TW": "舊日曳痕 玩家卡面"
+				}
+			}
+		},
+		{
+			"id": "BDC68933-49E4-E183-7AC0-39AE82A29581",
+			"label": "BDC68933-49E4-E183-7AC0-39AE82A29581",
+			"name":
+			{
+				"defaultText": "Dozens, Then Hundreds Card",
+				"localizedByCulture":
+				{
+					"ar-AE": "بطاقة العشرات، ثم المئات",
+					"de-DE": "Banner „Dutzende, dann Hunderte“",
+					"en-US": "Dozens, Then Hundreds Card",
+					"es-ES": "Tarjeta Docenas, luego cientos",
+					"es-MX": "Tarjeta Docenas, Luego Centenas",
+					"fr-FR": "Carte Des dizaines, puis des centaines",
+					"id-ID": "Card Dozens, Then Hundreds",
+					"it-IT": "Carta A dozzine, poi a centinaia",
+					"ja-JP": "数十数百 カード",
+					"ko-KR": "수십 명, 그 뒤엔 수백 명 카드",
+					"pl-PL": "Karta „Dziesiątki, potem setki”",
+					"pt-BR": "Card Dezenas, Depois Centenas",
+					"ru-RU": "Карточка \"Сперва десятки, затем сотни\"",
+					"th-TH": "การ์ด Dozens, Then Hundreds",
+					"tr-TR": "Onlarcası, Sonra Yüzlercesi Kartı",
+					"vi-VN": "Thẻ Hàng Chục, Rồi Hàng Trăm",
+					"zh-CN": "由十而百 卡面",
+					"zh-TW": "百鍊成鋼 玩家卡面"
 				}
 			}
 		},
@@ -404027,6 +404550,35 @@
 					"tr-TR": "Kar Diyarı",
 					"vi-VN": "Tuyết Rơi",
 					"zh-CN": "浪漫雪国",
+					"zh-TW": "魔幻冬雪"
+				}
+			}
+		},
+		{
+			"id": "A4102640-42CE-C5E8-562A-06937EC4D844",
+			"label": "A4102640-42CE-C5E8-562A-06937EC4D844",
+			"name":
+			{
+				"defaultText": "Snowfall",
+				"localizedByCulture":
+				{
+					"ar-AE": "تساقط الثلج",
+					"de-DE": "Schneefall",
+					"en-US": "Snowfall",
+					"es-ES": "Snowfall",
+					"es-MX": "Nevada",
+					"fr-FR": "Chute de neige",
+					"id-ID": "Snowfall",
+					"it-IT": "Nevicata",
+					"ja-JP": "スノーフォール",
+					"ko-KR": "스노우폴",
+					"pl-PL": "Opad śniegu",
+					"pt-BR": "Nevada",
+					"ru-RU": "Снегопад",
+					"th-TH": "Snowfall",
+					"tr-TR": "Kar Diyarı",
+					"vi-VN": "Snowfall",
+					"zh-CN": "浪漫雪国//2.0",
 					"zh-TW": "魔幻冬雪"
 				}
 			}
