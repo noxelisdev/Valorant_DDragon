@@ -23,6 +23,7 @@ The list below contains all patchs from current major version. For a list of all
 
 The date in front of each patch represents the date when the patch was pushed to this repository, not the date when it was released by Riot Games. Here's a list of all patchs of current seasons included in this repository :
 
+- (December 1st, 2026) 13.11
 - (November 10th, 2026) 13.10
 - (October 29th, 2026) 13.09
 - (October 13th, 2026) 13.08

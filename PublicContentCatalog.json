@@ -1,5 +1,5 @@
 {
-	"version": "13.10.00.5893614",
+	"version": "13.11.00.6022148",
 	"characters": [
 		{
 			"description":
@@ -1361,7 +1361,7 @@
 							"pt-BR": "EQUIPE <whitebold>Entrega Especial</>. DISPARE para lançar. Use o DISPARO ALTERNATIVO para lançar com um ricochete. Explode em qualquer superfície, causando <debuffred>Concussão</> e <debuffred>dano</> a todos os jogadores.",
 							"ru-RU": "Выбирает <whitebold>Спецпоставку</>. Нажмите кнопку ОГОНЬ, чтобы запустить ее. Нажмите кнопку АЛЬТ. ОГОНЬ, чтобы запустить с отскоком. Взрывается при соприкосновении с любой поверхностью, <debuffred>оглушая</> всех игроков и <debuffred>нанося урон</>.",
 							"th-TH": "ติดตั้ง <whitebold>Special Delivery</> กดยิงเพื่อปล่อยออกไป กดโหมดยิงเสริมเพื่อปล่อยให้เด้งหนึ่งครั้ง ระเบิดเมื่อกระทบกับพื้นผิวใด ๆ มอบสถานะ<debuffred>กระทบกระเทือน</>และสร้าง<debuffred>ความเสียหาย</>แก่ผู้เล่นทุกคน",
-							"tr-TR": "<whitebold>Özel Teslimat</>'ı KUŞAN. Fırlatmak için ATEŞ ET. Sektirerek fırlatmak için ALT. ATIŞ kullan. Herhangi bir yüzeyde patlayarak tüm oyuncuları <debuffred>sersemletir</> ve onlara <debuffred>hasar verir</>.",
+							"tr-TR": "<whitebold>Özel Teslimat</>'ı KUŞAN. Fırlatmak için ATEŞ ET. Sektirerek fırlatmak için ALT. ATIŞ kullan. Herhangi bir yüzeyde patlayarak tüm oyuncuları <debuffred>sersemletir</> ve onlara <debuffred>hasar</> verir.",
 							"vi-VN": "TRANG BỊ <whitebold>Gói Hàng Đặc Biệt</>. BẮN để quăng. BẮN PHỤ để quăng với một lần nảy. Phát nổ trên bất kỳ bề mặt nào, <debuffred>làm choáng</> và <debuffred>gây sát thương</> lên tất cả người chơi.",
 							"zh-CN": "【装备】<whitebold>特快专递</>。按【射击】发射。按【辅助射击】发射并使其弹跳一次。触碰到任意表面后爆炸，<debuffred>震荡</>范围内的所有玩家并<debuffred>造成伤害</>。",
 							"zh-TW": "「裝備」<whitebold>限時快遞</>。點擊「攻擊」發射。點擊「輔助攻擊」發射並彈跳。在任何表面爆炸，使所有玩家<debuffred>暈眩</>並造成<debuffred>傷害</>。"
@@ -1563,24 +1563,24 @@
 				{
 					"description":
 					{
-						"defaultText": "INSTANTLY throw a destructible <whitebold>Blast Pack</> that sticks to surfaces that fully arms after a delay. REACTIVATE to detonate, <debuffred>knocking away</> anything hit.\r\n\r\nIf fully armed, <whitebold>Blast Pack</> will also deal <debuffred>damage</> to enemies.",
+						"defaultText": "INSTANTLY throw a destructible <whitebold>Blast Pack</> that sticks to surfaces and fully arms after a delay. REACTIVATE to detonate, <debuffred>knocking away</> anything hit.\r\n\r\nIf fully armed, <whitebold>Blast Pack</> will also deal <debuffred>damage</> to enemies.",
 						"localizedByCulture":
 						{
 							"ar-AE": "تلقي على الفور <whitebold>عبوة ناسفة</> قابلة للتدمير تلتصق بالأسطح وتصبح جاهزة للتفجير بعد فترة قصيرة. أعد التفعيل لتفجيرها، مما يتسبب في <debuffred>الإطاحة بعيدًا</> بكل ما تصيبه.\r\n\r\nعندما يكتمل تجهيزها للتفجير، تلحق <whitebold>العبوة الناسفة</> أيضًا <debuffred>الضرر</> بالأعداء.",
 							"de-DE": "Wirf SOFORT ein zerstörbares <whitebold>Sprengstoffpack</>, das an Oberflächen haftet und nach einer Verzögerung vollständig aufgeladen ist. REAKTIVIERE es, um zu zünden und getroffene Gegner <debuffred>wegzustoßen</>.\r\n\r\nWenn <whitebold>Sprengstoffpacks</> vollständig aufgeladen sind, fügen sie Gegnern auch <debuffred>Schaden</> zu.",
-							"en-US": "INSTANTLY throw a destructible <whitebold>Blast Pack</> that sticks to surfaces that fully arms after a delay. REACTIVATE to detonate, <debuffred>knocking away</> anything hit.\r\n\r\nIf fully armed, <whitebold>Blast Pack</> will also deal <debuffred>damage</> to enemies.",
+							"en-US": "INSTANTLY throw a destructible <whitebold>Blast Pack</> that sticks to surfaces and fully arms after a delay. REACTIVATE to detonate, <debuffred>knocking away</> anything hit.\r\n\r\nIf fully armed, <whitebold>Blast Pack</> will also deal <debuffred>damage</> to enemies.",
 							"es-ES": "Lanza AL INSTANTE un <whitebold>Fardo explosivo</> destructible que se adhiere a las superficies y se arma totalmente tras un breve periodo de tiempo. REACTIVA la habilidad para detonarlo y <debuffred>repeler</> a todo lo que alcance.\r\n\r\nSi está totalmente armado, <whitebold>Fardo explosivo</> también inflige <debuffred>daño</> a los enemigos.",
-							"es-MX": "Lanza AL INSTANTE un <whitebold>Paquete Explosivo</> destructible que se adhiere a las superficies y se activa por completo tras un breve lapso. REACTIVA para detonar y <debuffred>repeler</> todo lo que impacte.\r\n\r\nSi se arma por completo, el <whitebold>Paquete Explosivo</> también infligirá <debuffred>daño</> a los enemigos.",
+							"es-MX": "Lanza AL INSTANTE un <whitebold>Paquete Explosivo</> destructible que se adhiere a las superficies y se arma por completo tras un breve lapso. REACTIVA para detonar y <debuffred>repeler</> todo lo que impacte.\r\n\r\nSi se arma por completo, el <whitebold>Paquete Explosivo</> también infligirá <debuffred>daño</> a los enemigos.",
 							"fr-FR": "Lancez INSTANTANÉMENT un <whitebold>Pack explosif</> destructible qui colle aux surfaces et devient pleinement opérationnel après un certain délai. RÉACTIVEZ pour faire exploser le pack, qui <debuffred>repoussera</> tout ce qui est touché.\r\n\r\nQuand le <whitebold>Pack explosif</> est complètement armé, il inflige également des <debuffred>dégâts</> aux ennemis.",
 							"id-ID": "SEKETIKA lempar <whitebold>Blast Pack</> yang bisa dihancurkan dan menempel di permukaan, lalu akan aktif sepenuhnya setelah beberapa saat. AKTIFKAN ULANG untuk meledakkannya, <debuffred>mementalkan</> apa pun yang terkena.\r\n\r\nJika sudah aktif sepenuhnya, <whitebold>Blast Pack</> juga akan menghasilkan <debuffred>damage</> ke musuh.",
 							"it-IT": "Lancia IMMEDIATAMENTE un <whitebold>Pacco esplosivo</> distruttibile che aderisce alle superfici e si arma completamente dopo un breve ritardo. RIATTIVA per farlo detonare, <debuffred>RESPINGENDO</> tutto ciò che colpisce.\r\n\r\nSe completamente armato, <whitebold>Pacco esplosivo</> infligge anche <debuffred>danni</> ai nemici.",
-							"ja-JP": "破棄可能な<whitebold>ブラストパック</>を投げる。このブラストパックは地形の表面に張り付き、少しの時間をおいて起爆状態になる。「再発動」で爆発し、範囲内のエージェントや物体を<debuffred>弾き飛ばす</>。\r\n\r\nまた、設置後に完全に爆発した場合、<whitebold>ブラストパック</>は敵に<debuffred>ダメージを与える</>。",
+							"ja-JP": "破壊可能な<whitebold>ブラストパック</>を投げる。このブラストパックは地形の表面に張り付き、少しの時間をおいて起爆状態になる。「再発動」で爆発し、範囲内のエージェントや物体を<debuffred>弾き飛ばす</>。\r\n\r\n起爆状態になっていた場合、<whitebold>ブラストパック</>はさらに敵に<debuffred>ダメージを与える</>。",
 							"ko-KR": "표면에 부착되는 파괴 가능한 <whitebold>폭발 팩</>을 즉시 던집니다. <whitebold>폭발 팩</>은 잠시 후 완전히 무장됩니다. 재사용 시 폭발하여 적중한 대상을 모두 <debuffred>밀어냅니다</>.\r\n\r\n완전히 무장되면 <whitebold>폭발 팩</>이 적에게 <debuffred>피해</>를 입힙니다.",
 							"pl-PL": "NATYCHMIAST rzuć możliwą do zniszczenia <whitebold>Bombową Pakę</>, która przykleja się do powierzchni i w pełni uzbraja po krótkiej chwili. AKTYWUJ PONOWNIE, by zdetonować ładunek i <debuffred>odrzucić</> wszystko, co trafi.\r\n\r\nJeśli w pełni uzbrojona, <whitebold>Bombowa Paka</> zada również <debuffred>obrażenia</> wrogom.",
-							"pt-BR": "ARREMESSE INSTANTANEAMENTE uma <whitebold>Carga de Explosivos</> destrutível que adere a superfícies e se arma completamente após um intervalo. REATIVE para detonar, <debuffred>arremessando</> tudo o que for atingido.\r\n\r\nSe estiver totalmente armada, a <whitebold>Carga de Explosivos</> também causará <debuffred>dano</> aos inimigos.",
+							"pt-BR": "Arremesse INSTANTANEAMENTE uma <whitebold>Carga de Explosivos</> destrutível que adere a superfícies e se arma totalmente após um intervalo. REATIVE para detonar, <debuffred>empurrando</> tudo o que for atingido.\r\n\r\nSe estiver totalmente armada, a <whitebold>Carga de Explosivos</> também causará <debuffred>dano</> aos inimigos.",
 							"ru-RU": "Мгновенно бросает уничтожаемый <whitebold>Взрывной ранец</>, который прикрепляется к поверхностям и полностью активируется после задержки. Нажмите кнопку умения снова, чтобы взорвать ранец, <debuffred>отбросив</> все пораженные цели.\r\n\r\nЕсли <whitebold>Взрывной ранец</> полностью готов, он также нанесет <debuffred>урон</> врагам.",
 							"th-TH": "ขว้าง <whitebold>Blast Pack</> ที่ทำลายได้ออกไปทันที ซึ่งจะยึดติดกับพื้นผิวและพร้อมทำงานเต็มที่หลังจากดีเลย์ชั่วครู่ กดใช้งานอีกครั้งเพื่อให้ระเบิด และ<debuffred>กระแทก</>ทุกสิ่งที่โดนให้กระเด็นออกไป\r\n\r\nเมื่อพร้อมทำงานเต็มที่ <whitebold>Blast Pack</> ยังจะสร้าง<debuffred>ความเสียหาย</>แก่ศัตรูด้วย",
-							"tr-TR": "Yüzeylere yapışan ve bir süre sonra tamamen hazır hale gelen yok edilebilir bir <whitebold>Patlayıcı Çanta</>'yı ANINDA fırlat. Patlatmak için TEKRAR ETKİNLEŞTİR, isabet ettiği her şeyi <debuffred>geriye savurur</>.\r\n\r\n<whitebold>Patlayıcı Çanta</> tamamen hazır hale geldiğinde düşmanlara <debuffred>hasar</> da verir.",
+							"tr-TR": "Yüzeylere yapışan ve kısa bir gecikmenin ardından kurulumu tamamlanan yok edilebilir bir <whitebold>Patlayıcı Çanta</>'yı ANINDA fırlat. Patlatmak ve isabet alan her şeyi <debuffred>geriye savurmak</> için TEKRAR ETKİNLEŞTİR.\r\n\r\n<whitebold>Patlayıcı Çanta</>'nın kurulumu tamamlanmışsa düşmanlara <debuffred>hasar</> da verir.",
 							"vi-VN": "LẬP TỨC ném một <whitebold>Gói Chất Nổ</> có thể bị phá hủy, bám dính vào các bề mặt và sẽ được kích hoạt hoàn toàn sau một khoảng trễ. TÁI KÍCH HOẠT để kích nổ, <debuffred>hất văng</> mọi thứ trúng phải.\r\n\r\nNếu được kích hoạt hoàn toàn, <whitebold>Gói Chất Nổ</> cũng sẽ gây <debuffred>sát thương</> lên kẻ địch.",
 							"zh-CN": "【立即】投掷可被摧毁的<whitebold>惊喜翻腾</>，可粘附在物体表面，并在短暂延迟后完全就绪。【再次激活】即可将其引爆，<debuffred>击退</>命中的所有目标。\r\n\r\n完全就绪后，<whitebold>惊喜翻腾</>还会对敌人造成<debuffred>伤害</>。",
 							"zh-TW": "立即拋出一個可被摧毀的<whitebold>爆破包</>，會黏在表面上，並在短暫延遲後完全啟動。「再次啟動」來引爆，<debuffred>擊退</>命中的目標。\r\n\r\n如果完全啟動，<whitebold>爆破包</>也會對敵人造成<debuffred>傷害</>。"
@@ -2721,10 +2721,10 @@
 							"id-ID": "EQUIP <whitebold>Spycam</> yang bisa dihancurkan. Tekan FIRE untuk menempatkan. <whitebold>Spycam</> <teal>tersembunyi</> setelah dipasang. AKTIFKAN ULANG untuk mengendalikannya. Tekan FIRE untuk menembakkan anak panah yang <debuffred>mengunci</> musuh yang terkena sampai mereka melepaskannya.\r\n\r\nBisa diambil.",
 							"it-IT": "EQUIPAGGIA uno <whitebold>Spionaggio</> distruttibile. Usa il FUOCO per piazzarlo. <whitebold>Spionaggio</> <teal>diventa invisibile</> dopo il posizionamento. RIATTIVA per controllarlo. Usa il FUOCO per sparare un dardo che <debuffred>INDIVIDUA</> i nemici colpiti finché non lo rimuovono.\r\n\r\nPuò essere raccolto.",
 							"ja-JP": "破壊可能な<whitebold>スパイカメラ</>を構える。「発射」で設置する。<whitebold>スパイカメラ</>は設置後、<teal>透明になる</>。「再発動」で操作する。「発射」でダーツを放ち、命中した敵を<debuffred>特定</>する。敵はダーツを取り除いて効果を解除できる。\r\n\r\n回収可能。",
-							"ko-KR": "파괴 가능한 <whitebold>스파이캠</>을 장착합니다. 발사하면 설치합니다. <whitebold>스파이캠</>은 설치 후 <teal>은신</> 상태가 됩니다. 재사용 시 조종할 수 있습니다. 발사하면 다트를 쏴 적중한 적의 <debuffred>위치</>를 드러냅니다. 적이 다트를 제거하기 전까지 위치가 드러납니다.\r\n\r\n회수할 수 있습니다.",
+							"ko-KR": "파괴 가능한 <whitebold>스파이캠</>을 장착합니다. 발사하면 설치합니다. <whitebold>스파이캠</>은 설치 후 <teal>은신</> 상태가 됩니다. 재사용 시 조종할 수 있습니다. 발사하면 다트를 쏴 적중한 적의 위치를 <debuffred>포착</>합니다. 적이 다트를 제거하기 전까지 위치가 포착됩니다.\r\n\r\n회수할 수 있습니다.",
 							"pl-PL": "WYPOSAŻ możliwą do zniszczenia <whitebold>Kamerę Szpiegowską</>. STRZEL, by umieścić. <whitebold>Kamera Szpiegowska</> <teal>ukrywa się</> po umieszczeniu. AKTYWUJ PONOWNIE, by nią sterować. STRZEL, by wystrzelić strzałkę, która <debuffred>ujmuje stan</> trafionych wrogów, dopóki jej nie usuną.\r\n\r\nMożna podnieść.",
 							"pt-BR": "EQUIPE uma <whitebold>Câmera de Vigilância</> destrutível. DISPARE para posicionar. A <whitebold>Câmera de Vigilância</> entra em <teal>furtividade</> após ser posicionada. REATIVE para controlá-la. DISPARE para lançar um dardo que <debuffred>marca</> os inimigos atingidos até que eles o removam.\r\n\r\nPode ser recolhida.",
-							"ru-RU": "Выбирает уничтожаемую <whitebold>Камеру</>. Нажмите кнопку ОГОНЬ, чтобы разместить ее. <whitebold>Камера</> <teal>скрыта</> после установки. Нажмите кнопку умения снова, чтобы управлять камерой. Нажмите кнопку ОГОНЬ, чтобы выстрелить дротиком, который <debuffred>отслеживает</> пораженных врагов, пока они не извлекут его.\r\n\r\nМожно подобрать.",
+							"ru-RU": "Выбирает уничтожаемую <whitebold>Камеру</>. Нажмите кнопку ОГОНЬ, чтобы разместить ее. <whitebold>Камера</> <teal>скрыта</> после установки. Нажмите кнопку умения снова, чтобы управлять камерой. Нажмите кнопку ОГОНЬ, чтобы выстрелить дротиком, который показывает <debuffred>статичную метку</> пораженных врагов, пока они не извлекут его.\n\nМожно подобрать.",
 							"th-TH": "ติดตั้ง <whitebold>Spycam</> ที่ทำลายได้ กดยิงเพื่อวาง <whitebold>Spycam</> จะ<teal>ซ่อนตัว</>หลังจากวาง กดใช้งานอีกครั้งเพื่อควบคุม กดยิงเพื่อปล่อยลูกดอกที่จะ<debuffred>สแนปช็อต</>ศัตรูที่โดนจนกว่าจะนำออก\r\n\r\nหยิบกลับมาได้",
 							"tr-TR": "Yok edilebilir bir <whitebold>Gizli Kamera</> KUŞAN. Yerleştirmek için ATEŞ ET. <whitebold>Gizli Kamera</> yerleştirildikten sonra <teal>görünmez olur</>. Kontrol etmek için TEKRAR ETKİNLEŞTİR. Çıkarılana kadar isabet ettiği düşmanların <debuffred>anlık görüntüsünü alan</> bir iğne atmak için ATEŞ ET.\r\n\r\nYerleştirildiği yerden alınabilir.",
 							"vi-VN": "TRANG BỊ một <whitebold>Máy Quay Do Thám</> có thể bị phá hủy. BẮN để đặt. <whitebold>Máy Quay Do Thám</> <teal>tàng hình</> sau khi được đặt. TÁI KÍCH HOẠT để điều khiển. BẮN để bắn ra một mũi phi tiêu sẽ <debuffred>đánh dấu</> kẻ địch trúng phải cho đến khi chúng gỡ bỏ nó.\r\n\r\nCó thể nhặt lên.",
@@ -2829,10 +2829,10 @@
 							"id-ID": "AKTIFKAN pada target musuh yang sudah mati. Setelah beberapa saat, ambil <debuffred>snapshot</> musuh yang masih hidup dua kali.",
 							"it-IT": "ATTIVA su un nemico morto selezionato. Dopo un breve ritardo, <debuffred>INDIVIDUA</> due volte i nemici vivi.",
 							"ja-JP": "デスしている敵を対象にして「発動」する。少し時間をおいて、生きている敵を2度<debuffred>瞬間的に特定</>する。",
-							"ko-KR": "사망한 적을 지정해 활성화합니다. 잠시 후 살아있는 적의 <debuffred>위치</>를 두 번 표시합니다.",
+							"ko-KR": "사망한 적을 지정해 활성화합니다. 잠시 후 살아있는 적의 위치를 두 번 <debuffred>포착</>합니다.",
 							"pl-PL": "AKTYWUJ na namierzonym martwym wrogu. Po chwili dwukrotnie <debuffred>ujmuje</> stan żyjących wrogów.",
 							"pt-BR": "ATIVE em um inimigo morto. Após um tempo, <debuffred>captura a imagem</> de inimigos vivos duas vezes.",
-							"ru-RU": "Используйте на выбранном мертвом враге. После задержки живые враги дважды <debuffred>отслеживаются</>.",
+							"ru-RU": "Используйте на выбранном мертвом враге. После задержки дважды показывает <debuffred>статичную метку</> живых врагов.",
 							"th-TH": "กดใช้งานใส่ร่างของศัตรูที่ถูกฆ่า หลังจากดีเลย์ครู่หนึ่ง จะ<debuffred>สแนปช็อต</>ศัตรูที่ยังมีชีวิตอยู่สองครั้ง",
 							"tr-TR": "Hedeflenen ölü bir düşman üzerinde ETKİNLEŞTİR. Kısa bir gecikmenin ardından hayattaki rakiplerin iki kez <debuffred>anlık görüntüsünü alır</>.",
 							"vi-VN": "KÍCH HOẠT lên mục tiêu là kẻ địch đã hy sinh. Sau một khoảng trễ, <debuffred>chụp nhanh</> kẻ địch còn sống hai lần.",
@@ -3321,7 +3321,7 @@
 							"id-ID": "EQUIP <whitebold>Harmonize</>. Tekan FIRE ke sekutu yang ditarget untuk memberikan <teal>combat stim</> dan <teal>haste</> kepada mereka dan dirimu sendiri. Saat mendapatkan kill saat efek masih aktif, <teal>buff</> akan di-refresh jika kedua pemain yang <whitebold>Harmonize</> masih hidup. Tekan ALT FIRE untuk cast ke diri sendiri tanpa refresh.",
 							"it-IT": "EQUIPAGGIA <whitebold>Armonizzazione</>. Usa il FUOCO su un alleato selezionato per fornire un effetto <teal>ENERGIZZANTE</> e <teal>VELOCITÀ</> all'alleato e a te. Quando ottieni uccisioni mentre è attiva, rinnova il <teal>potenziamento</> se entrambi i giocatori <whitebold>ARMONIZZATI</> sono ancora vivi. Usa il FUOCO ALTERNATIVO per lanciare su se stessi senza ricarica.",
 							"ja-JP": "<whitebold>ハーモナイズ</>を構える。指定した味方に「発射」すると、その味方と自分に<teal>バトルスティム</>と<teal>移動速度上昇</>を付与する。発動中かつ<whitebold>ハーモナイズ</>を受けたエージェントが両方生存している状態でキルできた場合、<teal>バフ</>の効果が延長される。「オルト射撃」で自分自身に効果を付与できるが、その場合は延長は行われない。",
-							"ko-KR": "<whitebold>화음</>을 장착합니다. 아군을 조준해 발사하면 대상 아군과 자신에게 <teal>전투 자극제</> 및 <teal>이동 속도 상승</> 효과를 부여합니다. <whitebold>화음</> 효과를 가진 두 플레이어 모두 생존해 있을 경우 활성화된 상태에서 적을 처치하면 <teal>이로운 효과</>가 초기화됩니다. 보조 공격 시 재사용 대기시간 초기화 없이 자신에게 사용합니다.",
+							"ko-KR": "<whitebold>화음</>을 장착합니다. 아군을 조준해 발사하면 대상 아군과 자신에게 <teal>전투 자극제</> 및 <teal>가속</> 효과를 부여합니다. <whitebold>화음</> 효과를 가진 두 플레이어 모두 생존해 있을 경우 활성화된 상태에서 적을 처치하면 <teal>이로운 효과</>가 초기화됩니다. 보조 공격 시 재사용 대기시간 초기화 없이 자신에게 사용합니다.",
 							"pl-PL": "WYPOSAŻ <whitebold>Harmonizację</>. STRZEL do wybranego sojusznika, aby zapewnić <teal>stymulant bitewny</> i <teal>przyspieszenie</> jemu oraz sobie. Po zabójstwie w czasie działania efektu odnów <teal>wzmocnienie</>, jeśli obaj <whitebold>zharmonizowani</> gracze wciąż żyją. Naciśnij ALT. STRZAŁ, by użyć na sobie bez odnowienia.",
 							"pt-BR": "EQUIPE <whitebold>Harmonia</>. DISPARE em um aliado para conceder <teal>Estimulante de Combate</> e <teal>aceleração</> a vocês. Ao obter abates enquanto o efeito está ativo, o <teal>fortalecimento</> é redefinido se ambas as pessoas <whitebold>Harmonizadas</> ainda estiverem vivas. Use o DISPARO ALTERNATIVO para autoconjurar sem redefinição.",
 							"ru-RU": "Выбирает <whitebold>Созвучие</>. Прицельтесь в союзника и нажмите кнопку ОГОНЬ, чтобы дать союзнику <teal>боевой стимулятор</> и <teal>ускорить</> союзника и себя. Совершая убийства во время действия эффекта, вы обновляете время действия <teal>усиления</>, если оба игрока, на которых действует <whitebold>Созвучие</>, еще живы. Нажмите кнопку АЛЬТ. ОГОНЬ, чтобы применить умение на себя без обновления.",
@@ -3558,7 +3558,7 @@
 						"localizedByCulture":
 						{
 							"ar-AE": "روبوت الإنذار",
-							"de-DE": "Alarmbot",
+							"de-DE": "ALARMBOT",
 							"en-US": "ALARMBOT",
 							"es-ES": "Bot de alarma",
 							"es-MX": "Alarmabot",
@@ -3599,7 +3599,7 @@
 							"pt-BR": "EQUIPE uma <whitebold>Torreta</> destrutível. Enquanto estiver equipada, REATIVE para inverter a direção ou SEGURE o DISPARO ALTERNATIVO para girar. DISPARE para posicionar. Atira em inimigos na linha de visão.\r\n\r\nPode ser recuperada.",
 							"ru-RU": "Выбирает уничтожаемую <whitebold>Турель</>. Нажмите кнопку умения снова, чтобы изменить направление, или удерживайте кнопку АЛЬТ. ОГОНЬ, чтобы повернуть <whitebold>Турель</>. Нажмите кнопку ОГОНЬ, чтобы установить ее. Стреляет по врагам в пределах прямой видимости.\r\n\r\nМожно отозвать.",
 							"th-TH": "ติดตั้ง <whitebold>Turret</> ที่ทำลายได้ ขณะที่ติดตั้ง กดใช้งานอีกครั้งเพื่อสลับทิศทางหรือกดโหมดยิงเสริมค้างไว้เพื่อหมุน กดยิงเพื่อวาง ยิงใส่ศัตรูที่อยู่ในรัศมีการมองเห็น\r\n\r\nเรียกคืนได้",
-							"tr-TR": "Yok edilebilir bir <whitebold>Taret</> KUŞAN. Kuşanıldığında yönü çevirmek için TEKRAR ETKİNLEŞTİR veya döndürmek için ALT. ATIŞ'ı BASILI TUT. Yerleştirmek için ATEŞ ET. Görüş alanındaki düşmanlara ateş eder.\r\n\r\nGeri alınabilir.",
+							"tr-TR": "Yok edilebilir bir <whitebold>Taret</> KUŞAN. Kuşanılmışken yönü çevirmek için TEKRAR ETKİNLEŞTİR veya döndürmek için ALT. ATIŞ DÜĞMESİNİ BASILI TUT. Yerleştirmek için ATEŞ ET. Görüş alanındaki düşmanlara ateş eder.\r\n\r\nGeri alınabilir.",
 							"vi-VN": "TRANG BỊ một <whitebold>Trụ Súng</> có thể bị phá hủy. Khi được trang bị, TÁI KÍCH HOẠT để đảo chiều hoặc GIỮ BẮN PHỤ để xoay. BẮN để đặt. Bắn vào kẻ địch trong tầm nhìn.\r\n\r\nCó thể thu lại.",
 							"zh-CN": "【装备】可被摧毁的<whitebold>哨戒炮台</>。在此期间，可【再次激活】调转方向或【按住辅助射击】进行旋转。按【射击】进行部署。炮台会向视线内的敌人射击。\r\n\r\n此道具可以被召回。",
 							"zh-TW": "「裝備」一座可被摧毀的<whitebold>重火力砲塔</>。裝備時，「再次啟動」可翻轉方向，或長按「輔助攻擊」旋轉方向。點擊「攻擊」放置。向視線內的敵人射擊。\r\n\r\n可被召回。"
@@ -3653,7 +3653,7 @@
 							"pt-BR": "EQUIPE um <whitebold>Confinamento</> destrutível. DISPARE para preparar uma zona. Após um intervalo, <debuffred>detém</> inimigos no alcance.",
 							"ru-RU": "Выбирает уничтожаемую <whitebold>Блокировку</>. Нажмите кнопку ОГОНЬ, чтобы подготовить зону действия. После задержки вы <debuffred>сковываете</> врагов в ней.",
 							"th-TH": "ติดตั้ง <whitebold>Lockdown</> ที่ทำลายได้ กดยิงเพื่อเตรียมพื้นที่ หลังจากดีเลย์ชั่วครู่ จะ<debuffred>กักขัง</>ศัตรูที่อยู่ในระยะ",
-							"tr-TR": "Yok edilebilir bir <whitebold>Tecrit</> KUŞAN. Bir alan hazırlamak için ATEŞ ET. Kısa bir gecikmenin ardından menzil içindeki düşmanlara <debuffred>alıkoyma</> uygular.",
+							"tr-TR": "Yok edilebilir bir <whitebold>Tecrit</> KUŞAN. Bir alan hazırlamak için ATEŞ ET. Kısa bir gecikmenin ardından menzil içindeki düşmanları <debuffred>alıkoyar</>.",
 							"vi-VN": "TRANG BỊ một thiết bị <whitebold>Cầm Chân</> có thể bị phá hủy. BẮN để chuẩn bị một vùng. Sau một khoảng trễ, <debuffred>giam cầm</> kẻ địch trong phạm vi.",
 							"zh-CN": "【装备】可被摧毁的<whitebold>全面封锁</>。按【射击】进行部署。延迟后，<debuffred>束缚</>范围内的敌人。",
 							"zh-TW": "「裝備」一個可被摧毀的<whitebold>全面封鎖</>。點擊「攻擊」來準備一個區域。短暫延遲後，<debuffred>拘束</>範圍內的敵人。"
@@ -4472,7 +4472,7 @@
 							"pt-BR": "EQUIPE <whitebold>Poço Peçonhento</>. DISPARE para formar uma grande nuvem <whitebold>tóxica</> que bloqueia a visão e <debuffred>deteriora</> os inimigos dentro dela.\r\n\r\nSEGURE ATIVAR para cancelar a nuvem.",
 							"ru-RU": "Выбирает <whitebold>Гнездо гадюки</>. Нажмите кнопку ОГОНЬ, чтобы создать большое <whitebold>ядовитое</> облако, которое блокирует обзор врагам внутри и накладывает на них <debuffred>порчу</>.\r\n\r\nУдерживайте кнопку умения, чтобы отменить действие облака.",
 							"th-TH": "ติดตั้ง <whitebold>Viper’s Pit</> กดยิงเพื่อสร้างกลุ่มควัน<whitebold>พิษ</>ขนาดใหญ่ที่บดบังทัศนวิสัย และมอบสถานะ<debuffred>เสื่อมสลาย</>แก่ศัตรูที่อยู่ภายใน\r\n\r\nกดใช้งานค้างไว้เพื่อยกเลิกกลุ่มควัน",
-							"tr-TR": "<whitebold>Viper'ın İni</>'ni KUŞAN. Büyük, <whitebold>zehirli</>, içindeki düşmanları <debuffred>çürüten</> ve görüş engelleyen bir bulut oluşturmak için ATEŞ ET.\r\n\r\nBulutu iptal etmek için ETKİNLEŞTİR'i BASILI TUT.",
+							"tr-TR": "<whitebold>Viper'ın İni</>'ni KUŞAN. Büyük, <whitebold>zehirli</>, içindeki düşmanları <debuffred>çürüten</> ve görüş engelleyen bir bulut oluşturmak için ATEŞ ET.\r\n\r\nBulutu iptal etmek için ETKİNLEŞTİR DÜĞMESİNİ BASILI TUT.",
 							"vi-VN": "TRANG BỊ <whitebold>Hang Xà</>. BẮN để tạo ra một đám mây <whitebold>độc</> lớn chắn tầm nhìn và <debuffred>phân rã</> kẻ địch bên trong.\r\n\r\nGIỮ KÍCH HOẠT để hủy đám mây.",
 							"zh-CN": "【装备】<whitebold>蝰腹</>。按【射击】生成一大片可阻挡视野的<whitebold>有毒</>气雾，并使其中的敌人受到<debuffred>腐坏</>效果。\r\n\r\n【按住激活】可使气雾消散。",
 							"zh-TW": "「裝備」<whitebold>蝮蛇領域</>。點擊「攻擊」生成一大片<whitebold>有毒</>且阻擋視線的雲霧，對其中的敵人施加<debuffred>侵蝕</>效果。\r\n\r\n長按「啟動」以取消雲霧。"
@@ -4526,7 +4526,7 @@
 							"pt-BR": "A <whitebold>Toxina</> da Viper inflige <debuffred>deterioração</> contínua quando inimigos entram em contato. Recarrega combustível passivamente ao longo do tempo.",
 							"ru-RU": "<whitebold>Токсин</> Viper непрерывно накладывает <debuffred>порчу</> на врагов при контакте. Топливо постепенно восстанавливается с течением времени.",
 							"th-TH": "<whitebold>Toxin</> ของ Viper จะทำให้ศัตรูติดสถานะ<debuffred>เสื่อมสลาย</>อย่างต่อเนื่องเมื่อสัมผัสโดน เติมพลังงานสกิลโดยอัตโนมัติเมื่อเวลาผ่านไป",
-							"tr-TR": "Düşmanlar Viper'ın <whitebold>Zehir</>'ine temas ettiğinde sürekli olarak <debuffred>çürüme</> uygulanır. Zamanla pasif olarak yakıt yeniler.",
+							"tr-TR": "Düşmanlar Viper'ın <whitebold>Zehir</> alanına temas ettiğinde sürekli olarak <debuffred>çürüme</> uygulanır. Zamanla pasif olarak yakıt yeniler.",
 							"vi-VN": "Kẻ địch tiếp xúc với <whitebold>Độc Tố</> của Viper liên tục bị <debuffred>phân rã</>. Tự động hồi nhiên liệu theo thời gian.",
 							"zh-CN": "蝰蛇的<whitebold>药剂</>会对接触到的敌人持续造成<debuffred>腐坏</>效果。燃料会随时间自动恢复。",
 							"zh-TW": "敵人接觸薇蝮的<whitebold>毒素</>後，會持續遭到<debuffred>侵蝕</>。持續被動補充燃料。"
@@ -5726,7 +5726,7 @@
 							"pt-BR": "ENTRE na <whitebold>Forma Astral</>. Use o DISPARO ALTERNATIVO para EQUIPAR <whitebold>Divisa Cósmica</>. DISPARE para posicionar, gire e DISPARE novamente para criar uma parede indestrutível que bloqueia o som.",
 							"ru-RU": "Вы входите в <whitebold>Астральную форму</>. Нажмите кнопку АЛЬТ. ОГОНЬ, чтобы выбрать <whitebold>Пространственный разлом</>. Нажмите кнопку ОГОНЬ, чтобы указать точку запуска и повернуть разлом. Нажмите кнопку ОГОНЬ еще раз, чтобы создать неразрушимую стену, которая заглушает звуки.",
 							"th-TH": "เข้าสู่ <whitebold>Astral Form</> กดโหมดยิงเสริมเพื่อติดตั้ง <whitebold>Cosmic Divide</> กดยิงเพื่อตั้ง จากนั้นหมุนปรับทิศทางแล้วกดยิงอีกครั้งเพื่อสร้างกำแพงป้องกันเสียงที่ทำลายไม่ได้",
-							"tr-TR": "<whitebold>Astral Yolcu</> haline GİR. <whitebold>Kozmik Ayrım</> KUŞANMAK için ALT. ATIŞ kullan. Kurmak için ATEŞ ET, yönünü belirle ve sesi engelleyen yıkılamaz bir duvar oluşturmak için tekrar ATEŞ ET.",
+							"tr-TR": "<whitebold>Astral Yolcu</> haline GEÇ. <whitebold>Kozmik Ayrım</> KUŞANMAK için ALT. ATIŞ kullan. Kurmak için ATEŞ ET, yönünü belirle ve sesi engelleyen yok edilemez bir duvar oluşturmak için tekrar ATEŞ ET.",
 							"vi-VN": "CHUYỂN SANG <whitebold>Thể Tinh Vân</>. BẮN PHỤ để TRANG BỊ <whitebold>Phân Chia Vũ Trụ</>. BẮN để thiết lập, xoay hướng và BẮN lần nữa để tạo ra một bức tường không thể phá hủy và chặn âm thanh.",
 							"zh-CN": "【进入】<whitebold>星界形态</>。按【辅助射击】以【装备】<whitebold>宇宙分裂</>。按【射击】设置起点，调整方向后再次按【射击】，即可生成一道无法被摧毁且能阻隔声音的墙体。",
 							"zh-TW": "進入<whitebold>星體型態</>。點擊「輔助攻擊」裝備<whitebold>無垠星幕</>。點擊「攻擊」來設置、轉向，再次點擊「攻擊」即可生成一道無法被摧毀、能阻隔聲音的牆。"
@@ -5777,10 +5777,10 @@
 							"ja-JP": "アルティメットを「発動」すると<whitebold>アストラルフォーム</>に入る。「発射」で<whitebold>スター</>を放つ。 \r\n\r\n「インタラクト」で<whitebold>スター</>を回収する。<whitebold>スター</>を回収すると、短時間スモークが発生する。",
 							"ko-KR": "궁극기 활성화 시 <whitebold>천상계 형상</>으로 변신합니다. 발사하면 <whitebold>별</>을 사용합니다. \r\n\r\n상호작용을 하면 <whitebold>별</>을 회수합니다. 회수한 <whitebold>별</>은 잠시 연막을 생성합니다.",
 							"pl-PL": "AKTYWUJ ULT, aby PRZYBRAĆ <whitebold>Postać Astral</>. STRZEL, by rzucić <whitebold>Gwiazdki</>. \r\n\r\nWEJDŹ W INTERAKCJĘ, by przywołać <whitebold>Gwiazdkę</>. Przywołanie <whitebold>Gwiazdki</> tworzy krótkotrwały dym.",
-							"pt-BR": "ATIVE A ULTIMATE para ENTRAR na <whitebold>Forma Astral</>. DISPARE para conjurar <whitebold>Estrelas</>. \r\n\r\nINTERAJA para recuperar uma <whitebold>Estrela</>. Ao recuperar uma <whitebold>Estrela</>, uma breve fumaça é formada.",
+							"pt-BR": "ATIVE a ULTIMATE para ENTRAR na <whitebold>Forma Astral</>. DISPARE para conjurar <whitebold>Estrelas</>. \r\n\r\nINTERAJA para recuperar uma <whitebold>Estrela</>. Ao recuperar uma <whitebold>Estrela</>, uma breve fumaça é formada.",
 							"ru-RU": "Активируйте ультимейт, чтобы войти в <whitebold>Астральную форму</>. Нажмите кнопку ОГОНЬ, чтобы выпустить <whitebold>звезды</>. \r\n\r\nВзаимодействуйте со <whitebold>звездой</>, чтобы отозвать ее. Отозванная <whitebold>звезда</> на короткое время создает дымовую завесу.",
 							"th-TH": "กดใช้งานอัลติเมทเพื่อเข้าสู่ <whitebold>Astral Form</> กดยิงเพื่อร่าย<whitebold>ดวงดาว</> \r\n\r\nกดโต้ตอบเพื่อเรียก<whitebold>ดวงดาว</>กลับมา การเรียก<whitebold>ดวงดาว</>กลับมาจะสร้างควันเป็นเวลาสั้น ๆ",
-							"tr-TR": "<whitebold>Astral Yolcu</> haline GİRMEK için ULTİ YETENEĞİNİ ETKİNLEŞTİR. <whitebold>Yıldız</> kullanmak için ATEŞ ET. \r\n\r\nBir <whitebold>Yıldız</>'ı geri çağırmak için ETKİLEŞİME GİR. Bir <whitebold>Yıldız</>'ı geri çağırmak kısa süreli bir duman oluşturur.",
+							"tr-TR": "<whitebold>Astral Yolcu</> haline GEÇMEK için ULTİYİ ETKİNLEŞTİR. <whitebold>Yıldız</> kullanmak için ATEŞ ET. \r\n\r\nBir <whitebold>Yıldız</>'ı geri çağırmak için ETKİLEŞİME GİR. Bir <whitebold>Yıldız</>'ı geri çağırmak kısa süreli bir duman oluşturur.",
 							"vi-VN": "KÍCH HOẠT CHIÊU CUỐI để CHUYỂN SANG <whitebold>Thể Tinh Vân</>. BẮN để tung ra các <whitebold>Ngôi Sao</>. \r\n\r\nTƯƠNG TÁC để thu hồi một <whitebold>Ngôi Sao</>. Thu hồi một <whitebold>Ngôi Sao</> sẽ tạo khói trong chốc lát.",
 							"zh-CN": "【激活终极技能】以【进入】<whitebold>星界形态</>。按【射击】来施放<whitebold>星体</>。 \r\n\r\n与<whitebold>星体</>【互动】可将其召回。召回<whitebold>星体</>时将生成一道短暂存在的烟雾。",
 							"zh-TW": "「啟動」大絕進入<whitebold>星體型態</>。點擊「攻擊」來施放<whitebold>星辰</>。 \r\n\r\n點擊「互動」召回一顆<whitebold>星辰</>。召回<whitebold>星辰</>會短暫生成煙霧。"
@@ -5886,7 +5886,7 @@
 							"id-ID": "SEKETIKA melempar <whitebold>Stim Beacon</>. Saat mendarat, menciptakan zona yang memberikan <teal>combat stim</> dan <teal>haste</> kepada sekutu.",
 							"it-IT": "Lancia IMMEDIATAMENTE un <whitebold>Energetico</>. All'impatto, crea una zona che fornisce un effetto <teal>ENERGIZZANTE</> e <teal>VELOCITÀ</> agli alleati.",
 							"ja-JP": "<whitebold>スティムビーコン</>を投げる。着弾するとゾーンを形成する。ゾーン内では味方に<teal>バトルスティム</>を付与し、<teal>移動速度が増す</>。",
-							"ko-KR": "즉시 <whitebold>자극제 신호기</>를 던집니다. 지면에 닿으면 모든 아군에게 <teal>전투 자극제</> 및 <teal>이동 속도 상승</> 효과를 부여하는 구역을 생성합니다.",
+							"ko-KR": "즉시 <whitebold>자극제 신호기</>를 던집니다. 지면에 닿으면 모든 아군에게 <teal>전투 자극제</> 및 <teal>가속</> 효과를 부여하는 구역을 생성합니다.",
 							"pl-PL": "NATYCHMIAST rzuć <whitebold>Nadajnik Stymulujący</>. Po wylądowaniu stwórz strefę, która zapewnia sojusznikom <teal>stymulant bitewny</> i <teal>przyspieszenie</>.",
 							"pt-BR": "ARREMESSE um <whitebold>Sinalizador Estimulante</> INSTANTANEAMENTE. Ao aterrissar, cria uma zona que concede <teal>Estimulante de Combate</> e <teal>aceleração</> a aliados.",
 							"ru-RU": "Мгновенно бросает <whitebold>Маячок-стимулятор</>. При приземлении создает зону, которая дает союзникам <teal>боевой стимулятор</> и повышает их <teal>скорость</>.",
@@ -6377,10 +6377,10 @@
 							"ja-JP": "<whitebold>フォーカス</>中はリロードが速くなり、アイソが敵にダメージを与えたり倒したりすると破壊可能なエネルギーオーブが生成される。\r\n\r\nエネルギーオーブを撃つと、次に受けるダメージを1回分無効化するシールドを獲得し、<whitebold>フォーカス状態</>が更新される。",
 							"ko-KR": "<whitebold>집중</> 상태가 되면 재장전이 빨라지며, 아이소가 처치하거나 아이소에게 피해를 입고 쓰러진 적에게서 파괴 가능한 에너지 구슬이 생성됩니다.\r\n\r\n에너지 구슬을 쏘면 모든 유형의 피해를 한 번 흡수하는 보호막을 얻고 <whitebold>집중</> 상태가 초기화됩니다.",
 							"pl-PL": "Gdy Iso jest w stanie <whitebold>skupienia</>, przeładowuje szybciej i tworzy możliwe do zniszczenia kule energii z martwych wrogów, którym zadał obrażenia lub których zabił.\r\n\r\nGdy kula energii zostanie wystrzelona, przyznaje osłonkę, która blokuje jedno wystąpienie obrażeń, i odnawia <whitebold>skupienie</>.",
-							"pt-BR": "Enquanto estiver com <whitebold>Foco</>, recarregará mais rápido e criará orbes de energia destrutíveis a partir de inimigos que sofrerem dano de Iso ou forem abatidos por ele.\r\n\r\nAo destruir um orbe de energia, recebe um escudo que bloqueia uma instância de dano e renova o <whitebold>Foco</>.",
+							"pt-BR": "Enquanto está com <whitebold>Foco</>, recarrega mais rápido e cria orbes de energia destrutíveis a partir de inimigos que sofrerem dano de Iso ou forem abatidos por ele.\r\n\r\nAo destruir um orbe de energia, recebe um escudo que bloqueia uma instância de dano e renova o <whitebold>Foco</>.",
 							"ru-RU": "В состоянии <whitebold>фокуса</> оружие перезаряжается быстрее, а враги, убитые или раненные Iso, оставляют разрушаемые энергетические сферы.\r\n\r\nВыстрелив в сферу, вы получаете щит, один раз поглощающий урон, а также обновляете состояние <whitebold>фокуса</>.",
 							"th-TH": "ขณะที่อยู่ในสถานะ<whitebold>ตั้งสมาธิ</> จะรีโหลดเร็วขึ้นและสร้างออร์บพลังงานที่ทำลายได้จากศัตรูที่ตาย ซึ่ง Iso เป็นคนสร้างความเสียหายหรือฆ่าได้\r\n\r\nหลังจากยิงออร์บพลังงาน จะได้รับโล่ที่ป้องกันความเสียหายหนึ่งครั้ง และรีเฟรชสถานะ<whitebold>ตั้งสมาธิ</>",
-							"tr-TR": "<whitebold>Odaklanma</> sırasında daha hızlı şarjör değiştirirsin ve Iso'nun hasar verdiği veya alt ettiği ölü düşmanlar yok edilebilir enerji küreleri oluşturur.\r\n\r\nBir enerji küresi fırlatıldığında bir defalık hasar engelleyen bir kalkan kazandırır ve <whitebold>Odaklanma</>'yı yeniler.",
+							"tr-TR": "<whitebold>Odaklanma</> sırasında silahını daha hızlı doldurursun ve Iso'nun hasar verdiği veya öldürdüğü ölü düşmanlar yok edilebilir enerji küreleri oluşturur.\r\n\r\nBir enerji küresi vurulduğunda bir defalık hasar engelleyen bir kalkan kazandırır ve <whitebold>Odaklanma</>'yı yeniler.",
 							"vi-VN": "Khi đang <whitebold>Tập Trung</>, thay đạn nhanh hơn và tạo ra quả cầu năng lượng có thể bị phá hủy từ kẻ địch bị hạ mà Iso đã gây sát thương hoặc hạ gục.\r\n\r\nKhi bắn vào quả cầu năng lượng, nhận một lá chắn chặn một lần sát thương và làm mới <whitebold>Tập Trung</>.",
 							"zh-CN": "在<whitebold>心流</>状态下，壹决以更快速度装弹，且受到其伤害或被其击败的敌人会生成可摧毁的能量球。\r\n\r\n射击能量球，可获得一个可格挡一次伤害的护盾，并刷新<whitebold>心流</>状态。",
 							"zh-TW": "<whitebold>專注</>時，加快裝填速度，且遭到離索傷害或擊殺的敵人陣亡時，會產生可被摧毀的靈球。\r\n\r\n射中靈球時，獲得能阻擋一次傷害的護盾，並重置<whitebold>專注</>。"
@@ -6486,7 +6486,7 @@
 							"id-ID": "AKTIFKAN pada musuh yang mati dan sebelumnya kamu beri damage atau kamu bunuh untuk memperoleh <teal>haste</> dan <teal>overheal</>.",
 							"it-IT": "ATTIVA su un nemico morto selezionato che hai danneggiato o ucciso per ottenere <teal>VELOCITÀ</> e <teal>SALUTE IN ECCESSO</>.",
 							"ja-JP": "クローヴがキルまたは事前にダメージを与えていた、デスした敵を対象に「発動」で、<teal>移動速度が増し</>、<teal>オーバーヒール</>を得る。",
-							"ko-KR": "클로브가 처치하거나 클로브에게 피해를 입고 쓰러진 적을 지정해 활성화하면 <teal>이동 속도 상승</> 및 <teal>과다 회복</> 효과를 얻습니다.",
+							"ko-KR": "클로브가 처치하거나 클로브에게 피해를 입고 쓰러진 적을 지정해 활성화하면 <teal>가속</> 및 <teal>과다 회복</> 효과를 얻습니다.",
 							"pl-PL": "AKTYWUJ na namierzonym martwym wrogu, któremu zadano obrażenia lub którego zabito, aby zyskać <teal>przyspieszenie</> i <teal>nadmiarowe leczenie</>.",
 							"pt-BR": "ATIVE em um inimigo morto que tenha sido abatido ou sofrido dano seu para receber <teal>aceleração</> e <teal>Sobrecura</>.",
 							"ru-RU": "Используйте на выбранном мертвом враге, которому вы нанесли урон или которого убили, чтобы повысить <teal>скорость</> и получить <teal>сверхлечение</>.",
@@ -6759,7 +6759,7 @@
 							"id-ID": "SEKETIKA menggunakan fuel untuk mendapatkan <teal>haste</>. AKTIFKAN ULANG untuk membatalkan. Tekan ALT FIRE untuk meluncur ke depan atau ke arah gerakanmu.\r\n\r\nLuncuran direset tiap dua kill.",
 							"it-IT": "Consuma IMMEDIATAMENTE carburante per ottenere <teal>VELOCITÀ</>. RIATTIVA per annullare. Usa il FUOCO ALTERNATIVO per scivolare in avanti o nella direzione in cui ti muovi.\r\n\r\nLa scivolata si ripristina ogni due uccisioni.",
 							"ja-JP": "燃料を消費して<teal>移動速度が増す状態</>になる。「再発動」でキャンセルする。「オルト射撃」で前方か移動している方向にスライディングする。\r\n\r\nスライディングは敵を2回キルするたびにリセットされる。",
-							"ko-KR": "즉시 배터리 게이지를 소모해 <teal>이동 속도 상승</> 효과를 얻습니다. 재사용 시 취소됩니다. 보조 공격 시 전방 또는 이동 방향으로 슬라이드합니다.\r\n\r\n슬라이드는 2킬마다 초기화됩니다.",
+							"ko-KR": "즉시 배터리 게이지를 소모해 <teal>가속</> 효과를 얻습니다. 재사용 시 취소됩니다. 보조 공격 시 전방 또는 이동 방향으로 슬라이드합니다.\r\n\r\n슬라이드는 2킬마다 초기화됩니다.",
 							"pl-PL": "NATYCHMIAST zużyj paliwo, aby zyskać <teal>przyspieszenie</>. AKTYWUJ PONOWNIE, by anulować. Naciśnij ALT. STRZAŁ, by ślizgać się do przodu lub w kierunku ruchu.\r\n\r\nOdnawia się co dwa zabójstwa.",
 							"pt-BR": "Consuma combustível INSTANTANEAMENTE para receber <teal>aceleração</>. REATIVE para cancelar. Use o DISPARO ALTERNATIVO para deslizar para a frente ou na direção do seu movimento.\r\n\r\nO deslize é redefinido a cada dois abates.",
 							"ru-RU": "Мгновенно расходует топливо и повышает <teal>скорость</>. Нажмите кнопку умения снова, чтобы отменить. Нажмите кнопку АЛЬТ. ОГОНЬ, чтобы проскользить вперед или в выбранном направлении.\r\n\r\nЗаряд скольжения восстанавливается после каждых двух убийств.",
@@ -7521,7 +7521,7 @@
 							"id-ID": "EQUIP <whitebold>Convergent Paths</>. Tekan FIRE untuk mendapatkan <teal>haste</> dan mengirimkan zona ke depan yang akan <debuffred>menghalangi</> semua pemain.",
 							"it-IT": "EQUIPAGGIA <whitebold>Percorsi convergenti</>. Usa il FUOCO per ottenere <teal>VELOCITÀ</> e mandare in avanti una zona che <debuffred>INTRALCIA</> tutti i giocatori.",
 							"ja-JP": "<whitebold>コンバージェントパス</>を構える。「発射」で<teal>移動速度が増し</>、前方に進むゾーンを形成する。ゾーンは範囲内のすべてのエージェントに<debuffred>行動妨害</>を付与する。",
-							"ko-KR": "<whitebold>초점 교차</>를 장착합니다. 발사하면 <teal>이동 속도 상승</> 효과를 얻고, 모든 플레이어를 <debuffred>방해</>하는 광선을 내보냅니다.",
+							"ko-KR": "<whitebold>초점 교차</>를 장착합니다. 발사하면 <teal>가속</> 효과를 얻고, 모든 플레이어를 <debuffred>방해</>하는 광선을 내보냅니다.",
 							"pl-PL": "WYPOSAŻ <whitebold>Zbieżne Ścieżki</>. STRZEL, by zyskać <teal>przyspieszenie</> i wysłać strefę, która <debuffred>spowalnia</> wszystkich graczy.",
 							"pt-BR": "EQUIPE <whitebold>Caminhos Convergentes</>. DISPARE para receber <teal>aceleração</> e lançar uma zona que <debuffred>retém</> todos os jogadores.",
 							"ru-RU": "Выбирает <whitebold>Схождение</>. Нажмите кнопку ОГОНЬ, чтобы повысить <teal>скорость</> и запустить зону, которая <debuffred>сдерживает</> всех игроков.",
@@ -7745,7 +7745,7 @@
 							"pt-BR": "EQUIPE um <whitebold>Orbe de Barreira</> destrutível. Enquanto estiver equipado, REATIVE para rotacionar a barreira ou SEGURE o DISPARO ALTERNATIVO para girar. DISPARE para posicionar uma parede destrutível que se fortifica após um intervalo.",
 							"ru-RU": "Выбирает уничтожаемую <whitebold>Сферу барьера</>. После выбора нажмите кнопку умения снова, чтобы повернуть стену на 90 градусов, или удерживайте кнопку АЛЬТ. ОГОНЬ для плавного поворота. Нажмите кнопку ОГОНЬ, чтобы установить разрушаемую стену, которая укрепляется после задержки.",
 							"th-TH": "ติดตั้ง <whitebold>Barrier Orb</> ที่ทำลายได้ ขณะที่ติดตั้ง กดใช้งานอีกครั้งเพื่อหมุนกำแพงหรือกดโหมดยิงเสริมค้างไว้เพื่อหมุน กดยิงเพื่อวางกำแพงที่ทำลายได้ ซึ่งจะเสริมความแข็งแกร่งขึ้นหลังจากดีเลย์",
-							"tr-TR": "Yok edilebilir bir <whitebold>Bariyer Küresi</> KUŞAN. Kuşanıldığında duvarın yönünü çevirmek için TEKRAR ETKİNLEŞTİR veya onu döndürmek için ALT. ATIŞ'ı BASILI TUT. Bir süre sonra güçlenen yıkılabilir bir duvar yerleştirmek için ATEŞ ET.",
+							"tr-TR": "Yok edilebilir bir <whitebold>Bariyer Küresi</> KUŞAN. Kuşanılmışken duvarın yönünü çevirmek için TEKRAR ETKİNLEŞTİR veya onu döndürmek için ALT. ATIŞ DÜĞMESİNİ BASILI TUT. Bir süre sonra güçlenen yok edilebilir bir duvar yerleştirmek için ATEŞ ET.",
 							"vi-VN": "TRANG BỊ một <whitebold>Tường Băng Bảo Hộ</> có thể bị phá hủy. Khi đang trang bị, TÁI KÍCH HOẠT để xoay hướng quanh trục hoặc GIỮ BẮN PHỤ để xoay tự do. BẮN để đặt một bức tường có thể phá hủy và sẽ được gia cố sau một khoảng thời gian.",
 							"zh-CN": "【装备】可被摧毁的<whitebold>玉城</>。在此期间，可【再次激活】调转墙体方向或【按住辅助射击】进行旋转。按【射击】放置一道可被摧毁的墙体，墙体将在短暂延迟后加固。",
 							"zh-TW": "「裝備」一顆可被摧毀的<whitebold>屏障靈球</>。裝備時，「再次啟動」可側轉牆面，或長按「輔助攻擊」旋轉方向。點擊「攻擊」放置一道可被摧毀的牆面，在短暫延遲後加固硬化。"
@@ -8618,7 +8618,7 @@
 							"pt-BR": "Arremesse uma nuvem INSTANTANEAMENTE. Forma uma fumaça breve em qualquer superfície ou após um intervalo. SEGURE ATIVAR para guiar em direção à sua retícula.",
 							"ru-RU": "Мгновенно бросает облако. После задержки или на любой поверхности облако на короткое время превращается в дымовую завесу. Удерживайте кнопку умения, чтобы завеса двигалась в направлении вашего прицела.",
 							"th-TH": "ขว้างกลุ่มควันออกไปทันที สร้างควันเป็นเวลาสั้น ๆ บนพื้นผิวใดก็ได้หรือหลังจากดีเลย์ชั่วครู่ กดใช้งานค้างไว้เพื่อควบคุมทิศทางตามตำแหน่งเป้าเล็งของคุณ",
-							"tr-TR": "ANINDA bir bulut fırlat. Herhangi bir yüzeyde veya kısa bir gecikmeden sonra kısa süreli bir duman oluşturur. Nişangâhının baktığı tarafa doğru yönlendirmek için ETKİNLEŞTİR'i BASILI TUT.",
+							"tr-TR": "ANINDA bir bulut fırlat. Herhangi bir yüzeyde veya kısa bir gecikmeden sonra kısa süreli bir duman oluşturur. Nişangâhının baktığı tarafa doğru yönlendirmek için ETKİNLEŞTİR DÜĞMESİNİ BASILI TUT.",
 							"vi-VN": "LẬP TỨC ném ra một đám mây. Biến thành một làn khói ngắn trên bất kỳ bề mặt nào hoặc sau một khoảng trễ. GIỮ KÍCH HOẠT để điều khiển hướng di chuyển theo tâm ngắm của bạn.",
 							"zh-CN": "【立即】投掷一团烟雾。触碰到任意表面或在一段延迟后，形成一朵短暂存在的云雾。【按住激活】可使其朝你准星的方向移动。",
 							"zh-TW": "立即丟出一團雲霧。在任何表面或短暫延遲後會短暫化為煙霧。長按「啟動」依照十字準星的方向轉彎。"
@@ -9351,14 +9351,14 @@
 			"stats":
 			{
 				"fireMode": "FullyAutomatic",
-				"fireRate": 6.5,
+				"fireRate": 7,
 				"magazineSize": 18,
 				"runSpeedMultiplier": 0.80000001192092896,
 				"equipTimeSeconds": 1,
 				"reloadTimeSeconds": 2.5,
 				"firstBulletAccuracy": 0.15000000596046448,
 				"shotgunPelletCount": 1,
-				"wallPenetration": "Medium",
+				"wallPenetration": "High",
 				"damageRanges": [
 					{
 						"rangeStartMeters": 0,
@@ -9372,7 +9372,7 @@
 				"aDSStats":
 				{
 					"zoomMultiplier": 2,
-					"fireRate": 6.5,
+					"fireRate": 7,
 					"runSpeedMultiplier": 0.75999999046325684,
 					"burstCount": 1,
 					"firstBulletAccuracy": 0.039999999105930328
@@ -14135,7 +14135,7 @@
 							"ru-RU": "Odin \"Прайм//2.0\"",
 							"th-TH": "Prime//2.0 Odin",
 							"tr-TR": "Asil//2.0 Odin",
-							"vi-VN": "Odin Hoàng Gia//2.0",
+							"vi-VN": "Odin Prime//2.0",
 							"zh-CN": "紫阙金琅//2.0 奥丁",
 							"zh-TW": "紫金狂潮//2.0 奧丁"
 						}
@@ -14164,7 +14164,7 @@
 							"ru-RU": "Odin \"Прайм//2.0\" уровень 4\n(расцветка 1 \"Золотой\")",
 							"th-TH": "Prime//2.0 Odin เลเวล 4\n(ตัวเลือกที่ 1 สีทอง)",
 							"tr-TR": "4. Seviye Asil//2.0 Odin\n(Stil 1 - Altın)",
-							"vi-VN": "Odin Hoàng Gia//2.0 Cấp 4\n(Dạng 1 Ánh Vàng)",
+							"vi-VN": "Odin Prime//2.0 Cấp 4\n(Dạng 1 Ánh Vàng)",
 							"zh-CN": "紫阙金琅//2.0 奥丁 等级4\n（炫彩1 金色）",
 							"zh-TW": "紫金狂潮//2.0 奧丁 等級4\n（幻彩1 金色）"
 						}
@@ -14193,7 +14193,7 @@
 							"ru-RU": "Odin \"Прайм//2.0\" уровень 4\n(расцветка 2 \"Зеленый\")",
 							"th-TH": "Prime//2.0 Odin เลเวล 4\n(ตัวเลือกที่ 2 สีเขียว)",
 							"tr-TR": "4. Seviye Asil//2.0 Odin\n(Stil 2 - Yeşil)",
-							"vi-VN": "Odin Hoàng Gia//2.0 Cấp 4\n(Dạng 2 Ánh Lục)",
+							"vi-VN": "Odin Prime//2.0 Cấp 4\n(Dạng 2 Ánh Lục)",
 							"zh-CN": "紫阙金琅//2.0 奥丁 等级4\n（炫彩2 绿色）",
 							"zh-TW": "紫金狂潮//2.0 奧丁 等級4\n（幻彩2 綠色）"
 						}
@@ -14222,7 +14222,7 @@
 							"ru-RU": "Odin \"Прайм//2.0\" уровень 4\n(расцветка 3 \"Оранжевый\")",
 							"th-TH": "Prime//2.0 Odin เลเวล 4\n(ตัวเลือกที่ 3 สีส้ม)",
 							"tr-TR": "4. Seviye Asil//2.0 Odin\n(Stil 3 - Turuncu)",
-							"vi-VN": "Odin Hoàng Gia//2.0 Cấp 4\n(Dạng 3 Ánh Cam)",
+							"vi-VN": "Odin Prime//2.0 Cấp 4\n(Dạng 3 Ánh Cam)",
 							"zh-CN": "紫阙金琅//2.0 奥丁 等级4\n（炫彩3 橙色）",
 							"zh-TW": "紫金狂潮//2.0 奧丁 等級4\n（幻彩3 橘色）"
 						}
@@ -14253,7 +14253,7 @@
 							"ru-RU": "Odin \"Прайм//2.0\"",
 							"th-TH": "Prime//2.0 Odin",
 							"tr-TR": "Asil//2.0 Odin",
-							"vi-VN": "Odin Hoàng Gia//2.0",
+							"vi-VN": "Odin Prime//2.0",
 							"zh-CN": "紫阙金琅//2.0 奥丁",
 							"zh-TW": "紫金狂潮//2.0 奧丁"
 						}
@@ -14282,7 +14282,7 @@
 							"ru-RU": "Odin \"Прайм//2.0\" уровень 2",
 							"th-TH": "Prime//2.0 Odin เลเวล 2",
 							"tr-TR": "2. Seviye Asil//2.0 Odin",
-							"vi-VN": "Odin Hoàng Gia//2.0 Cấp 2",
+							"vi-VN": "Odin Prime//2.0 Cấp 2",
 							"zh-CN": "紫阙金琅//2.0 奥丁 等级2",
 							"zh-TW": "紫金狂潮//2.0 奧丁 等級2"
 						}
@@ -14311,7 +14311,7 @@
 							"ru-RU": "Odin \"Прайм//2.0\" уровень 3",
 							"th-TH": "Prime//2.0 Odin เลเวล 3",
 							"tr-TR": "3. Seviye Asil//2.0 Odin",
-							"vi-VN": "Odin Hoàng Gia//2.0 Cấp 3",
+							"vi-VN": "Odin Prime//2.0 Cấp 3",
 							"zh-CN": "紫阙金琅//2.0 奥丁 等级3",
 							"zh-TW": "紫金狂潮//2.0 奧丁 等級3"
 						}
@@ -14340,7 +14340,7 @@
 							"ru-RU": "Odin \"Прайм//2.0\" уровень 4",
 							"th-TH": "Prime//2.0 Odin เลเวล 4",
 							"tr-TR": "4. Seviye Asil//2.0 Odin",
-							"vi-VN": "Odin Hoàng Gia//2.0 Cấp 4",
+							"vi-VN": "Odin Prime//2.0 Cấp 4",
 							"zh-CN": "紫阙金琅//2.0 奥丁 等级4",
 							"zh-TW": "紫金狂潮//2.0 奧丁 等級4"
 						}
@@ -14369,7 +14369,7 @@
 					"ru-RU": "Odin \"Прайм//2.0\"",
 					"th-TH": "Prime//2.0 Odin",
 					"tr-TR": "Asil//2.0 Odin",
-					"vi-VN": "Odin Hoàng Gia//2.0",
+					"vi-VN": "Odin Prime//2.0",
 					"zh-CN": "紫阙金琅//2.0 奥丁",
 					"zh-TW": "紫金狂潮//2.0 奧丁"
 				}
@@ -18760,7 +18760,7 @@
 							"tr-TR": "4. Seviye Anomali Ares\n(Stil 1 - Mavi)",
 							"vi-VN": "Ares Singularity Cấp 4\n(Dạng 1 Ánh Lam)",
 							"zh-CN": "奇点 战神 等级4\r\n（炫彩1 蓝色）",
-							"zh-TW": "奇點 戰神 等級4\n（幻彩1 藍色）"
+							"zh-TW": "奇點 戰神 等級4\r\n(幻彩1 藍色)"
 						}
 					}
 				},
@@ -18789,7 +18789,7 @@
 							"tr-TR": "4. Seviye Anomali Ares\n(Stil 2 - Kırmızı)",
 							"vi-VN": "Ares Singularity Cấp 4\n(Dạng 2 Ánh Đỏ)",
 							"zh-CN": "奇点 战神 等级4\r\n（炫彩2 红色）",
-							"zh-TW": "奇點 戰神 等級4\n（幻彩2 紅色）"
+							"zh-TW": "奇點 戰神 等級4\r\n(幻彩2 紅色)"
 						}
 					}
 				},
@@ -18818,7 +18818,7 @@
 							"tr-TR": "4. Seviye Anomali Ares\n(Stil 3 - Mor)",
 							"vi-VN": "Ares Singularity Cấp 4\n(Dạng 3 Ánh Tím)",
 							"zh-CN": "奇点 战神 等级4\r\n（炫彩3 紫色）",
-							"zh-TW": "奇點 戰神 等級4\n（幻彩3 紫色）"
+							"zh-TW": "奇點 戰神 等級4\r\n(幻彩3 紫色)"
 						}
 					}
 				}
@@ -32219,7 +32219,7 @@
 							"ru-RU": "Vandal \"Прайм\"",
 							"th-TH": "Prime Vandal",
 							"tr-TR": "Asil Vandal",
-							"vi-VN": "Vandal Hoàng Gia",
+							"vi-VN": "Vandal Prime",
 							"zh-CN": "紫阙金琅 狂徒",
 							"zh-TW": "紫金狂潮 暴徒"
 						}
@@ -32248,7 +32248,7 @@
 							"ru-RU": "Vandal \"Прайм\" уровень 4\n(расцветка 1 \"Оранжевый\")",
 							"th-TH": "Prime Vandal เลเวล 4\n(ตัวเลือกที่ 1 สีส้ม)",
 							"tr-TR": "4. Seviye Asil Vandal\n(Stil 1 - Turuncu)",
-							"vi-VN": "Vandal Hoàng Gia Cấp 4\n(Dạng 1 Ánh Cam)",
+							"vi-VN": "Vandal Prime Cấp 4\n(Dạng 1 Ánh Cam)",
 							"zh-CN": "紫阙金琅 狂徒 等级4\n（炫彩1 橙色）",
 							"zh-TW": "紫金狂潮 暴徒 等級4\n（幻彩1 橘色）"
 						}
@@ -32277,7 +32277,7 @@
 							"ru-RU": "Vandal \"Прайм\" уровень 4\n(расцветка 2 \"Синий\")",
 							"th-TH": "Prime Vandal เลเวล 4\n(ตัวเลือกที่ 2 สีฟ้า)",
 							"tr-TR": "4. Seviye Asil Vandal\n(Stil 2 - Mavi)",
-							"vi-VN": "Vandal Hoàng Gia Cấp 4\n(Dạng 2 Ánh Lam)",
+							"vi-VN": "Vandal Prime Cấp 4\n(Dạng 2 Ánh Lam)",
 							"zh-CN": "紫阙金琅 狂徒 等级4\n（炫彩2 蓝色）",
 							"zh-TW": "紫金狂潮 暴徒 等級4\n（幻彩2 藍色）"
 						}
@@ -32306,7 +32306,7 @@
 							"ru-RU": "Vandal \"Прайм\" уровень 4\n(расцветка 3 \"Желтый\")",
 							"th-TH": "Prime Vandal เลเวล 4\n(ตัวเลือกที่ 3 สีเหลือง)",
 							"tr-TR": "4. Seviye Asil Vandal\n(Stil 3 - Sarı)",
-							"vi-VN": "Vandal Hoàng Gia Cấp 4\n(Dạng 3 Ánh Vàng)",
+							"vi-VN": "Vandal Prime Cấp 4\n(Dạng 3 Ánh Vàng)",
 							"zh-CN": "紫阙金琅 狂徒 等级4\n（炫彩3 黄色）",
 							"zh-TW": "紫金狂潮 暴徒 等級4\n（幻彩3 黃色）"
 						}
@@ -32337,7 +32337,7 @@
 							"ru-RU": "Vandal \"Прайм\"",
 							"th-TH": "Prime Vandal",
 							"tr-TR": "Asil Vandal",
-							"vi-VN": "Vandal Hoàng Gia",
+							"vi-VN": "Vandal Prime",
 							"zh-CN": "紫阙金琅 狂徒",
 							"zh-TW": "紫金狂潮 暴徒"
 						}
@@ -32366,7 +32366,7 @@
 							"ru-RU": "Vandal \"Прайм\" уровень 2",
 							"th-TH": "Prime Vandal เลเวล 2",
 							"tr-TR": "2. Seviye Asil Vandal",
-							"vi-VN": "Vandal Hoàng Gia Cấp 2",
+							"vi-VN": "Vandal Prime Cấp 2",
 							"zh-CN": "紫阙金琅 狂徒 等级2",
 							"zh-TW": "紫金狂潮 暴徒 等級2"
 						}
@@ -32395,7 +32395,7 @@
 							"ru-RU": "Vandal \"Прайм\" уровень 3",
 							"th-TH": "Prime Vandal เลเวล 3",
 							"tr-TR": "3. Seviye Asil Vandal",
-							"vi-VN": "Vandal Hoàng Gia Cấp 3",
+							"vi-VN": "Vandal Prime Cấp 3",
 							"zh-CN": "紫阙金琅 狂徒 等级3",
 							"zh-TW": "紫金狂潮 暴徒 等級3"
 						}
@@ -32424,7 +32424,7 @@
 							"ru-RU": "Vandal \"Прайм\" уровень 4",
 							"th-TH": "Prime Vandal เลเวล 4",
 							"tr-TR": "4. Seviye Asil Vandal",
-							"vi-VN": "Vandal Hoàng Gia Cấp 4",
+							"vi-VN": "Vandal Prime Cấp 4",
 							"zh-CN": "紫阙金琅 狂徒 等级4",
 							"zh-TW": "紫金狂潮 暴徒 等級4"
 						}
@@ -32453,7 +32453,7 @@
 					"ru-RU": "Vandal \"Прайм\"",
 					"th-TH": "Prime Vandal",
 					"tr-TR": "Asil Vandal",
-					"vi-VN": "Vandal Hoàng Gia",
+					"vi-VN": "Vandal Prime",
 					"zh-CN": "紫阙金琅 狂徒",
 					"zh-TW": "紫金狂潮 暴徒"
 				}
@@ -42798,6 +42798,273 @@
 		},
 		{
 			"weaponId": "8DB0A1BF-4A50-832A-4566-FAAAA6D250CA",
+			"defaultChromaId": "D741A0CA-417A-2665-8B38-6FA72F892C90",
+			"chromas": [
+				{
+					"id": "D741A0CA-417A-2665-8B38-6FA72F892C90",
+					"label": "D741A0CA-417A-2665-8B38-6FA72F892C90",
+					"name":
+					{
+						"defaultText": "Prime Warden",
+						"localizedByCulture":
+						{
+							"ar-AE": "برايم واردن",
+							"de-DE": "Warden – Prime",
+							"en-US": "Prime Warden",
+							"es-ES": "Warden Prime",
+							"es-MX": "Warden Supremo",
+							"fr-FR": "Warden (Primordial)",
+							"id-ID": "Prime Warden",
+							"it-IT": "Warden Prime",
+							"ja-JP": "プライム ウォーデン",
+							"ko-KR": "프라임 워든",
+							"pl-PL": "Warden Prime",
+							"pt-BR": "Warden Sublime",
+							"ru-RU": "Warden \"Прайм\"",
+							"th-TH": "Prime Warden",
+							"tr-TR": "Asil Warden",
+							"vi-VN": "Warden Prime",
+							"zh-CN": "紫阙金琅//3.0 悍狼",
+							"zh-TW": "紫金狂潮 守望者"
+						}
+					}
+				},
+				{
+					"id": "6D9E0443-4AC1-839C-49DA-93A191E49A49",
+					"label": "6D9E0443-4AC1-839C-49DA-93A191E49A49",
+					"name":
+					{
+						"defaultText": "Prime Warden Level 4\r\n(Variant 1 Orange)",
+						"localizedByCulture":
+						{
+							"ar-AE": "برايم واردن المستوى 4\r\n(بديل 1 برتقالي)",
+							"de-DE": "Warden – Prime Level 4\r\n(Variante 1, Orange)",
+							"en-US": "Prime Warden Level 4\r\n(Variant 1 Orange)",
+							"es-ES": "Warden Prime de nivel 4\r\n(variante 1: naranja)",
+							"es-MX": "Warden Supremo nivel 4\r\n(Variante 1 Naranja)",
+							"fr-FR": "Warden (Primordial) niveau 4\r\n(variante 1 Orange)",
+							"id-ID": "Prime Warden Level 4\r\n(Varian 1 Oranye)",
+							"it-IT": "Warden Prime livello 4\r\n(variante 1 Arancione)",
+							"ja-JP": "プライム ウォーデン Lv.4\r\n(ヴァリアント 1 オレンジ)",
+							"ko-KR": "프라임 워든 4레벨\r\n(변형 1 주황색)",
+							"pl-PL": "Warden Prime (Poziom 4)\r\n(Wersja 1 – pomarańczowa)",
+							"pt-BR": "Warden Sublime Nível 4\r\n(Variante 1 Laranja)",
+							"ru-RU": "Warden \"Прайм\" уровень 4\r\n(расцветка 1 \"Оранжевый\")",
+							"th-TH": "Prime Warden เลเวล 4\r\n(ตัวเลือกที่ 1 สีส้ม)",
+							"tr-TR": "4. Seviye Asil Warden\r\n(Stil 1 - Turuncu)",
+							"vi-VN": "Warden Prime Cấp 4\r\n(Dạng 1 Ánh Cam)",
+							"zh-CN": "紫阙金琅//3.0 悍狼 等级4\r\n（炫彩1 橙色）",
+							"zh-TW": "紫金狂潮 守望者 等級4\r\n(幻彩1 橘色)"
+						}
+					}
+				},
+				{
+					"id": "E87DD498-4121-3EEC-E0EC-55BE9AD2CD46",
+					"label": "E87DD498-4121-3EEC-E0EC-55BE9AD2CD46",
+					"name":
+					{
+						"defaultText": "Prime Warden Level 4\r\n(Variant 2 Cyan)",
+						"localizedByCulture":
+						{
+							"ar-AE": "برايم واردن المستوى 4\r\n(بديل 2 سماوي)",
+							"de-DE": "Warden – Prime Level 4\r\n(Variante 2, Türkis)",
+							"en-US": "Prime Warden Level 4\r\n(Variant 2 Cyan)",
+							"es-ES": "Warden Prime de nivel 4\r\n(variante 2: cian)",
+							"es-MX": "Warden Supremo nivel 4\r\n(Variante 2 Cian)",
+							"fr-FR": "Warden (Primordial) niveau 4\r\n(variante 2 Cyan)",
+							"id-ID": "Prime Warden Level 4\r\n(Varian 2 Cyan)",
+							"it-IT": "Warden Prime livello 4\r\n(variante 2 Ciano)",
+							"ja-JP": "プライム ウォーデン Lv.4\r\n(ヴァリアント 2 シアン)",
+							"ko-KR": "프라임 워든 4레벨\r\n(변형 2 청록색)",
+							"pl-PL": "Warden Prime (Poziom 4)\r\n(Wersja 2 – cyjanowa)",
+							"pt-BR": "Warden Sublime Nível 4\r\n(Variante 2 Ciano)",
+							"ru-RU": "Warden \"Прайм\" уровень 4\r\n(расцветка 2 \"Голубой\")",
+							"th-TH": "Prime Warden เลเวล 4\r\n(ตัวเลือกที่ 2 สีฟ้าอมเขียว)",
+							"tr-TR": "4. Seviye Asil Warden\r\n(Stil 2 - Camgöbeği)",
+							"vi-VN": "Warden Prime Cấp 4\r\n(Dạng 2 Ánh Xanh Lơ)",
+							"zh-CN": "紫阙金琅//3.0 悍狼 等级4\r\n（炫彩2 青色）",
+							"zh-TW": "紫金狂潮 守望者 等級4\r\n(幻彩2 青色)"
+						}
+					}
+				},
+				{
+					"id": "80E13A52-4E0D-B2E5-4697-72851DBBFB0B",
+					"label": "80E13A52-4E0D-B2E5-4697-72851DBBFB0B",
+					"name":
+					{
+						"defaultText": "Prime Warden Level 4\r\n(Variant 3 Yellow)",
+						"localizedByCulture":
+						{
+							"ar-AE": "برايم واردن المستوى 4\r\n(بديل 3 أصفر)",
+							"de-DE": "Warden – Prime Level 4\r\n(Variante 3, Gelb)",
+							"en-US": "Prime Warden Level 4\r\n(Variant 3 Yellow)",
+							"es-ES": "Warden Prime de nivel 4\r\n(variante 3: amarillo)",
+							"es-MX": "Warden Supremo nivel 4\r\n(Variante 3 Amarilla)",
+							"fr-FR": "Warden (Primordial) niveau 4\r\n(variante 3 Jaune)",
+							"id-ID": "Prime Warden Level 4\r\n(Varian 3 Kuning)",
+							"it-IT": "Warden Prime livello 4\r\n(variante 3 Gialla)",
+							"ja-JP": "プライム ウォーデン Lv.4\r\n(ヴァリアント 3 イエロー)",
+							"ko-KR": "프라임 워든 4레벨\r\n(변형 3 노란색)",
+							"pl-PL": "Warden Prime (Poziom 4)\r\n(wersja 3 – żółta)",
+							"pt-BR": "Warden Sublime Nível 4\r\n(Variante 3 Amarela)",
+							"ru-RU": "Warden \"Прайм\" уровень 4\r\n(расцветка 3 \"Желтый\")",
+							"th-TH": "Prime Warden เลเวล 4\r\n(ตัวเลือกที่ 3 สีเหลือง)",
+							"tr-TR": "4. Seviye Asil Warden\r\n(Stil 3 - Sarı)",
+							"vi-VN": "Warden Prime Cấp 4\r\n(Dạng 3 Ánh Vàng)",
+							"zh-CN": "紫阙金琅//3.0 悍狼 等级4\r\n（炫彩3 黄色）",
+							"zh-TW": "紫金狂潮 守望者 等級4\r\n(幻彩3 黃色)"
+						}
+					}
+				}
+			],
+			"levels": [
+				{
+					"id": "2625C46F-49E7-C8FC-842C-E98968CB0308",
+					"label": "2625C46F-49E7-C8FC-842C-E98968CB0308",
+					"name":
+					{
+						"defaultText": "Prime Warden",
+						"localizedByCulture":
+						{
+							"ar-AE": "برايم واردن",
+							"de-DE": "Warden – Prime",
+							"en-US": "Prime Warden",
+							"es-ES": "Warden Prime",
+							"es-MX": "Warden Supremo",
+							"fr-FR": "Warden (Primordial)",
+							"id-ID": "Prime Warden",
+							"it-IT": "Warden Prime",
+							"ja-JP": "プライム ウォーデン",
+							"ko-KR": "프라임 워든",
+							"pl-PL": "Warden Prime",
+							"pt-BR": "Warden Sublime",
+							"ru-RU": "Warden \"Прайм\"",
+							"th-TH": "Prime Warden",
+							"tr-TR": "Asil Warden",
+							"vi-VN": "Warden Prime",
+							"zh-CN": "紫阙金琅//3.0 悍狼",
+							"zh-TW": "紫金狂潮 守望者"
+						}
+					}
+				},
+				{
+					"id": "0E5DA88E-4C2F-C27C-C626-9E991DB3BBD5",
+					"label": "0E5DA88E-4C2F-C27C-C626-9E991DB3BBD5",
+					"name":
+					{
+						"defaultText": "Prime Warden Level 2",
+						"localizedByCulture":
+						{
+							"ar-AE": "برايم واردن المستوى 2",
+							"de-DE": "Warden – Prime Level 2",
+							"en-US": "Prime Warden Level 2",
+							"es-ES": "Warden Prime de nivel 2",
+							"es-MX": "Warden Supremo nivel 2",
+							"fr-FR": "Warden (Primordial) niveau 2",
+							"id-ID": "Prime Warden Level 2",
+							"it-IT": "Warden Prime livello 2",
+							"ja-JP": "プライム ウォーデン Lv.2",
+							"ko-KR": "프라임 워든 2레벨",
+							"pl-PL": "Warden Prime (Poziom 2)",
+							"pt-BR": "Warden Sublime Nível 2",
+							"ru-RU": "Warden \"Прайм\" уровень 2",
+							"th-TH": "Prime Warden เลเวล 2",
+							"tr-TR": "2. Seviye Asil Warden",
+							"vi-VN": "Warden Prime Cấp 2",
+							"zh-CN": "紫阙金琅//3.0 悍狼 等级2",
+							"zh-TW": "紫金狂潮 守望者 等級2"
+						}
+					}
+				},
+				{
+					"id": "5205DC7A-4987-36AA-B816-BD9814F3DD61",
+					"label": "5205DC7A-4987-36AA-B816-BD9814F3DD61",
+					"name":
+					{
+						"defaultText": "Prime Warden Level 3",
+						"localizedByCulture":
+						{
+							"ar-AE": "برايم واردن المستوى 3",
+							"de-DE": "Warden – Prime Level 3",
+							"en-US": "Prime Warden Level 3",
+							"es-ES": "Warden Prime de nivel 3",
+							"es-MX": "Warden Supremo nivel 3",
+							"fr-FR": "Warden (Primordial) niveau 3",
+							"id-ID": "Prime Warden Level 3",
+							"it-IT": "Warden Prime livello 3",
+							"ja-JP": "プライム ウォーデン Lv.3",
+							"ko-KR": "프라임 워든 3레벨",
+							"pl-PL": "Warden Prime (Poziom 3)",
+							"pt-BR": "Warden Sublime Nível 3",
+							"ru-RU": "Warden \"Прайм\" уровень 3",
+							"th-TH": "Prime Warden เลเวล 3",
+							"tr-TR": "3. Seviye Asil Warden",
+							"vi-VN": "Warden Prime Cấp 3",
+							"zh-CN": "紫阙金琅//3.0 悍狼 等级3",
+							"zh-TW": "紫金狂潮 守望者 等級3"
+						}
+					}
+				},
+				{
+					"id": "2D324AF0-4E4E-9224-C5D4-6CA6DF236F48",
+					"label": "2D324AF0-4E4E-9224-C5D4-6CA6DF236F48",
+					"name":
+					{
+						"defaultText": "Prime Warden Level 4",
+						"localizedByCulture":
+						{
+							"ar-AE": "برايم واردن المستوى 4",
+							"de-DE": "Warden – Prime Level 4",
+							"en-US": "Prime Warden Level 4",
+							"es-ES": "Warden Prime de nivel 4",
+							"es-MX": "Warden Supremo nivel 4",
+							"fr-FR": "Warden (Primordial) niveau 4",
+							"id-ID": "Prime Warden Level 4",
+							"it-IT": "Warden Prime livello 4",
+							"ja-JP": "プライム ウォーデン Lv.4",
+							"ko-KR": "프라임 워든 4레벨",
+							"pl-PL": "Warden Prime (Poziom 4)",
+							"pt-BR": "Warden Sublime Nível 4",
+							"ru-RU": "Warden \"Прайм\" уровень 4",
+							"th-TH": "Prime Warden เลเวล 4",
+							"tr-TR": "4. Seviye Asil Warden",
+							"vi-VN": "Warden Prime Cấp 4",
+							"zh-CN": "紫阙金琅//3.0 悍狼 等级4",
+							"zh-TW": "紫金狂潮 守望者 等級4"
+						}
+					}
+				}
+			],
+			"id": "8CC15C34-4001-E285-6495-7C81DBF049CF",
+			"label": "8CC15C34-4001-E285-6495-7C81DBF049CF",
+			"name":
+			{
+				"defaultText": "Prime Warden",
+				"localizedByCulture":
+				{
+					"ar-AE": "برايم واردن",
+					"de-DE": "Warden – Prime",
+					"en-US": "Prime Warden",
+					"es-ES": "Warden Prime",
+					"es-MX": "Warden Supremo",
+					"fr-FR": "Warden (Primordial)",
+					"id-ID": "Prime Warden",
+					"it-IT": "Warden Prime",
+					"ja-JP": "プライム ウォーデン",
+					"ko-KR": "프라임 워든",
+					"pl-PL": "Warden Prime",
+					"pt-BR": "Warden Sublime",
+					"ru-RU": "Warden \"Прайм\"",
+					"th-TH": "Prime Warden",
+					"tr-TR": "Asil Warden",
+					"vi-VN": "Warden Prime",
+					"zh-CN": "紫阙金琅//3.0 悍狼",
+					"zh-TW": "紫金狂潮 守望者"
+				}
+			}
+		},
+		{
+			"weaponId": "8DB0A1BF-4A50-832A-4566-FAAAA6D250CA",
 			"defaultChromaId": "E30BA5A8-4EDF-20CA-D0CE-6A995874F19B",
 			"chromas": [
 				{
@@ -45880,7 +46147,7 @@
 							"tr-TR": "4. Seviye Delipop Bulldog\n(Stil 1 - Mavi)",
 							"vi-VN": "Bulldog Glitchpop Cấp 4\n(Dạng 1 Ánh Lam)",
 							"zh-CN": "全息波普 獠犬 等级4\n（炫彩1 蓝色）",
-							"zh-TW": "電幻普普 鬥牛犬 等級4\n（幻彩1 藍色）"
+							"zh-TW": "電幻普普 鬥牛犬 等級4\r\n(幻彩1 藍色)"
 						}
 					}
 				},
@@ -45909,7 +46176,7 @@
 							"tr-TR": "4. Seviye Delipop Bulldog\n(Stil 2 - Kırmızı)",
 							"vi-VN": "Bulldog Glitchpop Cấp 4\n(Dạng 2 Ánh Đỏ)",
 							"zh-CN": "全息波普 獠犬 等级4\n（炫彩2 红色）",
-							"zh-TW": "電幻普普 鬥牛犬 等級4\n（幻彩2 紅色）"
+							"zh-TW": "電幻普普 鬥牛犬 等級4\r\n(幻彩2 紅色)"
 						}
 					}
 				},
@@ -45938,7 +46205,7 @@
 							"tr-TR": "4. Seviye Delipop Bulldog\n(Stil 3 - Altın)",
 							"vi-VN": "Bulldog Glitchpop Cấp 4\n(Dạng 3 Ánh Vàng)",
 							"zh-CN": "全息波普 獠犬 等级4\n（炫彩3 金色）",
-							"zh-TW": "電幻普普 鬥牛犬 等級4\n（幻彩3 金色）"
+							"zh-TW": "電幻普普 鬥牛犬 等級4\r\n(幻彩3 金色)"
 						}
 					}
 				}
@@ -47358,6 +47625,273 @@
 					"vi-VN": "Bulldog Đường Chân Trời",
 					"zh-CN": "漫天彩霞 獠犬",
 					"zh-TW": "地界燦霞 鬥牛犬"
+				}
+			}
+		},
+		{
+			"weaponId": "AE3DE142-4D85-2547-DD26-4E90BED35CF7",
+			"defaultChromaId": "F7D348A1-4119-34E8-5BCE-C2A3623FEBCC",
+			"chromas": [
+				{
+					"id": "F7D348A1-4119-34E8-5BCE-C2A3623FEBCC",
+					"label": "F7D348A1-4119-34E8-5BCE-C2A3623FEBCC",
+					"name":
+					{
+						"defaultText": "Prime Bulldog",
+						"localizedByCulture":
+						{
+							"ar-AE": "برايم بولدوغ",
+							"de-DE": "Bulldog – Prime",
+							"en-US": "Prime Bulldog",
+							"es-ES": "Bulldog Prime",
+							"es-MX": "Bulldog Supremo",
+							"fr-FR": "Bulldog (Primordial)",
+							"id-ID": "Prime Bulldog",
+							"it-IT": "Bulldog Prime",
+							"ja-JP": "プライム ブルドッグ",
+							"ko-KR": "프라임 불독",
+							"pl-PL": "Bulldog Prime",
+							"pt-BR": "Bulldog Sublime",
+							"ru-RU": "Bulldog \"Прайм\"",
+							"th-TH": "Prime Bulldog",
+							"tr-TR": "Asil Bulldog",
+							"vi-VN": "Bulldog Prime",
+							"zh-CN": "紫阙金琅//3.0 獠犬",
+							"zh-TW": "紫金狂潮 鬥牛犬"
+						}
+					}
+				},
+				{
+					"id": "07B13365-437C-41A4-740A-3FA452FD1C10",
+					"label": "07B13365-437C-41A4-740A-3FA452FD1C10",
+					"name":
+					{
+						"defaultText": "Prime Bulldog Level 4\r\n(Variant 1 Orange)",
+						"localizedByCulture":
+						{
+							"ar-AE": "برايم بولدوغ المستوى 4\r\n(بديل 1 برتقالي)",
+							"de-DE": "Bulldog – Prime Level 4\r\n(Variante 1, Orange)",
+							"en-US": "Prime Bulldog Level 4\r\n(Variant 1 Orange)",
+							"es-ES": "Bulldog Prime de nivel 4\r\n(variante 1: naranja)",
+							"es-MX": "Bulldog Supremo nivel 4\r\n(Variante 1 Naranja)",
+							"fr-FR": "Bulldog (Primordial) niveau 4\r\n(variante 1 Orange)",
+							"id-ID": "Prime Bulldog Level 4\r\n(Varian 1 Oranye)",
+							"it-IT": "Bulldog Prime livello 4\r\n(variante 1 Arancione)",
+							"ja-JP": "プライム ブルドッグ Lv.4\r\n(ヴァリアント 1 オレンジ)",
+							"ko-KR": "프라임 불독 4레벨\r\n(변형 1 주황색)",
+							"pl-PL": "Bulldog Prime (Poziom 4)\r\n(Wersja 1 – pomarańczowa)",
+							"pt-BR": "Bulldog Sublime Nível 4\r\n(Variante 1 Laranja)",
+							"ru-RU": "Bulldog \"Прайм\" уровень 4\r\n(расцветка 1 \"Оранжевый\")",
+							"th-TH": "Prime Bulldog เลเวล 4\r\n(ตัวเลือกที่ 1 สีส้ม)",
+							"tr-TR": "4. Seviye Asil Bulldog\r\n(Stil 1 - Turuncu)",
+							"vi-VN": "Bulldog Prime Cấp 4\r\n(Dạng 1 Ánh Cam)",
+							"zh-CN": "紫阙金琅//3.0 獠犬 等级4\r\n（炫彩1 橙色）",
+							"zh-TW": "紫金狂潮 鬥牛犬 等級4\r\n(幻彩1 橘色)"
+						}
+					}
+				},
+				{
+					"id": "2EF91808-4770-9A08-4F37-53B112A23B4F",
+					"label": "2EF91808-4770-9A08-4F37-53B112A23B4F",
+					"name":
+					{
+						"defaultText": "Prime Bulldog Level 4\r\n(Variant 2 Cyan)",
+						"localizedByCulture":
+						{
+							"ar-AE": "برايم بولدوغ المستوى 4\r\n(بديل 2 سماوي)",
+							"de-DE": "Bulldog – Prime Level 4\r\n(Variante 2, Türkis)",
+							"en-US": "Prime Bulldog Level 4\r\n(Variant 2 Cyan)",
+							"es-ES": "Bulldog Prime de nivel 4\r\n(variante 2: cian)",
+							"es-MX": "Bulldog Supremo nivel 4\r\n(Variante 2 Cian)",
+							"fr-FR": "Bulldog (Primordial) niveau 4\r\n(variante 2 Cyan)",
+							"id-ID": "Prime Bulldog Level 4\r\n(Varian 2 Cyan)",
+							"it-IT": "Bulldog Prime livello 4\r\n(variante 2 Ciano)",
+							"ja-JP": "プライム ブルドッグ Lv.4\r\n(ヴァリアント 2 シアン)",
+							"ko-KR": "프라임 불독 4레벨\r\n(변형 2 청록색)",
+							"pl-PL": "Bulldog Prime (Poziom 4)\r\n(Wersja 2 – cyjanowa)",
+							"pt-BR": "Bulldog Sublime Nível 4\r\n(Variante 2 Ciano)",
+							"ru-RU": "Bulldog \"Прайм\" уровень 4\r\n(расцветка 2 \"Голубой\")",
+							"th-TH": "Prime Bulldog เลเวล 4\r\n(ตัวเลือกที่ 2 สีฟ้าอมเขียว)",
+							"tr-TR": "4. Seviye Asil Bulldog\r\n(Stil 2 - Camgöbeği)",
+							"vi-VN": "Bulldog Prime Cấp 4\r\n(Dạng 2 Ánh Xanh Lơ)",
+							"zh-CN": "紫阙金琅//3.0 獠犬 等级4\r\n（炫彩2 青色）",
+							"zh-TW": "紫金狂潮 鬥牛犬 等級4\r\n(幻彩2 青色)"
+						}
+					}
+				},
+				{
+					"id": "1D643E3F-43D3-A037-5139-10A0EFA98D32",
+					"label": "1D643E3F-43D3-A037-5139-10A0EFA98D32",
+					"name":
+					{
+						"defaultText": "Prime Bulldog Level 4\r\n(Variant 3 Yellow)",
+						"localizedByCulture":
+						{
+							"ar-AE": "برايم بولدوغ المستوى 4\r\n(بديل 3 أصفر)",
+							"de-DE": "Bulldog – Prime Level 4\r\n(Variante 3, Gelb)",
+							"en-US": "Prime Bulldog Level 4\r\n(Variant 3 Yellow)",
+							"es-ES": "Bulldog Prime de nivel 4\r\n(variante 3: amarillo)",
+							"es-MX": "Bulldog Supremo nivel 4\r\n(Variante 3 Amarilla)",
+							"fr-FR": "Bulldog (Primordial) niveau 4\r\n(variante 3 Jaune)",
+							"id-ID": "Prime Bulldog Level 4\r\n(Varian 3 Kuning)",
+							"it-IT": "Bulldog Prime livello 4\r\n(variante 3 Gialla)",
+							"ja-JP": "プライム ブルドッグ Lv.4\r\n(ヴァリアント 3 イエロー)",
+							"ko-KR": "프라임 불독 4레벨\r\n(변형 3 노란색)",
+							"pl-PL": "Bulldog Prime (Poziom 4)\r\n(wersja 3 – żółta)",
+							"pt-BR": "Bulldog Sublime Nível 4\r\n(Variante 3 Amarela)",
+							"ru-RU": "Bulldog \"Прайм\" уровень 4\r\n(расцветка 3 \"Желтый\")",
+							"th-TH": "Prime Bulldog เลเวล 4\r\n(ตัวเลือกที่ 3 สีเหลือง)",
+							"tr-TR": "4. Seviye Asil Bulldog\r\n(Stil 3 - Sarı)",
+							"vi-VN": "Bulldog Prime Cấp 4\r\n(Dạng 3 Ánh Vàng)",
+							"zh-CN": "紫阙金琅//3.0 獠犬 等级4\r\n（炫彩3 黄色）",
+							"zh-TW": "紫金狂潮 鬥牛犬 等級4\r\n(幻彩3 黃色)"
+						}
+					}
+				}
+			],
+			"levels": [
+				{
+					"id": "AC4FBC77-43D4-5545-7827-C38E95F19E0A",
+					"label": "AC4FBC77-43D4-5545-7827-C38E95F19E0A",
+					"name":
+					{
+						"defaultText": "Prime Bulldog",
+						"localizedByCulture":
+						{
+							"ar-AE": "برايم بولدوغ",
+							"de-DE": "Bulldog – Prime",
+							"en-US": "Prime Bulldog",
+							"es-ES": "Bulldog Prime",
+							"es-MX": "Bulldog Supremo",
+							"fr-FR": "Bulldog (Primordial)",
+							"id-ID": "Prime Bulldog",
+							"it-IT": "Bulldog Prime",
+							"ja-JP": "プライム ブルドッグ",
+							"ko-KR": "프라임 불독",
+							"pl-PL": "Bulldog Prime",
+							"pt-BR": "Bulldog Sublime",
+							"ru-RU": "Bulldog \"Прайм\"",
+							"th-TH": "Prime Bulldog",
+							"tr-TR": "Asil Bulldog",
+							"vi-VN": "Bulldog Prime",
+							"zh-CN": "紫阙金琅//3.0 獠犬",
+							"zh-TW": "紫金狂潮 鬥牛犬"
+						}
+					}
+				},
+				{
+					"id": "04880DB7-4238-3B8F-09A1-0A9AE4CD2078",
+					"label": "04880DB7-4238-3B8F-09A1-0A9AE4CD2078",
+					"name":
+					{
+						"defaultText": "Prime Bulldog Level 2",
+						"localizedByCulture":
+						{
+							"ar-AE": "برايم بولدوغ المستوى 2",
+							"de-DE": "Bulldog – Prime Level 2",
+							"en-US": "Prime Bulldog Level 2",
+							"es-ES": "Bulldog Prime de nivel 2",
+							"es-MX": "Bulldog Supremo nivel 2",
+							"fr-FR": "Bulldog (Primordial) niveau 2",
+							"id-ID": "Prime Bulldog Level 2",
+							"it-IT": "Bulldog Prime livello 2",
+							"ja-JP": "プライム ブルドッグ Lv.2",
+							"ko-KR": "프라임 불독 2레벨",
+							"pl-PL": "Bulldog Prime (Poziom 2)",
+							"pt-BR": "Bulldog Sublime Nível 2",
+							"ru-RU": "Bulldog \"Прайм\" уровень 2",
+							"th-TH": "Prime Bulldog เลเวล 2",
+							"tr-TR": "2. Seviye Asil Bulldog",
+							"vi-VN": "Bulldog Prime Cấp 2",
+							"zh-CN": "紫阙金琅//3.0 獠犬 等级2",
+							"zh-TW": "紫金狂潮 鬥牛犬 等級2"
+						}
+					}
+				},
+				{
+					"id": "10D39634-425E-9AA3-A61E-82961B19CCDE",
+					"label": "10D39634-425E-9AA3-A61E-82961B19CCDE",
+					"name":
+					{
+						"defaultText": "Prime Bulldog Level 3",
+						"localizedByCulture":
+						{
+							"ar-AE": "برايم بولدوغ المستوى 3",
+							"de-DE": "Bulldog – Prime Level 3",
+							"en-US": "Prime Bulldog Level 3",
+							"es-ES": "Bulldog Prime de nivel 3",
+							"es-MX": "Bulldog Supremo nivel 3",
+							"fr-FR": "Bulldog (Primordial) niveau 3",
+							"id-ID": "Prime Bulldog Level 3",
+							"it-IT": "Bulldog Prime livello 3",
+							"ja-JP": "プライム ブルドッグ Lv.3",
+							"ko-KR": "프라임 불독 3레벨",
+							"pl-PL": "Bulldog Prime (Poziom 3)",
+							"pt-BR": "Bulldog Sublime Nível 3",
+							"ru-RU": "Bulldog \"Прайм\" уровень 3",
+							"th-TH": "Prime Bulldog เลเวล 3",
+							"tr-TR": "3. Seviye Asil Bulldog",
+							"vi-VN": "Bulldog Prime Cấp 3",
+							"zh-CN": "紫阙金琅//3.0 獠犬 等级3",
+							"zh-TW": "紫金狂潮 鬥牛犬 等級3"
+						}
+					}
+				},
+				{
+					"id": "48C52CF9-45B7-E631-1C20-58962220F3D1",
+					"label": "48C52CF9-45B7-E631-1C20-58962220F3D1",
+					"name":
+					{
+						"defaultText": "Prime Bulldog Level 4",
+						"localizedByCulture":
+						{
+							"ar-AE": "برايم بولدوغ المستوى 4",
+							"de-DE": "Bulldog – Prime Level 4",
+							"en-US": "Prime Bulldog Level 4",
+							"es-ES": "Bulldog Prime de nivel 4",
+							"es-MX": "Bulldog Supremo nivel 4",
+							"fr-FR": "Bulldog (Primordial) niveau 4",
+							"id-ID": "Prime Bulldog Level 4",
+							"it-IT": "Bulldog Prime livello 4",
+							"ja-JP": "プライム ブルドッグ Lv.4",
+							"ko-KR": "프라임 불독 4레벨",
+							"pl-PL": "Bulldog Prime (Poziom 4)",
+							"pt-BR": "Bulldog Sublime Nível 4",
+							"ru-RU": "Bulldog \"Прайм\" уровень 4",
+							"th-TH": "Prime Bulldog เลเวล 4",
+							"tr-TR": "4. Seviye Asil Bulldog",
+							"vi-VN": "Bulldog Prime Cấp 4",
+							"zh-CN": "紫阙金琅//3.0 獠犬 等级4",
+							"zh-TW": "紫金狂潮 鬥牛犬 等級4"
+						}
+					}
+				}
+			],
+			"id": "7349614C-4ADE-7CC4-4EB7-BC826B158372",
+			"label": "7349614C-4ADE-7CC4-4EB7-BC826B158372",
+			"name":
+			{
+				"defaultText": "Prime Bulldog",
+				"localizedByCulture":
+				{
+					"ar-AE": "برايم بولدوغ",
+					"de-DE": "Bulldog – Prime",
+					"en-US": "Prime Bulldog",
+					"es-ES": "Bulldog Prime",
+					"es-MX": "Bulldog Supremo",
+					"fr-FR": "Bulldog (Primordial)",
+					"id-ID": "Prime Bulldog",
+					"it-IT": "Bulldog Prime",
+					"ja-JP": "プライム ブルドッグ",
+					"ko-KR": "프라임 불독",
+					"pl-PL": "Bulldog Prime",
+					"pt-BR": "Bulldog Sublime",
+					"ru-RU": "Bulldog \"Прайм\"",
+					"th-TH": "Prime Bulldog",
+					"tr-TR": "Asil Bulldog",
+					"vi-VN": "Bulldog Prime",
+					"zh-CN": "紫阙金琅//3.0 獠犬",
+					"zh-TW": "紫金狂潮 鬥牛犬"
 				}
 			}
 		},
@@ -51111,7 +51645,7 @@
 							"id-ID": "Gridcrash Bulldog",
 							"it-IT": "Bulldog Collasso energetico",
 							"ja-JP": "グリッドクラッシュ ブルドッグ",
-							"ko-KR": "그래드크래시 불독",
+							"ko-KR": "그리드크래시 불독",
 							"pl-PL": "Bulldog Zerwanej Sieci",
 							"pt-BR": "Bulldog Gridcrash",
 							"ru-RU": "Bulldog \"Гиперпрыжок\"",
@@ -51142,7 +51676,7 @@
 							"id-ID": "Gridcrash Bulldog",
 							"it-IT": "Bulldog Collasso energetico",
 							"ja-JP": "グリッドクラッシュ ブルドッグ",
-							"ko-KR": "그래드크래시 불독",
+							"ko-KR": "그리드크래시 불독",
 							"pl-PL": "Bulldog Zerwanej Sieci",
 							"pt-BR": "Bulldog Gridcrash",
 							"ru-RU": "Bulldog \"Гиперпрыжок\"",
@@ -51171,7 +51705,7 @@
 					"id-ID": "Gridcrash Bulldog",
 					"it-IT": "Bulldog Collasso energetico",
 					"ja-JP": "グリッドクラッシュ ブルドッグ",
-					"ko-KR": "그래드크래시 불독",
+					"ko-KR": "그리드크래시 불독",
 					"pl-PL": "Bulldog Zerwanej Sieci",
 					"pt-BR": "Bulldog Gridcrash",
 					"ru-RU": "Bulldog \"Гиперпрыжок\"",
@@ -60339,7 +60873,7 @@
 							"ru-RU": "Phantom \"Прайм//2.0\"",
 							"th-TH": "Prime//2.0 Phantom",
 							"tr-TR": "Asil//2.0 Phantom",
-							"vi-VN": "Phantom Hoàng Gia//2.0",
+							"vi-VN": "Phantom Prime//2.0",
 							"zh-CN": "紫阙金琅//2.0 幻影",
 							"zh-TW": "紫金狂潮//2.0 幻象"
 						}
@@ -60368,7 +60902,7 @@
 							"ru-RU": "Phantom \"Прайм//2.0\" уровень 4\n(расцветка 1 \"Золотой\")",
 							"th-TH": "Prime//2.0 Phantom เลเวล 4\n(ตัวเลือกที่ 1 สีทอง)",
 							"tr-TR": "4. Seviye Asil//2.0 Phantom\n(Stil 1 - Altın)",
-							"vi-VN": "Phantom Hoàng Gia//2.0 Cấp 4\n(Dạng 1 Ánh Vàng)",
+							"vi-VN": "Phantom Prime//2.0 Cấp 4\n(Dạng 1 Ánh Vàng)",
 							"zh-CN": "紫阙金琅//2.0 幻影 等级4\n（炫彩1 金色）",
 							"zh-TW": "紫金狂潮//2.0 幻象 等級4\n（幻彩1 金色）"
 						}
@@ -60397,7 +60931,7 @@
 							"ru-RU": "Phantom \"Прайм//2.0\" уровень 4\n(расцветка 2 \"Зеленый\")",
 							"th-TH": "Prime//2.0 Phantom เลเวล 4\n(ตัวเลือกที่ 2 สีเขียว)",
 							"tr-TR": "4. Seviye Asil//2.0 Phantom\n(Stil 2 - Yeşil)",
-							"vi-VN": "Phantom Hoàng Gia//2.0 Cấp 4\n(Dạng 2 Ánh Lục)",
+							"vi-VN": "Phantom Prime//2.0 Cấp 4\n(Dạng 2 Ánh Lục)",
 							"zh-CN": "紫阙金琅//2.0 幻影 等级4\n（炫彩2 绿色）",
 							"zh-TW": "紫金狂潮//2.0 幻象 等級4\n（幻彩2 綠色）"
 						}
@@ -60426,7 +60960,7 @@
 							"ru-RU": "Phantom \"Прайм//2.0\" уровень 4\n(расцветка 3 \"Оранжевый\")",
 							"th-TH": "Prime//2.0 Phantom เลเวล 4\n(ตัวเลือกที่ 3 สีส้ม)",
 							"tr-TR": "4. Seviye Asil//2.0 Phantom\n(Stil 3 - Turuncu)",
-							"vi-VN": "Phantom Hoàng Gia//2.0 Cấp 4\n(Dạng 3 Ánh Cam)",
+							"vi-VN": "Phantom Prime//2.0 Cấp 4\n(Dạng 3 Ánh Cam)",
 							"zh-CN": "紫阙金琅//2.0 幻影 等级4\n（炫彩3 橙色）",
 							"zh-TW": "紫金狂潮//2.0 幻象 等級4\n（幻彩3 橘色）"
 						}
@@ -60457,7 +60991,7 @@
 							"ru-RU": "Phantom \"Прайм//2.0\"",
 							"th-TH": "Prime//2.0 Phantom",
 							"tr-TR": "Asil//2.0 Phantom",
-							"vi-VN": "Phantom Hoàng Gia//2.0",
+							"vi-VN": "Phantom Prime//2.0",
 							"zh-CN": "紫阙金琅//2.0 幻影",
 							"zh-TW": "紫金狂潮//2.0 幻象"
 						}
@@ -60486,7 +61020,7 @@
 							"ru-RU": "Phantom \"Прайм//2.0\" уровень 2",
 							"th-TH": "Prime//2.0 Phantom เลเวล 2",
 							"tr-TR": "2. Seviye Asil//2.0 Phantom",
-							"vi-VN": "Phantom Hoàng Gia//2.0 Cấp 2",
+							"vi-VN": "Phantom Prime//2.0 Cấp 2",
 							"zh-CN": "紫阙金琅//2.0 幻影 等级2",
 							"zh-TW": "紫金狂潮//2.0 幻象 等級2"
 						}
@@ -60515,7 +61049,7 @@
 							"ru-RU": "Phantom \"Прайм//2.0\" уровень 3",
 							"th-TH": "Prime//2.0 Phantom เลเวล 3",
 							"tr-TR": "3. Seviye Asil//2.0 Phantom",
-							"vi-VN": "Phantom Hoàng Gia//2.0 Cấp 3",
+							"vi-VN": "Phantom Prime//2.0 Cấp 3",
 							"zh-CN": "紫阙金琅//2.0 幻影 等级3",
 							"zh-TW": "紫金狂潮//2.0 幻象 等級3"
 						}
@@ -60544,7 +61078,7 @@
 							"ru-RU": "Phantom \"Прайм//2.0\" уровень 4",
 							"th-TH": "Prime//2.0 Phantom เลเวล 4",
 							"tr-TR": "4. Seviye Asil//2.0 Phantom",
-							"vi-VN": "Phantom Hoàng Gia//2.0 Cấp 4",
+							"vi-VN": "Phantom Prime//2.0 Cấp 4",
 							"zh-CN": "紫阙金琅//2.0 幻影 等级4",
 							"zh-TW": "紫金狂潮//2.0 幻象 等級4"
 						}
@@ -60573,7 +61107,7 @@
 					"ru-RU": "Phantom \"Прайм//2.0\"",
 					"th-TH": "Prime//2.0 Phantom",
 					"tr-TR": "Asil//2.0 Phantom",
-					"vi-VN": "Phantom Hoàng Gia//2.0",
+					"vi-VN": "Phantom Prime//2.0",
 					"zh-CN": "紫阙金琅//2.0 幻影",
 					"zh-TW": "紫金狂潮//2.0 幻象"
 				}
@@ -66944,7 +67478,7 @@
 							"tr-TR": "4. Seviye Sırçiçeği Phantom\n(Stil 1 - Mavi)",
 							"vi-VN": "Phantom Mystbloom Cấp 4\n(Dạng 1 Ánh Lam)",
 							"zh-CN": "千灵华绽 幻影 等级4\n（炫彩1 蓝色）",
-							"zh-TW": "靈花初綻 幻象 等級4\n（幻彩1 藍色）"
+							"zh-TW": "靈花初綻 幻象 等級4\n(幻彩1 藍色)"
 						}
 					}
 				},
@@ -66973,7 +67507,7 @@
 							"tr-TR": "4. Seviye Sırçiçeği Phantom\n(Stil 2 - Turuncu)",
 							"vi-VN": "Phantom Mystbloom Cấp 4\n(Dạng 2 Ánh Cam)",
 							"zh-CN": "千灵华绽 幻影 等级4\r\n（炫彩2 橙色）",
-							"zh-TW": "靈花初綻 幻象 等級4\n（幻彩2 橘色）"
+							"zh-TW": "靈花初綻 幻象 等級4\r\n(幻彩2 橘色)"
 						}
 					}
 				},
@@ -67002,7 +67536,7 @@
 							"tr-TR": "4. Seviye Sırçiçeği Phantom\n(Stil 3 - Mor)",
 							"vi-VN": "Phantom Mystbloom Cấp 4\n(Dạng 3 Ánh Tím)",
 							"zh-CN": "千灵华绽 幻影 等级4\n（炫彩3 紫色）",
-							"zh-TW": "靈花初綻 幻象 等級4\n（幻彩3 紫色）"
+							"zh-TW": "靈花初綻 幻象 等級4\n(幻彩3 紫色)"
 						}
 					}
 				}
@@ -79291,7 +79825,7 @@
 							"ru-RU": "Bucky \"Прайм//2.0\"",
 							"th-TH": "Prime//2.0 Bucky",
 							"tr-TR": "Asil//2.0 Bucky",
-							"vi-VN": "Bucky Hoàng Gia//2.0",
+							"vi-VN": "Bucky Prime//2.0",
 							"zh-CN": "紫阙金琅//2.0 雄鹿",
 							"zh-TW": "紫金狂潮//2.0 重砲"
 						}
@@ -79320,7 +79854,7 @@
 							"ru-RU": "Bucky \"Прайм//2.0\" уровень 4\n(расцветка 1 \"Золотой\")",
 							"th-TH": "Prime//2.0 Bucky เลเวล 4\n(ตัวเลือกที่ 1 สีทอง)",
 							"tr-TR": "4. Seviye Asil//2.0 Bucky\n(Stil 1 - Altın)",
-							"vi-VN": "Bucky Hoàng Gia//2.0 Cấp 4\n(Dạng 1 Ánh Vàng)",
+							"vi-VN": "Bucky Prime//2.0 Cấp 4\n(Dạng 1 Ánh Vàng)",
 							"zh-CN": "紫阙金琅//2.0 雄鹿 等级4\n（炫彩1 金色）",
 							"zh-TW": "紫金狂潮//2.0 重砲 等級4\n（幻彩1 金色）"
 						}
@@ -79349,7 +79883,7 @@
 							"ru-RU": "Bucky \"Прайм//2.0\" уровень 4\n(расцветка 2 \"Зеленый\")",
 							"th-TH": "Prime//2.0 Bucky เลเวล 4\n(ตัวเลือกที่ 2 สีเขียว)",
 							"tr-TR": "4. Seviye Asil//2.0 Bucky\n(Stil 2 - Yeşil)",
-							"vi-VN": "Bucky Hoàng Gia//2.0 Cấp 4\n(Dạng 2 Ánh Lục)",
+							"vi-VN": "Bucky Prime//2.0 Cấp 4\n(Dạng 2 Ánh Lục)",
 							"zh-CN": "紫阙金琅//2.0 雄鹿 等级4\n（炫彩2 绿色）",
 							"zh-TW": "紫金狂潮//2.0 重砲 等級4\n（幻彩2 綠色）"
 						}
@@ -79378,7 +79912,7 @@
 							"ru-RU": "Bucky \"Прайм//2.0\" уровень 4\n(расцветка 3 \"Оранжевый\")",
 							"th-TH": "Prime//2.0 Bucky เลเวล 4\n(ตัวเลือกที่ 3 สีส้ม)",
 							"tr-TR": "4. Seviye Asil//2.0 Bucky\n(Stil 3 - Turuncu)",
-							"vi-VN": "Bucky Hoàng Gia//2.0 Cấp 4\n(Dạng 3 Ánh Cam)",
+							"vi-VN": "Bucky Prime//2.0 Cấp 4\n(Dạng 3 Ánh Cam)",
 							"zh-CN": "紫阙金琅//2.0 雄鹿 等级4\n（炫彩3 橙色）",
 							"zh-TW": "紫金狂潮//2.0 重砲 等級4\n（幻彩3 橘色）"
 						}
@@ -79409,7 +79943,7 @@
 							"ru-RU": "Bucky \"Прайм//2.0\"",
 							"th-TH": "Prime//2.0 Bucky",
 							"tr-TR": "Asil//2.0 Bucky",
-							"vi-VN": "Bucky Hoàng Gia//2.0",
+							"vi-VN": "Bucky Prime//2.0",
 							"zh-CN": "紫阙金琅//2.0 雄鹿",
 							"zh-TW": "紫金狂潮//2.0 重砲"
 						}
@@ -79438,7 +79972,7 @@
 							"ru-RU": "Bucky \"Прайм//2.0\" уровень 2",
 							"th-TH": "Prime//2.0 Bucky เลเวล 2",
 							"tr-TR": "2. Seviye Asil//2.0 Bucky",
-							"vi-VN": "Bucky Hoàng Gia//2.0 Cấp 2",
+							"vi-VN": "Bucky Prime//2.0 Cấp 2",
 							"zh-CN": "紫阙金琅//2.0 雄鹿 等级2",
 							"zh-TW": "紫金狂潮//2.0 重砲 等級2"
 						}
@@ -79467,7 +80001,7 @@
 							"ru-RU": "Bucky \"Прайм//2.0\" уровень 3",
 							"th-TH": "Prime//2.0 Bucky เลเวล 3",
 							"tr-TR": "3. Seviye Asil//2.0 Bucky",
-							"vi-VN": "Bucky Hoàng Gia//2.0 Cấp 3",
+							"vi-VN": "Bucky Prime//2.0 Cấp 3",
 							"zh-CN": "紫阙金琅//2.0 雄鹿 等级3",
 							"zh-TW": "紫金狂潮//2.0 重砲 等級3"
 						}
@@ -79496,7 +80030,7 @@
 							"ru-RU": "Bucky \"Прайм//2.0\" уровень 4",
 							"th-TH": "Prime//2.0 Bucky เลเวล 4",
 							"tr-TR": "4. Seviye Asil//2.0 Bucky",
-							"vi-VN": "Bucky Hoàng Gia//2.0 Cấp 4",
+							"vi-VN": "Bucky Prime//2.0 Cấp 4",
 							"zh-CN": "紫阙金琅//2.0 雄鹿 等级4",
 							"zh-TW": "紫金狂潮//2.0 重砲 等級4"
 						}
@@ -79525,7 +80059,7 @@
 					"ru-RU": "Bucky \"Прайм//2.0\"",
 					"th-TH": "Prime//2.0 Bucky",
 					"tr-TR": "Asil//2.0 Bucky",
-					"vi-VN": "Bucky Hoàng Gia//2.0",
+					"vi-VN": "Bucky Prime//2.0",
 					"zh-CN": "紫阙金琅//2.0 雄鹿",
 					"zh-TW": "紫金狂潮//2.0 重砲"
 				}
@@ -86342,7 +86876,7 @@
 							"ru-RU": "Frenzy \"Прайм//2.0\"",
 							"th-TH": "Prime//2.0 Frenzy",
 							"tr-TR": "Asil//2.0 Frenzy",
-							"vi-VN": "Frenzy Hoàng Gia//2.0",
+							"vi-VN": "Frenzy Prime//2.0",
 							"zh-CN": "紫阙金琅//2.0 狂怒",
 							"zh-TW": "紫金狂潮//2.0 狂弒"
 						}
@@ -86371,7 +86905,7 @@
 							"ru-RU": "Frenzy \"Прайм//2.0\" уровень 4\n(расцветка 1 \"Золотой\")",
 							"th-TH": "Prime//2.0 Frenzy เลเวล 4\n(ตัวเลือกที่ 1 สีทอง)",
 							"tr-TR": "4. Seviye Asil//2.0 Frenzy\n(Stil 1 - Altın)",
-							"vi-VN": "Frenzy Hoàng Gia//2.0 Cấp 4\n(Dạng 1 Ánh Vàng)",
+							"vi-VN": "Frenzy Prime//2.0 Cấp 4\n(Dạng 1 Ánh Vàng)",
 							"zh-CN": "紫阙金琅//2.0 狂怒 等级4\n（炫彩1 金色）",
 							"zh-TW": "紫金狂潮//2.0 狂弒 等級4\n（幻彩1 金色）"
 						}
@@ -86400,7 +86934,7 @@
 							"ru-RU": "Frenzy \"Прайм//2.0\" уровень 4\n(расцветка 2 \"Зеленый\")",
 							"th-TH": "Prime//2.0 Frenzy เลเวล 4\n(ตัวเลือกที่ 2 สีเขียว)",
 							"tr-TR": "4. Seviye Asil//2.0 Frenzy\n(Stil 2 - Yeşil)",
-							"vi-VN": "Frenzy Hoàng Gia//2.0 Cấp 4\n(Dạng 2 Ánh Lục)",
+							"vi-VN": "Frenzy Prime//2.0 Cấp 4\n(Dạng 2 Ánh Lục)",
 							"zh-CN": "紫阙金琅//2.0 狂怒 等级4\n（炫彩2 绿色）",
 							"zh-TW": "紫金狂潮//2.0 狂弒 等級4\n（幻彩2 綠色）"
 						}
@@ -86429,7 +86963,7 @@
 							"ru-RU": "Frenzy \"Прайм//2.0\" уровень 4\n(расцветка 3 \"Оранжевый\")",
 							"th-TH": "Prime//2.0 Frenzy เลเวล 4\n(ตัวเลือกที่ 3 สีส้ม)",
 							"tr-TR": "4. Seviye Asil//2.0 Frenzy\n(Stil 3 - Turuncu)",
-							"vi-VN": "Frenzy Hoàng Gia//2.0 Cấp 4\n(Dạng 3 Ánh Cam)",
+							"vi-VN": "Frenzy Prime//2.0 Cấp 4\n(Dạng 3 Ánh Cam)",
 							"zh-CN": "紫阙金琅//2.0 狂怒 等级4\n（炫彩3 橙色）",
 							"zh-TW": "紫金狂潮//2.0 狂弒 等級4\n（幻彩3 橘色）"
 						}
@@ -86460,7 +86994,7 @@
 							"ru-RU": "Frenzy \"Прайм//2.0\"",
 							"th-TH": "Prime//2.0 Frenzy",
 							"tr-TR": "Asil//2.0 Frenzy",
-							"vi-VN": "Frenzy Hoàng Gia//2.0",
+							"vi-VN": "Frenzy Prime//2.0",
 							"zh-CN": "紫阙金琅//2.0 狂怒",
 							"zh-TW": "紫金狂潮//2.0 狂弒"
 						}
@@ -86489,7 +87023,7 @@
 							"ru-RU": "Frenzy \"Прайм//2.0\" уровень 2",
 							"th-TH": "Prime//2.0 Frenzy เลเวล 2",
 							"tr-TR": "2. Seviye Asil//2.0 Frenzy",
-							"vi-VN": "Frenzy Hoàng Gia//2.0 Cấp 2",
+							"vi-VN": "Frenzy Prime//2.0 Cấp 2",
 							"zh-CN": "紫阙金琅//2.0 狂怒 等级2",
 							"zh-TW": "紫金狂潮//2.0 狂弒 等級2"
 						}
@@ -86518,7 +87052,7 @@
 							"ru-RU": "Frenzy \"Прайм//2.0\" уровень 3",
 							"th-TH": "Prime//2.0 Frenzy เลเวล 3",
 							"tr-TR": "3. Seviye Asil//2.0 Frenzy",
-							"vi-VN": "Frenzy Hoàng Gia//2.0 Cấp 3",
+							"vi-VN": "Frenzy Prime//2.0 Cấp 3",
 							"zh-CN": "紫阙金琅//2.0 狂怒 等级3",
 							"zh-TW": "紫金狂潮//2.0 狂弒 等級3"
 						}
@@ -86547,7 +87081,7 @@
 							"ru-RU": "Frenzy \"Прайм//2.0\" уровень 4",
 							"th-TH": "Prime//2.0 Frenzy เลเวล 4",
 							"tr-TR": "4. Seviye Asil//2.0 Frenzy",
-							"vi-VN": "Frenzy Hoàng Gia//2.0 Cấp 4",
+							"vi-VN": "Frenzy Prime//2.0 Cấp 4",
 							"zh-CN": "紫阙金琅//2.0 狂怒 等级4",
 							"zh-TW": "紫金狂潮//2.0 狂弒 等級4"
 						}
@@ -86576,7 +87110,7 @@
 					"ru-RU": "Frenzy \"Прайм//2.0\"",
 					"th-TH": "Prime//2.0 Frenzy",
 					"tr-TR": "Asil//2.0 Frenzy",
-					"vi-VN": "Frenzy Hoàng Gia//2.0",
+					"vi-VN": "Frenzy Prime//2.0",
 					"zh-CN": "紫阙金琅//2.0 狂怒",
 					"zh-TW": "紫金狂潮//2.0 狂弒"
 				}
@@ -95333,7 +95867,7 @@
 							"ru-RU": "Classic \"Прайм\"",
 							"th-TH": "Prime Classic",
 							"tr-TR": "Asil Classic",
-							"vi-VN": "Classic Hoàng Gia",
+							"vi-VN": "Classic Prime",
 							"zh-CN": "紫阙金琅 标配",
 							"zh-TW": "紫金狂潮 制式手槍"
 						}
@@ -95362,7 +95896,7 @@
 							"ru-RU": "Classic \"Прайм\" уровень 4\n(расцветка 1 \"Оранжевый\")",
 							"th-TH": "Prime Classic เลเวล 4\n(ตัวเลือกที่ 1 สีส้ม)",
 							"tr-TR": "4. Seviye Asil Classic \n(Stil 1 - Turuncu)",
-							"vi-VN": "Classic Hoàng Gia Cấp 4\n(Dạng 1 Ánh Cam)",
+							"vi-VN": "Classic Prime Cấp 4\n(Dạng 1 Ánh Cam)",
 							"zh-CN": "紫阙金琅 标配 等级4\n（炫彩1 橙色）",
 							"zh-TW": "紫金狂潮 制式手槍 等級4\n（幻彩1 橘色）"
 						}
@@ -95391,7 +95925,7 @@
 							"ru-RU": "Classic \"Прайм\" уровень 4\n(расцветка 2 \"Синий\")",
 							"th-TH": "Prime Classic เลเวล 4\n(ตัวเลือกที่ 2 สีฟ้า)",
 							"tr-TR": "4. Seviye Asil Classic \n(Stil 2 - Mavi)",
-							"vi-VN": "Classic Hoàng Gia Cấp 4 \n(Dạng 2 Ánh Lam)",
+							"vi-VN": "Classic Prime Cấp 4 \n(Dạng 2 Ánh Lam)",
 							"zh-CN": "紫阙金琅 标配 等级4\n（炫彩2 蓝色）",
 							"zh-TW": "紫金狂潮 制式手槍 等級4\n（幻彩2 藍色）"
 						}
@@ -95420,7 +95954,7 @@
 							"ru-RU": "Classic \"Прайм\" уровень 4\n(расцветка 3 \"Желтый\")",
 							"th-TH": "Prime Classic เลเวล 4\n(ตัวเลือกที่ 3 สีเหลือง)",
 							"tr-TR": "4. Seviye Asil Classic \n(Stil 3 - Sarı)",
-							"vi-VN": "Classic Hoàng Gia Cấp 4 \n(Dạng 3 Ánh Vàng)",
+							"vi-VN": "Classic Prime Cấp 4 \n(Dạng 3 Ánh Vàng)",
 							"zh-CN": "紫阙金琅 标配 等级4\n（炫彩3 黄色）",
 							"zh-TW": "紫金狂潮 制式手槍 等級4\n（幻彩3 黃色）"
 						}
@@ -95451,7 +95985,7 @@
 							"ru-RU": "Classic \"Прайм\"",
 							"th-TH": "Prime Classic",
 							"tr-TR": "Asil Classic",
-							"vi-VN": "Classic Hoàng Gia",
+							"vi-VN": "Classic Prime",
 							"zh-CN": "紫阙金琅 标配",
 							"zh-TW": "紫金狂潮 制式手槍"
 						}
@@ -95480,7 +96014,7 @@
 							"ru-RU": "Classic \"Прайм\" уровень 2",
 							"th-TH": "Prime Classic เลเวล 2",
 							"tr-TR": "2. Seviye Asil Classic",
-							"vi-VN": "Classic Hoàng Gia Cấp 2",
+							"vi-VN": "Classic Prime Cấp 2",
 							"zh-CN": "紫阙金琅 标配 等级2",
 							"zh-TW": "紫金狂潮 制式手槍 等級2"
 						}
@@ -95509,7 +96043,7 @@
 							"ru-RU": "Classic \"Прайм\" уровень 3",
 							"th-TH": "Prime Classic เลเวล 3",
 							"tr-TR": "3. Seviye Asil Classic",
-							"vi-VN": "Classic Hoàng Gia Cấp 3",
+							"vi-VN": "Classic Prime Cấp 3",
 							"zh-CN": "紫阙金琅 标配 等级3",
 							"zh-TW": "紫金狂潮 制式手槍 等級3"
 						}
@@ -95538,7 +96072,7 @@
 							"ru-RU": "Classic \"Прайм\" уровень 4",
 							"th-TH": "Prime Classic เลเวล 4",
 							"tr-TR": "4. Seviye Asil Classic",
-							"vi-VN": "Classic Hoàng Gia Cấp 4",
+							"vi-VN": "Classic Prime Cấp 4",
 							"zh-CN": "紫阙金琅 标配 等级4",
 							"zh-TW": "紫金狂潮 制式手槍 等級4"
 						}
@@ -95567,7 +96101,7 @@
 					"ru-RU": "Classic \"Прайм\"",
 					"th-TH": "Prime Classic",
 					"tr-TR": "Asil Classic",
-					"vi-VN": "Classic Hoàng Gia",
+					"vi-VN": "Classic Prime",
 					"zh-CN": "紫阙金琅 标配",
 					"zh-TW": "紫金狂潮 制式手槍"
 				}
@@ -125893,6 +126427,273 @@
 		},
 		{
 			"weaponId": "1BAA85B4-4C70-1284-64BB-6481DFC3BB4E",
+			"defaultChromaId": "52F7BEC8-46C6-F7DC-03F9-4B8BB7013648",
+			"chromas": [
+				{
+					"id": "52F7BEC8-46C6-F7DC-03F9-4B8BB7013648",
+					"label": "52F7BEC8-46C6-F7DC-03F9-4B8BB7013648",
+					"name":
+					{
+						"defaultText": "Prime Ghost",
+						"localizedByCulture":
+						{
+							"ar-AE": "برايم غوست",
+							"de-DE": "Ghost – Prime",
+							"en-US": "Prime Ghost",
+							"es-ES": "Ghost Prime",
+							"es-MX": "Ghost Suprema",
+							"fr-FR": "Ghost (Primordial)",
+							"id-ID": "Prime Ghost",
+							"it-IT": "Ghost Prime",
+							"ja-JP": "プライム ゴースト",
+							"ko-KR": "프라임 고스트",
+							"pl-PL": "Ghost Prime",
+							"pt-BR": "Ghost Sublime",
+							"ru-RU": "Ghost \"Прайм\"",
+							"th-TH": "Prime Ghost",
+							"tr-TR": "Asil Ghost",
+							"vi-VN": "Ghost Prime",
+							"zh-CN": "紫阙金琅//3.0 鬼魅",
+							"zh-TW": "紫金狂潮 鬼魅"
+						}
+					}
+				},
+				{
+					"id": "FA185A08-4BEA-CDEA-0D26-C794606EFB6C",
+					"label": "FA185A08-4BEA-CDEA-0D26-C794606EFB6C",
+					"name":
+					{
+						"defaultText": "Prime Ghost Level 4\r\n(Variant 1 Orange)",
+						"localizedByCulture":
+						{
+							"ar-AE": "برايم غوست المستوى 4\r\n(بديل 1 برتقالي)",
+							"de-DE": "Ghost – Prime Level 4\r\n(Variante 1, Orange)",
+							"en-US": "Prime Ghost Level 4\r\n(Variant 1 Orange)",
+							"es-ES": "Ghost Prime de nivel 4\r\n(variante 1: naranja)",
+							"es-MX": "Ghost Suprema nivel 4\r\n(Variante 1 Naranja)",
+							"fr-FR": "Ghost (Primordial) niveau 4\r\n(variante 1 Orange)",
+							"id-ID": "Prime Ghost Level 4\r\n(Varian 1 Oranye)",
+							"it-IT": "Ghost Prime livello 4\r\n(variante 1 Arancione)",
+							"ja-JP": "プライム ゴースト Lv.4\r\n(ヴァリアント 1 オレンジ)",
+							"ko-KR": "프라임 고스트 4레벨\r\n(변형 1 주황색)",
+							"pl-PL": "Ghost Prime (poziom 4)\r\n(Wersja 1 – pomarańczowa)",
+							"pt-BR": "Ghost Sublime Nível 4\r\n(Variante 1 Laranja)",
+							"ru-RU": "Ghost \"Прайм\" уровень 4\r\n(расцветка 1 \"Оранжевый\")",
+							"th-TH": "Prime Ghost เลเวล 4\r\n(ตัวเลือกที่ 1 สีส้ม)",
+							"tr-TR": "4. Seviye Asil Ghost\r\n(Stil 1 - Turuncu)",
+							"vi-VN": "Ghost Prime Cấp 4\r\n(Dạng 1 Ánh Cam)",
+							"zh-CN": "紫阙金琅//3.0 鬼魅 等级4\r\n（炫彩1 橙色）",
+							"zh-TW": "紫金狂潮 鬼魅 等級4\r\n(幻彩1 橘色)"
+						}
+					}
+				},
+				{
+					"id": "532194DA-4690-53C6-6208-3098ACA01BBE",
+					"label": "532194DA-4690-53C6-6208-3098ACA01BBE",
+					"name":
+					{
+						"defaultText": "Prime Ghost Level 4\r\n(Variant 2 Cyan)",
+						"localizedByCulture":
+						{
+							"ar-AE": "برايم غوست المستوى 4\r\n(بديل 2 سماوي)",
+							"de-DE": "Ghost – Prime Level 4\r\n(Variante 2, Türkis)",
+							"en-US": "Prime Ghost Level 4\r\n(Variant 2 Cyan)",
+							"es-ES": "Ghost Prime de nivel 4\r\n(variante 2: cian)",
+							"es-MX": "Ghost Suprema nivel 4\r\n(Variante 2 Cian)",
+							"fr-FR": "Ghost (Primordial) niveau 4\r\n(variante 2 Cyan)",
+							"id-ID": "Prime Ghost Level 4\r\n(Varian 2 Cyan)",
+							"it-IT": "Ghost Prime livello 4\r\n(variante 2 Ciano)",
+							"ja-JP": "プライム ゴースト Lv.4\r\n(ヴァリアント 2 シアン)",
+							"ko-KR": "프라임 고스트 4레벨\r\n(변형 2 청록색)",
+							"pl-PL": "Ghost Prime (poziom 4)\r\n(Wersja 2 – cyjanowa)",
+							"pt-BR": "Ghost Sublime Nível 4\r\n(Variante 2 Ciano)",
+							"ru-RU": "Ghost \"Прайм\" уровень 4\r\n(расцветка 2 \"Голубой\")",
+							"th-TH": "Prime Ghost เลเวล 4\r\n(ตัวเลือกที่ 2 สีฟ้าอมเขียว)",
+							"tr-TR": "4. Seviye Asil Ghost\r\n(Stil 2 - Camgöbeği)",
+							"vi-VN": "Ghost Prime Cấp 4\r\n(Dạng 2 Ánh Xanh Lơ)",
+							"zh-CN": "紫阙金琅//3.0 鬼魅 等级4\r\n（炫彩2 青色）",
+							"zh-TW": "紫金狂潮 鬼魅 等級4\r\n(幻彩2 青色)"
+						}
+					}
+				},
+				{
+					"id": "F789E27C-494E-1669-A307-958E23CD291E",
+					"label": "F789E27C-494E-1669-A307-958E23CD291E",
+					"name":
+					{
+						"defaultText": "Prime Ghost Level 4\r\n(Variant 3 Yellow)",
+						"localizedByCulture":
+						{
+							"ar-AE": "برايم غوست المستوى 4\r\n(بديل 3 أصفر)",
+							"de-DE": "Ghost – Prime Level 4\r\n(Variante 3, Gelb)",
+							"en-US": "Prime Ghost Level 4\r\n(Variant 3 Yellow)",
+							"es-ES": "Ghost Prime de nivel 4\r\n(variante 3: amarillo)",
+							"es-MX": "Ghost Suprema nivel 4\r\n(Variante 3 Amarilla)",
+							"fr-FR": "Ghost (Primordial) niveau 4\r\n(variante 3 Jaune)",
+							"id-ID": "Prime Ghost Level 4\r\n(Varian 3 Kuning)",
+							"it-IT": "Ghost Prime livello 4\r\n(variante 3 Gialla)",
+							"ja-JP": "プライム ゴースト Lv.4\r\n(ヴァリアント 3 イエロー)",
+							"ko-KR": "프라임 고스트 4레벨\r\n(변형 3 노란색)",
+							"pl-PL": "Ghost Prime (poziom 4)\r\n(wersja 3 – żółta)",
+							"pt-BR": "Ghost Sublime Nível 4\r\n(Variante 3 Amarela)",
+							"ru-RU": "Ghost \"Прайм\" уровень 4\r\n(расцветка 3 \"Желтый\")",
+							"th-TH": "Prime Ghost เลเวล 4\r\n(ตัวเลือกที่ 3 สีเหลือง)",
+							"tr-TR": "4. Seviye Asil Ghost\r\n(Stil 3 - Sarı)",
+							"vi-VN": "Ghost Prime Cấp 4\r\n(Dạng 3 Ánh Vàng)",
+							"zh-CN": "紫阙金琅//3.0 鬼魅 等级4\r\n（炫彩3 黄色）",
+							"zh-TW": "紫金狂潮 鬼魅 等級4\r\n(幻彩3 黃色)"
+						}
+					}
+				}
+			],
+			"levels": [
+				{
+					"id": "34717CF7-4E14-67E9-8DD5-17A492B9C64A",
+					"label": "34717CF7-4E14-67E9-8DD5-17A492B9C64A",
+					"name":
+					{
+						"defaultText": "Prime Ghost",
+						"localizedByCulture":
+						{
+							"ar-AE": "برايم غوست",
+							"de-DE": "Ghost – Prime",
+							"en-US": "Prime Ghost",
+							"es-ES": "Ghost Prime",
+							"es-MX": "Ghost Suprema",
+							"fr-FR": "Ghost (Primordial)",
+							"id-ID": "Prime Ghost",
+							"it-IT": "Ghost Prime",
+							"ja-JP": "プライム ゴースト",
+							"ko-KR": "프라임 고스트",
+							"pl-PL": "Ghost Prime",
+							"pt-BR": "Ghost Sublime",
+							"ru-RU": "Ghost \"Прайм\"",
+							"th-TH": "Prime Ghost",
+							"tr-TR": "Asil Ghost",
+							"vi-VN": "Ghost Prime",
+							"zh-CN": "紫阙金琅//3.0 鬼魅",
+							"zh-TW": "紫金狂潮 鬼魅"
+						}
+					}
+				},
+				{
+					"id": "D37EA879-4E17-078D-2BF1-94B85B701E8F",
+					"label": "D37EA879-4E17-078D-2BF1-94B85B701E8F",
+					"name":
+					{
+						"defaultText": "Prime Ghost Level 2",
+						"localizedByCulture":
+						{
+							"ar-AE": "برايم غوست المستوى 2",
+							"de-DE": "Ghost – Prime Level 2",
+							"en-US": "Prime Ghost Level 2",
+							"es-ES": "Ghost Prime de nivel 2",
+							"es-MX": "Ghost Suprema nivel 2",
+							"fr-FR": "Ghost (Primordial) niveau 2",
+							"id-ID": "Prime Ghost Level 2",
+							"it-IT": "Ghost Prime livello 2",
+							"ja-JP": "プライム ゴースト Lv.2",
+							"ko-KR": "프라임 고스트 2레벨",
+							"pl-PL": "Ghost Prime (poziom 2)",
+							"pt-BR": "Ghost Sublime Nível 2",
+							"ru-RU": "Ghost \"Прайм\" уровень 2",
+							"th-TH": "Prime Ghost เลเวล 2",
+							"tr-TR": "2. Seviye Asil Ghost",
+							"vi-VN": "Ghost Prime Cấp 2",
+							"zh-CN": "紫阙金琅//3.0 鬼魅 等级2",
+							"zh-TW": "紫金狂潮 鬼魅 等級2"
+						}
+					}
+				},
+				{
+					"id": "8CF95B39-4990-4275-0CD7-DB984848C7CD",
+					"label": "8CF95B39-4990-4275-0CD7-DB984848C7CD",
+					"name":
+					{
+						"defaultText": "Prime Ghost Level 3",
+						"localizedByCulture":
+						{
+							"ar-AE": "برايم غوست المستوى 3",
+							"de-DE": "Ghost – Prime Level 3",
+							"en-US": "Prime Ghost Level 3",
+							"es-ES": "Ghost Prime de nivel 3",
+							"es-MX": "Ghost Suprema nivel 3",
+							"fr-FR": "Ghost (Primordial) niveau 3",
+							"id-ID": "Prime Ghost Level 3",
+							"it-IT": "Ghost Prime livello 3",
+							"ja-JP": "プライム ゴースト Lv.3",
+							"ko-KR": "프라임 고스트 3레벨",
+							"pl-PL": "Ghost Prime (poziom 3)",
+							"pt-BR": "Ghost Sublime Nível 3",
+							"ru-RU": "Ghost \"Прайм\" уровень 3",
+							"th-TH": "Prime Ghost เลเวล 3",
+							"tr-TR": "3. Seviye Asil Ghost",
+							"vi-VN": "Ghost Prime Cấp 3",
+							"zh-CN": "紫阙金琅//3.0 鬼魅 等级3",
+							"zh-TW": "紫金狂潮 鬼魅 等級3"
+						}
+					}
+				},
+				{
+					"id": "917C8ACC-4DB8-3E3D-45DF-CFB5790CBDFF",
+					"label": "917C8ACC-4DB8-3E3D-45DF-CFB5790CBDFF",
+					"name":
+					{
+						"defaultText": "Prime Ghost Level 4",
+						"localizedByCulture":
+						{
+							"ar-AE": "برايم غوست المستوى 4",
+							"de-DE": "Ghost – Prime Level 4",
+							"en-US": "Prime Ghost Level 4",
+							"es-ES": "Ghost Prime de nivel 4",
+							"es-MX": "Ghost Suprema nivel 4",
+							"fr-FR": "Ghost (Primordial) niveau 4",
+							"id-ID": "Prime Ghost Level 4",
+							"it-IT": "Ghost Prime livello 4",
+							"ja-JP": "プライム ゴースト Lv.4",
+							"ko-KR": "프라임 고스트 4레벨",
+							"pl-PL": "Ghost Prime (poziom 4)",
+							"pt-BR": "Ghost Sublime Nível 4",
+							"ru-RU": "Ghost \"Прайм\" уровень 4",
+							"th-TH": "Prime Ghost เลเวล 4",
+							"tr-TR": "4. Seviye Asil Ghost",
+							"vi-VN": "Ghost Prime Cấp 4",
+							"zh-CN": "紫阙金琅//3.0 鬼魅 等级4",
+							"zh-TW": "紫金狂潮 鬼魅 等級4"
+						}
+					}
+				}
+			],
+			"id": "98AB7716-4A8E-6C99-C3DE-7987F84F2130",
+			"label": "98AB7716-4A8E-6C99-C3DE-7987F84F2130",
+			"name":
+			{
+				"defaultText": "Prime Ghost",
+				"localizedByCulture":
+				{
+					"ar-AE": "برايم غوست",
+					"de-DE": "Ghost – Prime",
+					"en-US": "Prime Ghost",
+					"es-ES": "Ghost Prime",
+					"es-MX": "Ghost Suprema",
+					"fr-FR": "Ghost (Primordial)",
+					"id-ID": "Prime Ghost",
+					"it-IT": "Ghost Prime",
+					"ja-JP": "プライム ゴースト",
+					"ko-KR": "프라임 고스트",
+					"pl-PL": "Ghost Prime",
+					"pt-BR": "Ghost Sublime",
+					"ru-RU": "Ghost \"Прайм\"",
+					"th-TH": "Prime Ghost",
+					"tr-TR": "Asil Ghost",
+					"vi-VN": "Ghost Prime",
+					"zh-CN": "紫阙金琅//3.0 鬼魅",
+					"zh-TW": "紫金狂潮 鬼魅"
+				}
+			}
+		},
+		{
+			"weaponId": "1BAA85B4-4C70-1284-64BB-6481DFC3BB4E",
 			"defaultChromaId": "210B969E-496C-29FC-D2F3-7DA9BFEB618F",
 			"chromas": [
 				{
@@ -129033,7 +129834,7 @@
 							"tr-TR": "4. Seviye Yağmacı Ghost\n(Stil 1 - Kırmızı)",
 							"vi-VN": "Ghost Reaver Cấp 4\n(Dạng 1 Ánh Đỏ)",
 							"zh-CN": "掠影//2.0 鬼魅 等级4\n（炫彩1 红色）",
-							"zh-TW": "掠奪印象 鬼魅 等級4\n（幻彩1 紅色）"
+							"zh-TW": "掠奪印象 鬼魅 等級4\r\n(幻彩1 紅色)"
 						}
 					}
 				},
@@ -129062,7 +129863,7 @@
 							"tr-TR": "4. Seviye Yağmacı Ghost\n(Stil 2 - Siyah)",
 							"vi-VN": "Ghost Reaver Cấp 4\n(Dạng 2 Ánh Đen)",
 							"zh-CN": "掠影//2.0 鬼魅 等级4\n（炫彩2 黑色）",
-							"zh-TW": "掠奪印象 鬼魅 等級4\n（幻彩2 黑色）"
+							"zh-TW": "掠奪印象 鬼魅 等級4\r\n(幻彩2 黑色)"
 						}
 					}
 				},
@@ -129091,7 +129892,7 @@
 							"tr-TR": "4. Seviye Yağmacı Ghost\n(Stil 3 - Beyaz)",
 							"vi-VN": "Ghost Reaver Cấp 4\n(Dạng 3 Ánh Trắng)",
 							"zh-CN": "掠影//2.0 鬼魅 等级4\n（炫彩3 白色）",
-							"zh-TW": "掠奪印象 鬼魅 等級4\n（幻彩3 白色）"
+							"zh-TW": "掠奪印象 鬼魅 等級4\r\n(幻彩3 白色)"
 						}
 					}
 				}
@@ -163400,7 +164201,7 @@
 							"ru-RU": "Guardian \"Прайм\"",
 							"th-TH": "Prime Guardian",
 							"tr-TR": "Asil Guardian",
-							"vi-VN": "Guardian Hoàng Gia",
+							"vi-VN": "Guardian Prime",
 							"zh-CN": "紫阙金琅 戍卫",
 							"zh-TW": "紫金狂潮 捍衛者"
 						}
@@ -163429,7 +164230,7 @@
 							"ru-RU": "Guardian \"Прайм\" уровень 4\n(расцветка 1 \"Оранжевый\")",
 							"th-TH": "Prime Guardian เลเวล 4\n(ตัวเลือกที่ 1 สีส้ม)",
 							"tr-TR": "4. Seviye Asil Guardian\n(Stil 1 - Turuncu)",
-							"vi-VN": "Guardian Hoàng Gia Cấp 4\n(Dạng 1 Ánh Cam)",
+							"vi-VN": "Guardian Prime Cấp 4\n(Dạng 1 Ánh Cam)",
 							"zh-CN": "紫阙金琅 戍卫 等级4\n（炫彩1 橙色）",
 							"zh-TW": "紫金狂潮 捍衛者 等級4\n（幻彩1 橘色）"
 						}
@@ -163458,7 +164259,7 @@
 							"ru-RU": "Guardian \"Прайм\" уровень 4\n(расцветка 2 \"Синий\")",
 							"th-TH": "Prime Guardian เลเวล 4\n(ตัวเลือกที่ 2 สีฟ้า)",
 							"tr-TR": "4. Seviye Asil Guardian\n(Stil 2 - Mavi)",
-							"vi-VN": "Guardian Hoàng Gia Cấp 4\n(Dạng 2 Ánh Lam)",
+							"vi-VN": "Guardian Prime Cấp 4\n(Dạng 2 Ánh Lam)",
 							"zh-CN": "紫阙金琅 戍卫 等级4\n（炫彩2 蓝色）",
 							"zh-TW": "紫金狂潮 捍衛者 等級4\n（幻彩2 藍色）"
 						}
@@ -163487,7 +164288,7 @@
 							"ru-RU": "Guardian \"Прайм\" уровень 4\n(расцветка 3 \"Желтый\")",
 							"th-TH": "Prime Guardian เลเวล 4\n(ตัวเลือกที่ 3 สีเหลือง)",
 							"tr-TR": "4. Seviye Asil Guardian\n(Stil 3 - Sarı)",
-							"vi-VN": "Guardian Hoàng Gia Cấp 4\n(Dạng 3 Ánh Vàng)",
+							"vi-VN": "Guardian Prime Cấp 4\n(Dạng 3 Ánh Vàng)",
 							"zh-CN": "紫阙金琅 戍卫 等级4\n（炫彩3 黄色）",
 							"zh-TW": "紫金狂潮 捍衛者 等級4\n（幻彩3 黃色）"
 						}
@@ -163518,7 +164319,7 @@
 							"ru-RU": "Guardian \"Прайм\"",
 							"th-TH": "Prime Guardian",
 							"tr-TR": "Asil Guardian",
-							"vi-VN": "Guardian Hoàng Gia",
+							"vi-VN": "Guardian Prime",
 							"zh-CN": "紫阙金琅 戍卫",
 							"zh-TW": "紫金狂潮 捍衛者"
 						}
@@ -163547,7 +164348,7 @@
 							"ru-RU": "Guardian \"Прайм\" уровень 2",
 							"th-TH": "Prime Guardian เลเวล 2",
 							"tr-TR": "2. Seviye Asil Guardian",
-							"vi-VN": "Guardian Hoàng Gia Cấp 2",
+							"vi-VN": "Guardian Prime Cấp 2",
 							"zh-CN": "紫阙金琅 戍卫 等级2",
 							"zh-TW": "紫金狂潮 捍衛者 等級2"
 						}
@@ -163576,7 +164377,7 @@
 							"ru-RU": "Guardian \"Прайм\" уровень 3",
 							"th-TH": "Prime Guardian เลเวล 3",
 							"tr-TR": "3. Seviye Asil Guardian",
-							"vi-VN": "Guardian Hoàng Gia Cấp 3",
+							"vi-VN": "Guardian Prime Cấp 3",
 							"zh-CN": "紫阙金琅 戍卫 等级3",
 							"zh-TW": "紫金狂潮 捍衛者 等級3"
 						}
@@ -163605,7 +164406,7 @@
 							"ru-RU": "Guardian \"Прайм\" уровень 4",
 							"th-TH": "Prime Guardian เลเวล 4",
 							"tr-TR": "4. Seviye Asil Guardian",
-							"vi-VN": "Guardian Hoàng Gia Cấp 4",
+							"vi-VN": "Guardian Prime Cấp 4",
 							"zh-CN": "紫阙金琅 戍卫 等级4",
 							"zh-TW": "紫金狂潮 捍衛者 等級4"
 						}
@@ -163634,7 +164435,7 @@
 					"ru-RU": "Guardian \"Прайм\"",
 					"th-TH": "Prime Guardian",
 					"tr-TR": "Asil Guardian",
-					"vi-VN": "Guardian Hoàng Gia",
+					"vi-VN": "Guardian Prime",
 					"zh-CN": "紫阙金琅 戍卫",
 					"zh-TW": "紫金狂潮 捍衛者"
 				}
@@ -171802,6 +172603,273 @@
 					"vi-VN": "Outlaw EX.O",
 					"zh-CN": "创·纪元 莽侠",
 					"zh-TW": "EX.O 逃犯"
+				}
+			}
+		},
+		{
+			"weaponId": "5F0AAF7A-4289-3998-D5FF-EB9A5CF7EF5C",
+			"defaultChromaId": "365A853D-4242-DAF6-8E9B-4B902484C673",
+			"chromas": [
+				{
+					"id": "365A853D-4242-DAF6-8E9B-4B902484C673",
+					"label": "365A853D-4242-DAF6-8E9B-4B902484C673",
+					"name":
+					{
+						"defaultText": "Prime Outlaw",
+						"localizedByCulture":
+						{
+							"ar-AE": "برايم آوت لو",
+							"de-DE": "Outlaw – Prime",
+							"en-US": "Prime Outlaw",
+							"es-ES": "Outlaw Prime",
+							"es-MX": "Outlaw Supremo",
+							"fr-FR": "Outlaw (Primordial)",
+							"id-ID": "Prime Outlaw",
+							"it-IT": "Outlaw Prime",
+							"ja-JP": "プライム アウトロー",
+							"ko-KR": "프라임 아웃로",
+							"pl-PL": "Outlaw Prime",
+							"pt-BR": "Outlaw Sublime",
+							"ru-RU": "Outlaw \"Прайм\"",
+							"th-TH": "Prime Outlaw",
+							"tr-TR": "Asil Outlaw",
+							"vi-VN": "Outlaw Prime",
+							"zh-CN": "紫阙金琅//3.0 莽侠",
+							"zh-TW": "紫金狂潮 逃犯"
+						}
+					}
+				},
+				{
+					"id": "9B71EA43-4F1F-3ADA-6C6A-D0AC66C11DA1",
+					"label": "9B71EA43-4F1F-3ADA-6C6A-D0AC66C11DA1",
+					"name":
+					{
+						"defaultText": "Prime Outlaw Level 4\r\n(Variant 1 Orange)",
+						"localizedByCulture":
+						{
+							"ar-AE": "برايم آوت لو المستوى 4\r\n(بديل 1 برتقالي)",
+							"de-DE": "Outlaw – Prime Level 4\r\n(Variante 1, Orange)",
+							"en-US": "Prime Outlaw Level 4\r\n(Variant 1 Orange)",
+							"es-ES": "Outlaw Prime de nivel 4\r\n(variante 1: naranja)",
+							"es-MX": "Outlaw Supremo nivel 4\r\n(Variante 1 Naranja)",
+							"fr-FR": "Outlaw (Primordial) niveau 4\r\n(variante 1 Orange)",
+							"id-ID": "Prime Outlaw Level 4\r\n(Varian 1 Oranye)",
+							"it-IT": "Outlaw Prime livello 4\r\n(variante 1 Arancione)",
+							"ja-JP": "プライム アウトロー Lv.4\r\n(ヴァリアント 1 オレンジ)",
+							"ko-KR": "프라임 아웃로 4레벨\r\n(변형 1 주황색)",
+							"pl-PL": "Outlaw Prime (Poziom 4)\r\n(Wersja 1 – pomarańczowa)",
+							"pt-BR": "Outlaw Sublime Nível 4\r\n(Variante 1 Laranja)",
+							"ru-RU": "Outlaw \"Прайм\" уровень 4\r\n(расцветка 1 \"Оранжевый\")",
+							"th-TH": "Prime Outlaw เลเวล 4\r\n(ตัวเลือกที่ 1 สีส้ม)",
+							"tr-TR": "4. Seviye Asil Outlaw\r\n(Stil 1 - Turuncu)",
+							"vi-VN": "Outlaw Prime Cấp 4\r\n(Dạng 1 Ánh Cam)",
+							"zh-CN": "紫阙金琅//3.0 莽侠 等级4\r\n（炫彩1 橙色）",
+							"zh-TW": "紫金狂潮 逃犯 等級4\r\n(幻彩1 橘色)"
+						}
+					}
+				},
+				{
+					"id": "AA718E7D-49E7-61A7-4480-39BB58DD5F2C",
+					"label": "AA718E7D-49E7-61A7-4480-39BB58DD5F2C",
+					"name":
+					{
+						"defaultText": "Prime Outlaw Level 4\r\n(Variant 2 Cyan)",
+						"localizedByCulture":
+						{
+							"ar-AE": "برايم آوت لو المستوى 4\r\n(بديل 2 سماوي)",
+							"de-DE": "Outlaw – Prime Level 4\r\n(Variante 2, Türkis)",
+							"en-US": "Prime Outlaw Level 4\r\n(Variant 2 Cyan)",
+							"es-ES": "Outlaw Prime de nivel 4\r\n(variante 2: cian)",
+							"es-MX": "Outlaw Supremo nivel 4\r\n(Variante 2 Cian)",
+							"fr-FR": "Outlaw (Primordial) niveau 4\r\n(variante 2 Cyan)",
+							"id-ID": "Prime Outlaw Level 4\r\n(Varian 2 Cyan)",
+							"it-IT": "Outlaw Prime livello 4\r\n(variante 2 Ciano)",
+							"ja-JP": "プライム アウトロー Lv.4\r\n(ヴァリアント 2 シアン)",
+							"ko-KR": "프라임 아웃로 4레벨\r\n(변형 2 청록색)",
+							"pl-PL": "Outlaw Prime (Poziom 4)\r\n(Wersja 2 – cyjanowa)",
+							"pt-BR": "Outlaw Sublime Nível 4\r\n(Variante 2 Ciano)",
+							"ru-RU": "Outlaw \"Прайм\" уровень 4\r\n(расцветка 2 \"Голубой\")",
+							"th-TH": "Prime Outlaw เลเวล 4\r\n(ตัวเลือกที่ 2 สีฟ้าอมเขียว)",
+							"tr-TR": "4. Seviye Asil Outlaw\r\n(Stil 2 - Camgöbeği)",
+							"vi-VN": "Outlaw Prime Cấp 4\r\n(Dạng 2 Ánh Xanh Lơ)",
+							"zh-CN": "紫阙金琅//3.0 莽侠 等级4\r\n（炫彩2 青色）",
+							"zh-TW": "紫金狂潮 逃犯 等級4\r\n(幻彩2 青色)"
+						}
+					}
+				},
+				{
+					"id": "3E6488B9-44C8-7C2F-1983-48BF2A18A7EB",
+					"label": "3E6488B9-44C8-7C2F-1983-48BF2A18A7EB",
+					"name":
+					{
+						"defaultText": "Prime Outlaw Level 4\r\n(Variant 3 Yellow)",
+						"localizedByCulture":
+						{
+							"ar-AE": "برايم آوت لو المستوى 4\r\n(بديل 3 أصفر)",
+							"de-DE": "Outlaw – Prime Level 4\r\n(Variante 3, Gelb)",
+							"en-US": "Prime Outlaw Level 4\r\n(Variant 3 Yellow)",
+							"es-ES": "Outlaw Prime de nivel 4\r\n(variante 3: amarillo)",
+							"es-MX": "Outlaw Supremo nivel 4\r\n(Variante 3 Amarilla)",
+							"fr-FR": "Outlaw (Primordial) niveau 4\r\n(variante 3 Jaune)",
+							"id-ID": "Prime Outlaw Level 4\r\n(Varian 3 Kuning)",
+							"it-IT": "Outlaw Prime livello 4\r\n(variante 3 Gialla)",
+							"ja-JP": "プライム アウトロー Lv.4\r\n(ヴァリアント 3 イエロー)",
+							"ko-KR": "프라임 아웃로 4레벨\r\n(변형 3 노란색)",
+							"pl-PL": "Outlaw Prime (Poziom 4)\r\n(wersja 3 – żółta)",
+							"pt-BR": "Outlaw Sublime Nível 4\r\n(Variante 3 Amarela)",
+							"ru-RU": "Outlaw \"Прайм\" уровень 4\r\n(расцветка 3 \"Желтый\")",
+							"th-TH": "Prime Outlaw เลเวล 4\r\n(ตัวเลือกที่ 3 สีเหลือง)",
+							"tr-TR": "4. Seviye Asil Outlaw\r\n(Stil 3 - Sarı)",
+							"vi-VN": "Outlaw Prime Cấp 4\r\n(Dạng 3 Ánh Vàng)",
+							"zh-CN": "紫阙金琅//3.0 莽侠 等级4\r\n（炫彩3 黄色）",
+							"zh-TW": "紫金狂潮 逃犯 等級4\r\n(幻彩3 黃色)"
+						}
+					}
+				}
+			],
+			"levels": [
+				{
+					"id": "C992D39C-4C1A-DCD4-1892-F397E63C420E",
+					"label": "C992D39C-4C1A-DCD4-1892-F397E63C420E",
+					"name":
+					{
+						"defaultText": "Prime Outlaw",
+						"localizedByCulture":
+						{
+							"ar-AE": "برايم آوت لو",
+							"de-DE": "Outlaw – Prime",
+							"en-US": "Prime Outlaw",
+							"es-ES": "Outlaw Prime",
+							"es-MX": "Outlaw Supremo",
+							"fr-FR": "Outlaw (Primordial)",
+							"id-ID": "Prime Outlaw",
+							"it-IT": "Outlaw Prime",
+							"ja-JP": "プライム アウトロー",
+							"ko-KR": "프라임 아웃로",
+							"pl-PL": "Outlaw Prime",
+							"pt-BR": "Outlaw Sublime",
+							"ru-RU": "Outlaw \"Прайм\"",
+							"th-TH": "Prime Outlaw",
+							"tr-TR": "Asil Outlaw",
+							"vi-VN": "Outlaw Prime",
+							"zh-CN": "紫阙金琅//3.0 莽侠",
+							"zh-TW": "紫金狂潮 逃犯"
+						}
+					}
+				},
+				{
+					"id": "3757A004-4576-29E3-558A-C3A33063C3A7",
+					"label": "3757A004-4576-29E3-558A-C3A33063C3A7",
+					"name":
+					{
+						"defaultText": "Prime Outlaw Level 2",
+						"localizedByCulture":
+						{
+							"ar-AE": "برايم آوت لو المستوى 2",
+							"de-DE": "Outlaw – Prime Level 2",
+							"en-US": "Prime Outlaw Level 2",
+							"es-ES": "Outlaw Prime de nivel 2",
+							"es-MX": "Outlaw Supremo nivel 2",
+							"fr-FR": "Outlaw (Primordial) niveau 2",
+							"id-ID": "Prime Outlaw Level 2",
+							"it-IT": "Outlaw Prime livello 2",
+							"ja-JP": "プライム アウトロー Lv.2",
+							"ko-KR": "프라임 아웃로 2레벨",
+							"pl-PL": "Outlaw Prime (Poziom 2)",
+							"pt-BR": "Outlaw Sublime Nível 2",
+							"ru-RU": "Outlaw \"Прайм\" уровень 2",
+							"th-TH": "Prime Outlaw เลเวล 2",
+							"tr-TR": "2. Seviye Asil Outlaw",
+							"vi-VN": "Outlaw Prime Cấp 2",
+							"zh-CN": "紫阙金琅//3.0 莽侠 等级2",
+							"zh-TW": "紫金狂潮 逃犯 等級2"
+						}
+					}
+				},
+				{
+					"id": "D40345AF-44BB-3189-BF00-ACB47D435DC4",
+					"label": "D40345AF-44BB-3189-BF00-ACB47D435DC4",
+					"name":
+					{
+						"defaultText": "Prime Outlaw Level 3",
+						"localizedByCulture":
+						{
+							"ar-AE": "برايم آوت لو المستوى 3",
+							"de-DE": "Outlaw – Prime Level 3",
+							"en-US": "Prime Outlaw Level 3",
+							"es-ES": "Outlaw Prime de nivel 3",
+							"es-MX": "Outlaw Supremo nivel 3",
+							"fr-FR": "Outlaw (Primordial) niveau 3",
+							"id-ID": "Prime Outlaw Level 3",
+							"it-IT": "Outlaw Prime livello 3",
+							"ja-JP": "プライム アウトロー Lv.3",
+							"ko-KR": "프라임 아웃로 3레벨",
+							"pl-PL": "Outlaw Prime (Poziom 3)",
+							"pt-BR": "Outlaw Sublime Nível 3",
+							"ru-RU": "Outlaw \"Прайм\" уровень 3",
+							"th-TH": "Prime Outlaw เลเวล 3",
+							"tr-TR": "3. Seviye Asil Outlaw",
+							"vi-VN": "Outlaw Prime Cấp 3",
+							"zh-CN": "紫阙金琅//3.0 莽侠 等级3",
+							"zh-TW": "紫金狂潮 逃犯 等級3"
+						}
+					}
+				},
+				{
+					"id": "DB8834DC-415B-EDFE-C09D-F69CC3789A71",
+					"label": "DB8834DC-415B-EDFE-C09D-F69CC3789A71",
+					"name":
+					{
+						"defaultText": "Prime Outlaw Level 4",
+						"localizedByCulture":
+						{
+							"ar-AE": "برايم آوت لو المستوى 4",
+							"de-DE": "Outlaw – Prime Level 4",
+							"en-US": "Prime Outlaw Level 4",
+							"es-ES": "Outlaw Prime de nivel 4",
+							"es-MX": "Outlaw Supremo nivel 4",
+							"fr-FR": "Outlaw (Primordial) niveau 4",
+							"id-ID": "Prime Outlaw Level 4",
+							"it-IT": "Outlaw Prime livello 4",
+							"ja-JP": "プライム アウトロー Lv.4",
+							"ko-KR": "프라임 아웃로 4레벨",
+							"pl-PL": "Outlaw Prime (Poziom 4)",
+							"pt-BR": "Outlaw Sublime Nível 4",
+							"ru-RU": "Outlaw \"Прайм\" уровень 4",
+							"th-TH": "Prime Outlaw เลเวล 4",
+							"tr-TR": "4. Seviye Asil Outlaw",
+							"vi-VN": "Outlaw Prime Cấp 4",
+							"zh-CN": "紫阙金琅//3.0 莽侠 等级4",
+							"zh-TW": "紫金狂潮 逃犯 等級4"
+						}
+					}
+				}
+			],
+			"id": "D7EE9FD0-4BEB-9906-1B56-3691BDB6F228",
+			"label": "D7EE9FD0-4BEB-9906-1B56-3691BDB6F228",
+			"name":
+			{
+				"defaultText": "Prime Outlaw",
+				"localizedByCulture":
+				{
+					"ar-AE": "برايم آوت لو",
+					"de-DE": "Outlaw – Prime",
+					"en-US": "Prime Outlaw",
+					"es-ES": "Outlaw Prime",
+					"es-MX": "Outlaw Supremo",
+					"fr-FR": "Outlaw (Primordial)",
+					"id-ID": "Prime Outlaw",
+					"it-IT": "Outlaw Prime",
+					"ja-JP": "プライム アウトロー",
+					"ko-KR": "프라임 아웃로",
+					"pl-PL": "Outlaw Prime",
+					"pt-BR": "Outlaw Sublime",
+					"ru-RU": "Outlaw \"Прайм\"",
+					"th-TH": "Prime Outlaw",
+					"tr-TR": "Asil Outlaw",
+					"vi-VN": "Outlaw Prime",
+					"zh-CN": "紫阙金琅//3.0 莽侠",
+					"zh-TW": "紫金狂潮 逃犯"
 				}
 			}
 		},
@@ -185586,7 +186654,7 @@
 							"ru-RU": "Spectre \"Прайм\"",
 							"th-TH": "Prime Spectre",
 							"tr-TR": "Asil Spectre",
-							"vi-VN": "Spectre Hoàng Gia",
+							"vi-VN": "Spectre Prime",
 							"zh-CN": "紫阙金琅 骇灵",
 							"zh-TW": "紫金狂潮 惡靈"
 						}
@@ -185615,7 +186683,7 @@
 							"ru-RU": "Spectre \"Прайм\" уровень 4\n(расцветка 1 \"Оранжевый\")",
 							"th-TH": "Prime Spectre เลเวล 4\n(ตัวเลือกที่ 1 สีส้ม)",
 							"tr-TR": "4. Seviye Asil Spectre\n(Stil 1 - Turuncu)",
-							"vi-VN": "Spectre Hoàng Gia Cấp 4\n(Dạng 1 Ánh Cam)",
+							"vi-VN": "Spectre Prime Cấp 4\n(Dạng 1 Ánh Cam)",
 							"zh-CN": "紫阙金琅 骇灵 等级4\n（炫彩1 橙色）",
 							"zh-TW": "紫金狂潮 惡靈 等級4\n（幻彩1 橘色）"
 						}
@@ -185644,7 +186712,7 @@
 							"ru-RU": "Spectre \"Прайм\" уровень 4\n(расцветка 2 \"Синий\")",
 							"th-TH": "Prime Spectre เลเวล 4\n(ตัวเลือกที่ 2 สีฟ้า)",
 							"tr-TR": "4. Seviye Asil Spectre\n(Stil 2 - Mavi)",
-							"vi-VN": "Spectre Hoàng Gia Cấp 4\n(Dạng 2 Ánh Lam)",
+							"vi-VN": "Spectre Prime Cấp 4\n(Dạng 2 Ánh Lam)",
 							"zh-CN": "紫阙金琅 骇灵 等级4\n（炫彩2 蓝色）",
 							"zh-TW": "紫金狂潮 惡靈 等級4\n（幻彩2 藍色）"
 						}
@@ -185673,7 +186741,7 @@
 							"ru-RU": "Spectre \"Прайм\" уровень 4\n(расцветка 3 \"Желтый\")",
 							"th-TH": "Prime Spectre เลเวล 4\n(ตัวเลือกที่ 3 สีเหลือง)",
 							"tr-TR": "4. Seviye Asil Spectre\n(Stil 3 - Sarı)",
-							"vi-VN": "Spectre Hoàng Gia Cấp 4\n(Dạng 3 Ánh Vàng)",
+							"vi-VN": "Spectre Prime Cấp 4\n(Dạng 3 Ánh Vàng)",
 							"zh-CN": "紫阙金琅 骇灵 等级4\n（炫彩3 黄色）",
 							"zh-TW": "紫金狂潮 惡靈 等級4\n（幻彩3 黃色）"
 						}
@@ -185704,7 +186772,7 @@
 							"ru-RU": "Spectre \"Прайм\"",
 							"th-TH": "Prime Spectre",
 							"tr-TR": "Asil Spectre",
-							"vi-VN": "Spectre Hoàng Gia",
+							"vi-VN": "Spectre Prime",
 							"zh-CN": "紫阙金琅 骇灵",
 							"zh-TW": "紫金狂潮 惡靈"
 						}
@@ -185733,7 +186801,7 @@
 							"ru-RU": "Spectre \"Прайм\" уровень 2",
 							"th-TH": "Prime Spectre เลเวล 2",
 							"tr-TR": "2. Seviye Asil Spectre",
-							"vi-VN": "Spectre Hoàng Gia Cấp 2",
+							"vi-VN": "Spectre Prime Cấp 2",
 							"zh-CN": "紫阙金琅 骇灵 等级2",
 							"zh-TW": "紫金狂潮 惡靈 等級2"
 						}
@@ -185762,7 +186830,7 @@
 							"ru-RU": "Spectre \"Прайм\" уровень 3",
 							"th-TH": "Prime Spectre เลเวล 3",
 							"tr-TR": "3. Seviye Asil Spectre",
-							"vi-VN": "Spectre Hoàng Gia Cấp 3",
+							"vi-VN": "Spectre Prime Cấp 3",
 							"zh-CN": "紫阙金琅 骇灵 等级3",
 							"zh-TW": "紫金狂潮 惡靈 等級3"
 						}
@@ -185791,7 +186859,7 @@
 							"ru-RU": "Spectre \"Прайм\" уровень 4",
 							"th-TH": "Prime Spectre เลเวล 4",
 							"tr-TR": "4. Seviye Asil Spectre",
-							"vi-VN": "Spectre Hoàng Gia Cấp 4",
+							"vi-VN": "Spectre Prime Cấp 4",
 							"zh-CN": "紫阙金琅 骇灵 等级4",
 							"zh-TW": "紫金狂潮 惡靈 等級4"
 						}
@@ -185820,7 +186888,7 @@
 					"ru-RU": "Spectre \"Прайм\"",
 					"th-TH": "Prime Spectre",
 					"tr-TR": "Asil Spectre",
-					"vi-VN": "Spectre Hoàng Gia",
+					"vi-VN": "Spectre Prime",
 					"zh-CN": "紫阙金琅 骇灵",
 					"zh-TW": "紫金狂潮 惡靈"
 				}
@@ -211558,7 +212626,7 @@
 							"ru-RU": "Топорик \"Прайм\"",
 							"th-TH": "Prime Axe",
 							"tr-TR": "Asil Balta",
-							"vi-VN": "Rìu Hoàng Gia",
+							"vi-VN": "Rìu Prime",
 							"zh-CN": "金琅斧",
 							"zh-TW": "紫金狂潮 戰斧"
 						}
@@ -211589,7 +212657,7 @@
 							"ru-RU": "Топорик \"Прайм\"",
 							"th-TH": "Prime Axe",
 							"tr-TR": "Asil Balta",
-							"vi-VN": "Rìu Hoàng Gia",
+							"vi-VN": "Rìu Prime",
 							"zh-CN": "金琅斧",
 							"zh-TW": "紫金狂潮 戰斧"
 						}
@@ -211618,7 +212686,7 @@
 							"ru-RU": "Топорик \"Прайм\" уровень 2",
 							"th-TH": "Prime Axe เลเวล 2",
 							"tr-TR": "2. Seviye Asil Balta",
-							"vi-VN": "Rìu Hoàng Gia Cấp 2",
+							"vi-VN": "Rìu Prime Cấp 2",
 							"zh-CN": "金琅斧 等级2",
 							"zh-TW": "紫金狂潮 戰斧 等級2"
 						}
@@ -211647,7 +212715,7 @@
 					"ru-RU": "Топорик \"Прайм\"",
 					"th-TH": "Prime Axe",
 					"tr-TR": "Asil Balta",
-					"vi-VN": "Rìu Hoàng Gia",
+					"vi-VN": "Rìu Prime",
 					"zh-CN": "金琅斧",
 					"zh-TW": "紫金狂潮 戰斧"
 				}
@@ -211680,7 +212748,7 @@
 							"ru-RU": "Керамбит \"Прайм//2.0\"",
 							"th-TH": "Prime//2.0 Karambit",
 							"tr-TR": "Asil//2.0 Karambit",
-							"vi-VN": "Dao Karambit Hoàng Gia//2.0",
+							"vi-VN": "Dao Karambit Prime//2.0",
 							"zh-CN": "紫金爪刀",
 							"zh-TW": "紫金狂潮//2.0 爪刀"
 						}
@@ -211711,7 +212779,7 @@
 							"ru-RU": "Керамбит \"Прайм//2.0\"",
 							"th-TH": "Prime//2.0 Karambit",
 							"tr-TR": "Asil//2.0 Karambit",
-							"vi-VN": "Dao Karambit Hoàng Gia//2.0",
+							"vi-VN": "Dao Karambit Prime//2.0",
 							"zh-CN": "紫金爪刀",
 							"zh-TW": "紫金狂潮//2.0 爪刀"
 						}
@@ -211740,7 +212808,7 @@
 							"ru-RU": "Керамбит \"Прайм//2.0\" уровень 2",
 							"th-TH": "Prime//2.0 Karambit เลเวล 2",
 							"tr-TR": "2. Seviye Asil//2.0 Karambit",
-							"vi-VN": "Dao Karambit Hoàng Gia//2.0 Cấp 2",
+							"vi-VN": "Dao Karambit Prime//2.0 Cấp 2",
 							"zh-CN": "紫金爪刀 等级2",
 							"zh-TW": "紫金狂潮//2.0 爪刀 等級2"
 						}
@@ -211769,9 +212837,218 @@
 					"ru-RU": "Керамбит \"Прайм//2.0\"",
 					"th-TH": "Prime//2.0 Karambit",
 					"tr-TR": "Asil//2.0 Karambit",
-					"vi-VN": "Dao Karambit Hoàng Gia//2.0",
+					"vi-VN": "Dao Karambit Prime//2.0",
 					"zh-CN": "紫金爪刀",
 					"zh-TW": "紫金狂潮//2.0 爪刀"
+				}
+			}
+		},
+		{
+			"weaponId": "2F59173C-4BED-B6C3-2191-DEA9B58BE9C7",
+			"defaultChromaId": "2F4DB371-4B87-322B-DEC2-F88782A7480D",
+			"chromas": [
+				{
+					"id": "2F4DB371-4B87-322B-DEC2-F88782A7480D",
+					"label": "2F4DB371-4B87-322B-DEC2-F88782A7480D",
+					"name":
+					{
+						"defaultText": "Prime Kunai",
+						"localizedByCulture":
+						{
+							"ar-AE": "كوناي برايم",
+							"de-DE": "Kunai – Prime",
+							"en-US": "Prime Kunai",
+							"es-ES": "Kunai Prime",
+							"es-MX": "Kunai Supremo",
+							"fr-FR": "Kunai (Primordial)",
+							"id-ID": "Prime Kunai",
+							"it-IT": "Kunai Prime",
+							"ja-JP": "プライム クナイ",
+							"ko-KR": "프라임 쿠나이",
+							"pl-PL": "Kunai Prime",
+							"pt-BR": "Kunai Sublime",
+							"ru-RU": "Кунаи \"Прайм\"",
+							"th-TH": "Prime Kunai",
+							"tr-TR": "Asil Kunai",
+							"vi-VN": "Kunai Prime",
+							"zh-CN": "紫金苦无",
+							"zh-TW": "紫金狂潮 苦無"
+						}
+					}
+				},
+				{
+					"id": "927F94B8-4448-37F3-0C97-ABB28169BC8C",
+					"label": "927F94B8-4448-37F3-0C97-ABB28169BC8C",
+					"name":
+					{
+						"defaultText": "Prime Kunai Level 2\r\n(Variant 1 Orange)",
+						"localizedByCulture":
+						{
+							"ar-AE": "كوناي برايم المستوى 2\r\n(بديل 1 برتقالي)",
+							"de-DE": "Kunai – Prime Level 2\r\n(Variante 1, Orange)",
+							"en-US": "Prime Kunai Level 2\r\n(Variant 1 Orange)",
+							"es-ES": "Kunai Prime de nivel 2\r\n(variante 1: naranja)",
+							"es-MX": "Kunai Supremo nivel 2\r\n(Variante 1 Naranja)",
+							"fr-FR": "Kunai (Primordial) niveau 2\r\n(variante 1 Orange)",
+							"id-ID": "Prime Kunai Level 2\r\n(Varian 1 Oranye)",
+							"it-IT": "Kunai Prime livello 2\r\n(variante 1 Arancione)",
+							"ja-JP": "プライム クナイ Lv.2\r\n(ヴァリアント 1 オレンジ)",
+							"ko-KR": "프라임 쿠나이 2레벨\r\n(변형 1 주황색)",
+							"pl-PL": "Kunai Prime (poziom 2)\r\n(Wersja 1 – pomarańczowa)",
+							"pt-BR": "Kunai Sublime Nível 2\r\n(Variante 1 Laranja)",
+							"ru-RU": "Кунаи \"Прайм\" уровень 2\r\n(расцветка 1 \"Оранжевый\")",
+							"th-TH": "Prime Kunai เลเวล 2\r\n(ตัวเลือกที่ 1 สีส้ม)",
+							"tr-TR": "2. Seviye Asil Kunai\r\n(Stil 1 - Turuncu)",
+							"vi-VN": "Kunai Prime Cấp 2\r\n(Dạng 1 Ánh Cam)",
+							"zh-CN": "紫金苦无 等级2\r\n（炫彩1 橙色）",
+							"zh-TW": "紫金狂潮 苦無 等級2\r\n(幻彩1 橘色)"
+						}
+					}
+				},
+				{
+					"id": "EB39D8DC-4242-E117-72D5-BFAF83DF3C60",
+					"label": "EB39D8DC-4242-E117-72D5-BFAF83DF3C60",
+					"name":
+					{
+						"defaultText": "Prime Kunai Level 2 \r\n(Variant 2 Cyan)",
+						"localizedByCulture":
+						{
+							"ar-AE": "كوناي برايم المستوى 2 \r\n(بديل 2 سماوي)",
+							"de-DE": "Kunai – Prime Level 2 \r\n(Variante 2, Türkis)",
+							"en-US": "Prime Kunai Level 2 \r\n(Variant 2 Cyan)",
+							"es-ES": "Kunai Prime de nivel 2 \r\n(variante 2: cian)",
+							"es-MX": "Kunai Supremo nivel 2 \r\n(Variante 2 Cian)",
+							"fr-FR": "Kunai (Primordial) niveau 2 \r\n(variante 2 Cyan)",
+							"id-ID": "Prime Kunai Level 2 \r\n(Varian 2 Cyan)",
+							"it-IT": "Kunai Prime livello 2 \r\n(variante 2 Ciano)",
+							"ja-JP": "プライム クナイ Lv.2 \r\n(ヴァリアント 2 シアン)",
+							"ko-KR": "프라임 쿠나이 2레벨 \r\n(변형 2 청록색)",
+							"pl-PL": "Kunai Prime (poziom 2) \r\n(Wersja 2 – cyjanowa)",
+							"pt-BR": "Kunai Sublime Nível 2 \r\n(Variante 2 Ciano)",
+							"ru-RU": "Кунаи \"Прайм\" уровень 2 \r\n(расцветка 2 \"Голубой\")",
+							"th-TH": "Prime Kunai เลเวล 2 \r\n(ตัวเลือกที่ 2 สีฟ้าอมเขียว)",
+							"tr-TR": "2. Seviye Asil Kunai \r\n(Stil 2 - Camgöbeği)",
+							"vi-VN": "Kunai Prime Cấp 2 \r\n(Dạng 2 Ánh Xanh Lơ)",
+							"zh-CN": "紫金苦无 等级2 \r\n（炫彩2 青色）",
+							"zh-TW": "紫金狂潮 苦無 等級2 \r\n(幻彩2 青色)"
+						}
+					}
+				},
+				{
+					"id": "5A293244-4B8D-99EC-27E0-ECBB350A0A83",
+					"label": "5A293244-4B8D-99EC-27E0-ECBB350A0A83",
+					"name":
+					{
+						"defaultText": "Prime Kunai Level 2\r\n(Variant 3 Yellow)",
+						"localizedByCulture":
+						{
+							"ar-AE": "كوناي برايم المستوى 2\r\n(بديل 3 أصفر)",
+							"de-DE": "Kunai – Prime Level 2\r\n(Variante 3, Gelb)",
+							"en-US": "Prime Kunai Level 2\r\n(Variant 3 Yellow)",
+							"es-ES": "Kunai Prime de nivel 2\r\n(variante 3: amarillo)",
+							"es-MX": "Kunai Supremo nivel 2\r\n(Variante 3 Amarilla)",
+							"fr-FR": "Kunai (Primordial) niveau 2\r\n(variante 3 Jaune)",
+							"id-ID": "Prime Kunai Level 2\r\n(Varian 3 Kuning)",
+							"it-IT": "Kunai Prime livello 2\r\n(variante 3 Gialla)",
+							"ja-JP": "プライム クナイ Lv.2\r\n(ヴァリアント 3 イエロー)",
+							"ko-KR": "프라임 쿠나이 2레벨\r\n(변형 3 노란색)",
+							"pl-PL": "Kunai Prime (poziom 2)\r\n(wersja 3 – żółta)",
+							"pt-BR": "Kunai Sublime Nível 2\r\n(Variante 3 Amarela)",
+							"ru-RU": "Кунаи \"Прайм\" уровень 2\r\n(расцветка 3 \"Желтый\")",
+							"th-TH": "Prime Kunai เลเวล 2\r\n(ตัวเลือกที่ 3 สีเหลือง)",
+							"tr-TR": "2. Seviye Asil Kunai\r\n(Stil 3 - Sarı)",
+							"vi-VN": "Kunai Prime Cấp 2\r\n(Dạng 3 Ánh Vàng)",
+							"zh-CN": "紫金苦无 等级2\r\n（炫彩3 黄色）",
+							"zh-TW": "紫金狂潮 苦無 等級2\r\n(幻彩3 黃色)"
+						}
+					}
+				}
+			],
+			"levels": [
+				{
+					"id": "D08D8DFE-456F-E3C0-932D-58BDB8A51C87",
+					"label": "D08D8DFE-456F-E3C0-932D-58BDB8A51C87",
+					"name":
+					{
+						"defaultText": "Prime Kunai",
+						"localizedByCulture":
+						{
+							"ar-AE": "كوناي برايم",
+							"de-DE": "Kunai – Prime",
+							"en-US": "Prime Kunai",
+							"es-ES": "Kunai Prime",
+							"es-MX": "Kunai Supremo",
+							"fr-FR": "Kunai (Primordial)",
+							"id-ID": "Prime Kunai",
+							"it-IT": "Kunai Prime",
+							"ja-JP": "プライム クナイ",
+							"ko-KR": "프라임 쿠나이",
+							"pl-PL": "Kunai Prime",
+							"pt-BR": "Kunai Sublime",
+							"ru-RU": "Кунаи \"Прайм\"",
+							"th-TH": "Prime Kunai",
+							"tr-TR": "Asil Kunai",
+							"vi-VN": "Kunai Prime",
+							"zh-CN": "紫金苦无",
+							"zh-TW": "紫金狂潮 苦無"
+						}
+					}
+				},
+				{
+					"id": "622BBEF5-4F31-9E6D-0912-418001427290",
+					"label": "622BBEF5-4F31-9E6D-0912-418001427290",
+					"name":
+					{
+						"defaultText": "Prime Kunai Level 2",
+						"localizedByCulture":
+						{
+							"ar-AE": "كوناي برايم المستوى 2",
+							"de-DE": "Kunai – Prime Level 2",
+							"en-US": "Prime Kunai Level 2",
+							"es-ES": "Kunai Prime de nivel 2",
+							"es-MX": "Kunai Supremo nivel 2",
+							"fr-FR": "Kunai (Primordial) niveau 2",
+							"id-ID": "Prime Kunai Level 2",
+							"it-IT": "Kunai Prime livello 2",
+							"ja-JP": "プライム クナイ Lv.2",
+							"ko-KR": "프라임 쿠나이 2레벨",
+							"pl-PL": "Kunai Prime (poziom 2)",
+							"pt-BR": "Kunai Sublime Nível 2",
+							"ru-RU": "Кунаи \"Прайм\" уровень 2",
+							"th-TH": "Prime Kunai เลเวล 2",
+							"tr-TR": "2. Seviye Asil Kunai",
+							"vi-VN": "Kunai Prime Cấp 2",
+							"zh-CN": "紫金苦无 等级2",
+							"zh-TW": "紫金狂潮 苦無 等級2"
+						}
+					}
+				}
+			],
+			"id": "DEC5F6A0-434D-44F9-4B32-02A78ED623F3",
+			"label": "DEC5F6A0-434D-44F9-4B32-02A78ED623F3",
+			"name":
+			{
+				"defaultText": "Prime Kunai",
+				"localizedByCulture":
+				{
+					"ar-AE": "كوناي برايم",
+					"de-DE": "Kunai – Prime",
+					"en-US": "Prime Kunai",
+					"es-ES": "Kunai Prime",
+					"es-MX": "Kunai Supremo",
+					"fr-FR": "Kunai (Primordial)",
+					"id-ID": "Prime Kunai",
+					"it-IT": "Kunai Prime",
+					"ja-JP": "プライム クナイ",
+					"ko-KR": "프라임 쿠나이",
+					"pl-PL": "Kunai Prime",
+					"pt-BR": "Kunai Sublime",
+					"ru-RU": "Кунаи \"Прайм\"",
+					"th-TH": "Prime Kunai",
+					"tr-TR": "Asil Kunai",
+					"vi-VN": "Kunai Prime",
+					"zh-CN": "紫金苦无",
+					"zh-TW": "紫金狂潮 苦無"
 				}
 			}
 		},
@@ -229091,8 +230368,8 @@
 					"it-IT": "Carta Solco nel terreno",
 					"ja-JP": "ドラッグパス カード",
 					"ko-KR": "발자취 카드",
-					"pl-PL": "Karta „ścieżka ciągania”",
-					"pt-BR": "Card Memórias de Outrora",
+					"pl-PL": "Karta „Ścieżka blizn”",
+					"pt-BR": "Card Vestígio",
 					"ru-RU": "Карточка \"След прошлого\"",
 					"th-TH": "การ์ด drag path",
 					"tr-TR": "Geride Kalan İz Kartı",
@@ -233272,7 +234549,7 @@
 					"ru-RU": "Карточка \"Прайм\"",
 					"th-TH": "การ์ด Prime",
 					"tr-TR": "Asil Kartı",
-					"vi-VN": "Thẻ Hoàng Gia",
+					"vi-VN": "Thẻ Prime",
 					"zh-CN": "紫阙金琅 卡面",
 					"zh-TW": "紫金狂潮 玩家卡面"
 				}
@@ -233999,7 +235276,7 @@
 					"tr-TR": "VLT/R ŞEMA KARTI",
 					"vi-VN": "Thẻ VLT/R Schema",
 					"zh-CN": "VLT/R设计图 卡面",
-					"zh-TW": "兀鷹設計稿 玩家卡面"
+					"zh-TW": "魚鷹設計稿 玩家卡面"
 				}
 			}
 		},
@@ -242936,6 +244213,35 @@
 			}
 		},
 		{
+			"id": "7D2BC7EA-415A-FF08-6C12-27A73B7BAD3E",
+			"label": "7D2BC7EA-415A-FF08-6C12-27A73B7BAD3E",
+			"name":
+			{
+				"defaultText": "Prime, V26 Card",
+				"localizedByCulture":
+				{
+					"ar-AE": "بطاقة برايم، V26",
+					"de-DE": "Banner „Prime, V26“",
+					"en-US": "Prime, V26 Card",
+					"es-ES": "Tarjeta Prime V26",
+					"es-MX": "Tarjeta V26: Suprema",
+					"fr-FR": "Carte Primordial, V26",
+					"id-ID": "Card Prime, V26",
+					"it-IT": "Carta Prime V26",
+					"ja-JP": "プライム V26 カード",
+					"ko-KR": "프라임, V26 카드",
+					"pl-PL": "Karta „Prime, V26”",
+					"pt-BR": "Card Sublime V26",
+					"ru-RU": "Карточка \"Прайм, V26\"",
+					"th-TH": "การ์ด Prime, V26",
+					"tr-TR": "Asil, V26 Kartı",
+					"vi-VN": "Prime, Thẻ V26",
+					"zh-CN": "紫阙金琅//3.0 卡面",
+					"zh-TW": "紫金狂潮 V26 玩家卡面"
+				}
+			}
+		},
+		{
 			"id": "08D9A828-4F09-8D68-2BC1-04BABDECC8CF",
 			"label": "08D9A828-4F09-8D68-2BC1-04BABDECC8CF",
 			"name":
@@ -244937,6 +246243,35 @@
 			}
 		},
 		{
+			"id": "83995E92-43FB-D284-CDF5-14A2CCF74BE0",
+			"label": "83995E92-43FB-D284-CDF5-14A2CCF74BE0",
+			"name":
+			{
+				"defaultText": "PREMIER V26A6 Card",
+				"localizedByCulture":
+				{
+					"ar-AE": "بطاقة بريمير V26م6",
+					"de-DE": "Banner „PREMIER V26A6“",
+					"en-US": "PREMIER V26A6 Card",
+					"es-ES": "Tarjeta de PREMIER V26A6",
+					"es-MX": "Tarjeta V26A6: PREMIER",
+					"fr-FR": "Carte PREMIER V26A6",
+					"id-ID": "Card PREMIER V26A6",
+					"it-IT": "Carta PREMIER V26A6",
+					"ja-JP": "PREMIER V26A6 カード",
+					"ko-KR": "프리미어 V26A6 카드",
+					"pl-PL": "Karta „V26A6 PREMIER”",
+					"pt-BR": "Card PREMIER V26A6",
+					"ru-RU": "Карточка \"V26A6 PREMIER\"",
+					"th-TH": "การ์ด PREMIER V26A6",
+					"tr-TR": "PREMIER V26K6 Kartı",
+					"vi-VN": "Thẻ PREMIER V26P6",
+					"zh-CN": "超级赛//V26第六幕 卡面",
+					"zh-TW": "Premier V26第六章 玩家卡面"
+				}
+			}
+		},
+		{
 			"id": "BB5CEDCD-4ED9-EE2E-F129-48BF60A8E540",
 			"label": "BB5CEDCD-4ED9-EE2E-F129-48BF60A8E540",
 			"name":
@@ -245310,6 +246645,35 @@
 					"vi-VN": "Thẻ War Dawgs",
 					"zh-CN": "战火老兵 卡面",
 					"zh-TW": "火線戰將 玩家卡面"
+				}
+			}
+		},
+		{
+			"id": "59F626F7-46C4-F728-FB6F-7DA576C7B968",
+			"label": "59F626F7-46C4-F728-FB6F-7DA576C7B968",
+			"name":
+			{
+				"defaultText": "Night Ride Card",
+				"localizedByCulture":
+				{
+					"ar-AE": "بطاقة الرحلة الليلية",
+					"de-DE": "Banner „Nachtfahrt“",
+					"en-US": "Night Ride Card",
+					"es-ES": "Tarjeta Viaje nocturno",
+					"es-MX": "Tarjeta Paseo Nocturno",
+					"fr-FR": "Carte Voyage de nuit",
+					"id-ID": "Card Night Ride",
+					"it-IT": "Carta Giro di notte",
+					"ja-JP": "ナイトライド カード",
+					"ko-KR": "야간 질주 카드",
+					"pl-PL": "Karta „Nocna przejażdżka”",
+					"pt-BR": "Card Passeio Noturno",
+					"ru-RU": "Карточка \"Ночная поездка\"",
+					"th-TH": "การ์ด Night Ride",
+					"tr-TR": "Gece Yolculuğu Kartı",
+					"vi-VN": "Thẻ Chuyến Xe Đêm",
+					"zh-CN": "驶入长夜 卡面",
+					"zh-TW": "搭夜車 玩家卡面"
 				}
 			}
 		},
@@ -248381,7 +249745,7 @@
 					"ru-RU": "Карточка \"Прайм//2.0\"",
 					"th-TH": "การ์ด Prime//2.0",
 					"tr-TR": "Asil//2.0 Kartı",
-					"vi-VN": "Thẻ Hoàng Gia//2.0",
+					"vi-VN": "Thẻ Prime//2.0",
 					"zh-CN": "紫阙金琅//2.0 卡面",
 					"zh-TW": "紫金狂潮//2.0 玩家卡面"
 				}
@@ -250962,7 +252326,7 @@
 					"ru-RU": "Карточка \"5 Years: Vandal \"Прайм\" с аимботом\"",
 					"th-TH": "การ์ด 5 Years: Prime Vandal Aimbot",
 					"tr-TR": "5 Years: Oto-Nişancı Asil Vandal Kartı",
-					"vi-VN": "Thẻ 5 Years: Aimbot Vandal Hoàng Gia",
+					"vi-VN": "Thẻ 5 Years: Aimbot Vandal Prime",
 					"zh-CN": "5周年：紫阙金琅 狂徒 超级瞄准 卡面",
 					"zh-TW": "5 Years：紫金狂潮 暴徒自動瞄準機器人 玩家卡面"
 				}
@@ -278604,6 +279968,330 @@
 		{
 			"titleText":
 			{
+				"defaultText": "PREMIER V26A6 CHAMPION // ADV",
+				"localizedByCulture":
+				{
+					"ar-AE": "بطل بريمير V26م6 // متقدم",
+					"de-DE": "PREMIER V26A6 CHAMPION // PRF",
+					"en-US": "PREMIER V26A6 CHAMPION // ADV",
+					"es-ES": "CAMP. PREMIER V26A6 // AVNZ",
+					"es-MX": "V26A6: AVAN. // CAMPEONES PREMIER",
+					"fr-FR": "CHAMPION DE PREMIER V26A6 // AVN",
+					"id-ID": "PREMIER V26A6 CHAMPION // ADV",
+					"it-IT": "CAMPIONE PREMIER V26A6 // AVZ",
+					"ja-JP": "PREMIER V26A6 チャンピオン // ADV",
+					"ko-KR": "프리미어 V26A6 챔피언 // 중상급",
+					"pl-PL": "BOHATER V26A6 PREMIER // ZWN",
+					"pt-BR": "CAMPEÃO PREMIER V26A6 // AV",
+					"ru-RU": "ЧЕМПИОН V26A6 PREMIER // АС",
+					"th-TH": "PREMIER V26A6 CHAMPION // ADV",
+					"tr-TR": "PREMIER V26K6 ŞAMP. // İLR",
+					"vi-VN": "VĐ PREMIER V26P6 // CC",
+					"zh-CN": "超级赛//V26第六幕冠军//高级",
+					"zh-TW": "Premier V26第六章冠軍 // 高階"
+				}
+			},
+			"id": "21DC67DB-47B5-8CA9-8AE3-208435BBBB96",
+			"label": "21DC67DB-47B5-8CA9-8AE3-208435BBBB96",
+			"name":
+			{
+				"defaultText": "PREMIER V26A6 CHAMPION // ADV Title",
+				"localizedByCulture":
+				{
+					"ar-AE": "لقب بطل بريمير V26م6 // متقدم",
+					"de-DE": "Titel „PREMIER V26A6 CHAMPION // PRF“",
+					"en-US": "PREMIER V26A6 CHAMPION // ADV Title",
+					"es-ES": "Título CAMP. PREMIER V26A6 // AVNZ",
+					"es-MX": "Título V26A6: AVAN. // CAMPEONES PREMIER",
+					"fr-FR": "Titre CHAMPION DE PREMIER V26A6 // AVN",
+					"id-ID": "Gelar PREMIER V26A6 CHAMPION // ADV",
+					"it-IT": "Titolo CAMPIONE PREMIER V26A6 // AVZ",
+					"ja-JP": "PREMIER V26A6 チャンピオン // ADV タイトル",
+					"ko-KR": "프리미어 V26A6 챔피언 // 중상급 칭호",
+					"pl-PL": "Tytuł „BOHATER V26A6 PREMIER // ZWN”",
+					"pt-BR": "Título CAMPEÃO PREMIER V26A6 // AV",
+					"ru-RU": "Звание \"ЧЕМПИОН V26A6 PREMIER // АС\"",
+					"th-TH": "ฉายา PREMIER V26A6 CHAMPION // ADV",
+					"tr-TR": "PREMIER V26K6 ŞAMP. // İLR Unvanı",
+					"vi-VN": "Danh Hiệu VĐ PREMIER V26P6 // CC",
+					"zh-CN": "超级赛//V26第六幕冠军//高级 称号",
+					"zh-TW": "Premier V26第六章冠軍 // 高階 稱號"
+				}
+			}
+		},
+		{
+			"titleText":
+			{
+				"defaultText": "PREMIER V26A6 CHAMPION // CTD",
+				"localizedByCulture":
+				{
+					"ar-AE": "بطل بريمير V26م6 // منافس",
+					"de-DE": "PREMIER V26A6 CHAMPION // KNDT",
+					"en-US": "PREMIER V26A6 CHAMPION // CTD",
+					"es-ES": "CAMP. PREMIER V26A6 // CNTD",
+					"es-MX": "V26A6: CONT. // CAMPEONES PREMIER",
+					"fr-FR": "CHAMPION DE PREMIER V26A6 // CCR",
+					"id-ID": "PREMIER V26A6 CHAMPION // CTD",
+					"it-IT": "CAMPIONE PREMIER V26A6 // SFD",
+					"ja-JP": "PREMIER V26A6 チャンピオン // CTD",
+					"ko-KR": "프리미어 V26A6 챔피언 // 최상급",
+					"pl-PL": "BOHATER V26A6 PREMIER // ZDK",
+					"pt-BR": "CAMPEÃO PREMIER V26A6 // DES",
+					"ru-RU": "ЧЕМПИОН V26A6 PREMIER // БОЕЦ",
+					"th-TH": "PREMIER V26A6 CHAMPION // CTD",
+					"tr-TR": "PREMIER V26K6 ŞAMP. // TTKÇİ",
+					"vi-VN": "VĐ PREMIER V26P6 // UVNK",
+					"zh-CN": "超级赛//V26第六幕冠军//竞争者",
+					"zh-TW": "Premier V26第六章冠軍 // 競爭者"
+				}
+			},
+			"id": "31649AC9-49EA-60AC-EC2B-C089D8651BC4",
+			"label": "31649AC9-49EA-60AC-EC2B-C089D8651BC4",
+			"name":
+			{
+				"defaultText": "PREMIER V26A6 CHAMPION // CTD Title",
+				"localizedByCulture":
+				{
+					"ar-AE": "لقب بطل بريمير V26م6 // منافس",
+					"de-DE": "Titel „PREMIER V26A6 CHAMPION // KNDT“",
+					"en-US": "PREMIER V26A6 CHAMPION // CTD Title",
+					"es-ES": "Título CAMP. PREMIER V26A6 // CNTD",
+					"es-MX": "Título V26A6: CONT. // CAMPEONES PREMIER",
+					"fr-FR": "Titre CHAMPION DE PREMIER V26A6 // CCR",
+					"id-ID": "Gelar PREMIER V26A6 CHAMPION // CTD",
+					"it-IT": "Titolo CAMPIONE PREMIER V26A6 // SFD",
+					"ja-JP": "PREMIER V26A6 チャンピオン // CTD タイトル",
+					"ko-KR": "프리미어 V26A6 챔피언 // 최상급 칭호",
+					"pl-PL": "Tytuł „BOHATER V26A6 PREMIER // ZDK”",
+					"pt-BR": "Título CAMPEÃO PREMIER V26A6 // DES",
+					"ru-RU": "Звание \"ЧЕМПИОН V26A6 PREMIER // БОЕЦ\"",
+					"th-TH": "ฉายา PREMIER V26A6 CHAMPION // CTD",
+					"tr-TR": "PREMIER V26K6 ŞAMP. // TTKÇİ Unvanı",
+					"vi-VN": "Danh Hiệu VĐ PREMIER V26P6 // UVNK",
+					"zh-CN": "超级赛//V26第六幕冠军//竞争者 称号",
+					"zh-TW": "Premier V26第六章冠軍 // 競爭者 稱號"
+				}
+			}
+		},
+		{
+			"titleText":
+			{
+				"defaultText": "PREMIER V26A6 CHAMPION // ELT",
+				"localizedByCulture":
+				{
+					"ar-AE": "بطل بريمير V26م6 // نخبة",
+					"de-DE": "PREMIER V26A6 CHAMPION // ELT",
+					"en-US": "PREMIER V26A6 CHAMPION // ELT",
+					"es-ES": "CAMP. PREMIER V26A6 // ÉLT",
+					"es-MX": "V26A6: ÉLITE // CAMPEONES PREMIER",
+					"fr-FR": "CHAMPION DE PREMIER V26A6 // ÉLT",
+					"id-ID": "PREMIER V26A6 CHAMPION // ELT",
+					"it-IT": "CAMPIONE PREMIER V26A6 // ÉLT",
+					"ja-JP": "PREMIER V26A6 チャンピオン // ELT",
+					"ko-KR": "프리미어 V26A6 챔피언 // 상급",
+					"pl-PL": "BOHATER V26A6 PREMIER // ELT",
+					"pt-BR": "CAMPEÃO PREMIER V26A6 // ELT",
+					"ru-RU": "ЧЕМПИОН V26A6 PREMIER // ЭЛИТА",
+					"th-TH": "PREMIER V26A6 CHAMPION // ELT",
+					"tr-TR": "PREMIER V26K6 ŞAMP. // SÇKN",
+					"vi-VN": "VĐ PREMIER V26P6 // TN",
+					"zh-CN": "超级赛//V26第六幕冠军//精英",
+					"zh-TW": "Premier V26第六章冠軍 // 菁英"
+				}
+			},
+			"id": "484115F7-4C72-7F51-D065-5FBBD1EF49A8",
+			"label": "484115F7-4C72-7F51-D065-5FBBD1EF49A8",
+			"name":
+			{
+				"defaultText": "PREMIER V26A6 CHAMPION // ELT Title",
+				"localizedByCulture":
+				{
+					"ar-AE": "لقب بطل بريمير V26م6 // نخبة",
+					"de-DE": "Titel „PREMIER V26A6 CHAMPION // ELT“",
+					"en-US": "PREMIER V26A6 CHAMPION // ELT Title",
+					"es-ES": "Título CAMP. PREMIER V26A6 // ÉLT",
+					"es-MX": "Título V26A6: ÉLITE // CAMPEONES PREMIER",
+					"fr-FR": "Titre CHAMPION DE PREMIER V26A6 // ÉLT",
+					"id-ID": "Gelar PREMIER V26A6 CHAMPION // ELT",
+					"it-IT": "Titolo CAMPIONE PREMIER V26A6 // ÉLT",
+					"ja-JP": "PREMIER V26A6 チャンピオン // ELT タイトル",
+					"ko-KR": "프리미어 V26A6 챔피언 // 상급 칭호",
+					"pl-PL": "Tytuł „BOHATER V26A6 PREMIER // ELT”",
+					"pt-BR": "Título CAMPEÃO PREMIER V26A6 // ELT",
+					"ru-RU": "Звание \"ЧЕМПИОН V26A6 PREMIER // ЭЛИТА\"",
+					"th-TH": "ฉายา PREMIER V26A6 CHAMPION // ELT",
+					"tr-TR": "PREMIER V26K6 ŞAMP. // SÇKN Unvanı",
+					"vi-VN": "Danh Hiệu VĐ PREMIER V26P6 // TN",
+					"zh-CN": "超级赛//V26第六幕冠军//精英 称号",
+					"zh-TW": "Premier V26第六章冠軍 // 菁英 稱號"
+				}
+			}
+		},
+		{
+			"titleText":
+			{
+				"defaultText": "PREMIER V26A6 GRAND CHAMP",
+				"localizedByCulture":
+				{
+					"ar-AE": "البطل الأعظم بريمير V26م6",
+					"de-DE": "PREMIER V26A6 GROSSMEISTER",
+					"en-US": "PREMIER V26A6 GRAND CHAMP",
+					"es-ES": "GRAN CAMP. PREMIER V26A6",
+					"es-MX": "V26A6: MEGACAMPEONES PREMIER",
+					"fr-FR": "GRAND CHAMPION DE PREMIER V26A6",
+					"id-ID": "PREMIER V26A6 GRAND CHAMP",
+					"it-IT": "CAMPIONE ASSOLUTO PREMIER V26A6",
+					"ja-JP": "PREMIER V26A6 グランドチャンピオン",
+					"ko-KR": "프리미어 V26A6 그랜드 챔피언",
+					"pl-PL": "NAJWIĘKSZY BOHATER V26A6 PREMIER",
+					"pt-BR": "GRANDE CAMPEÃO PREMIER V26A6",
+					"ru-RU": "ГРАНД-ЧЕМПИОН V26A6 PREMIER",
+					"th-TH": "PREMIER V26A6 GRAND CHAMP",
+					"tr-TR": "PREMIER V26K6 BÜYÜK ŞAMP.",
+					"vi-VN": "NHÀ VĐ PREMIER V26P6",
+					"zh-CN": "超级赛//V26第六幕总冠军",
+					"zh-TW": "Premier V26第六章總冠軍"
+				}
+			},
+			"id": "9B4DF332-43B5-B946-E486-38B894EFA93D",
+			"label": "9B4DF332-43B5-B946-E486-38B894EFA93D",
+			"name":
+			{
+				"defaultText": "PREMIER V26A6 GRAND CHAMP Title",
+				"localizedByCulture":
+				{
+					"ar-AE": "لقب البطل الأعظم بريمير V26م6",
+					"de-DE": "Titel „PREMIER V26A6 GROSSMEISTER“",
+					"en-US": "PREMIER V26A6 GRAND CHAMP Title",
+					"es-ES": "Título GRAN CAMP. PREMIER V26A6",
+					"es-MX": "Título V26A6: MEGACAMPEONES PREMIER",
+					"fr-FR": "Titre GRAND CHAMPION DE PREMIER V26A6",
+					"id-ID": "Gelar PREMIER V26A6 GRAND CHAMP",
+					"it-IT": "Titolo CAMPIONE ASSOLUTO PREMIER V26A6",
+					"ja-JP": "PREMIER V26A6 グランドチャンピオン タイトル",
+					"ko-KR": "프리미어 V26A6 그랜드 챔피언 칭호",
+					"pl-PL": "Tytuł „NAJWIĘKSZY BOHATER V26A6 PREMIER”",
+					"pt-BR": "Título GRANDE CAMPEÃO PREMIER V26A6",
+					"ru-RU": "Звание \"ГРАНД-ЧЕМПИОН V26A6 PREMIER\"",
+					"th-TH": "ฉายา PREMIER V26A6 GRAND CHAMP",
+					"tr-TR": "PREMIER V26K6 BÜYÜK ŞAMP. Unvanı",
+					"vi-VN": "Danh Hiệu NHÀ VĐ PREMIER V26P6",
+					"zh-CN": "超级赛//V26第六幕总冠军 称号",
+					"zh-TW": "Premier V26第六章總冠軍 稱號"
+				}
+			}
+		},
+		{
+			"titleText":
+			{
+				"defaultText": "PREMIER V26A6 CHAMPION // INT",
+				"localizedByCulture":
+				{
+					"ar-AE": "بطل بريمير V26م6 // متوسط",
+					"de-DE": "PREMIER V26A6 CHAMPION // FRTG",
+					"en-US": "PREMIER V26A6 CHAMPION // INT",
+					"es-ES": "CAMP. PREMIER V26A6 // INTM",
+					"es-MX": "V26A6: INT. // CAMPEONES PREMIER",
+					"fr-FR": "CHAMPION DE PREMIER V26A6 // INT",
+					"id-ID": "PREMIER V26A6 CHAMPION // INT",
+					"it-IT": "CAMPIONE PREMIER V26A6 // INT",
+					"ja-JP": "PREMIER V26A6 チャンピオン // INT",
+					"ko-KR": "프리미어 V26A6 챔피언 // 중급",
+					"pl-PL": "BOHATER V26A6 PREMIER // ŚRD",
+					"pt-BR": "CAMPEÃO PREMIER V26A6 // INT",
+					"ru-RU": "ЧЕМПИОН V26A6 PREMIER // СРЕД",
+					"th-TH": "PREMIER V26A6 CHAMPION // INT",
+					"tr-TR": "PREMIER V26K6 ŞAMP. // ORT",
+					"vi-VN": "VĐ PREMIER V26P6 // TC",
+					"zh-CN": "超级赛//V26第六幕冠军//中级",
+					"zh-TW": "Premier V26第六章冠軍 // 中階"
+				}
+			},
+			"id": "D7E1561D-449C-BD3D-DD6B-D887F8656DA4",
+			"label": "D7E1561D-449C-BD3D-DD6B-D887F8656DA4",
+			"name":
+			{
+				"defaultText": "PREMIER V26A6 CHAMPION // INT Title",
+				"localizedByCulture":
+				{
+					"ar-AE": "لقب بطل بريمير V26م6 // متوسط",
+					"de-DE": "Titel „PREMIER V26A6 CHAMPION // FRTG“",
+					"en-US": "PREMIER V26A6 CHAMPION // INT Title",
+					"es-ES": "Título CAMP. PREMIER V26A6 // INTM",
+					"es-MX": "Título V26A6: INT. // CAMPEONES PREMIER",
+					"fr-FR": "Titre CHAMPION DE PREMIER V26A6 // INT",
+					"id-ID": "Gelar PREMIER V26A6 CHAMPION // INT",
+					"it-IT": "Titolo CAMPIONE PREMIER V26A6 // INT",
+					"ja-JP": "PREMIER V26A6 チャンピオン // INT タイトル",
+					"ko-KR": "프리미어 V26A6 챔피언 // 중급 칭호",
+					"pl-PL": "Tytuł „BOHATER V26A6 PREMIER // ŚRD”",
+					"pt-BR": "Título CAMPEÃO PREMIER V26A6 // INT",
+					"ru-RU": "Звание \"ЧЕМПИОН V26A6 PREMIER // СРЕД\"",
+					"th-TH": "ฉายา PREMIER V26A6 CHAMPION // INT",
+					"tr-TR": "PREMIER V26K6 ŞAMP. // ORT Unvanı",
+					"vi-VN": "Danh Hiệu VĐ PREMIER V26P6 // TC",
+					"zh-CN": "超级赛//V26第六幕冠军//中级 称号",
+					"zh-TW": "Premier V26第六章冠軍 // 中階 稱號"
+				}
+			}
+		},
+		{
+			"titleText":
+			{
+				"defaultText": "PREMIER V26A6 CHAMPION // OPN",
+				"localizedByCulture":
+				{
+					"ar-AE": "بطل بريمير V26م6 // مفتوح",
+					"de-DE": "PREMIER V26A6 CHAMPION // OFFN",
+					"en-US": "PREMIER V26A6 CHAMPION // OPN",
+					"es-ES": "CAMP. PREMIER V26A6 // ABRT",
+					"es-MX": "V26A6: ABIERTO // CAMPEONES PREMIER",
+					"fr-FR": "CHAMPION DE PREMIER V26A6 // OUV",
+					"id-ID": "PREMIER V26A6 CHAMPION // OPN",
+					"it-IT": "CAMPIONE PREMIER V26A6 // APR",
+					"ja-JP": "PREMIER V26A6 チャンピオン // OPN",
+					"ko-KR": "프리미어 V26A6 챔피언 // 초급",
+					"pl-PL": "BOHATER V26A6 PREMIER // OTW",
+					"pt-BR": "CAMPEÃO PREMIER V26A6 // ABR",
+					"ru-RU": "ЧЕМПИОН V26A6 PREMIER // ОТКР",
+					"th-TH": "PREMIER V26A6 CHAMPION // OPN",
+					"tr-TR": "PREMIER V26K6 ŞAMP. // AÇK",
+					"vi-VN": "VĐ PREMIER V26P6 // TD",
+					"zh-CN": "超级赛//V26第六幕冠军//初级",
+					"zh-TW": "Premier V26第六章冠軍 // 初階"
+				}
+			},
+			"id": "13A879E5-4FCA-C661-4496-839225E251C3",
+			"label": "13A879E5-4FCA-C661-4496-839225E251C3",
+			"name":
+			{
+				"defaultText": "PREMIER V26A6 CHAMPION // OPN Title",
+				"localizedByCulture":
+				{
+					"ar-AE": "لقب بطل بريمير V26م6 // مفتوح",
+					"de-DE": "Titel „PREMIER V26A6 CHAMPION // OFFN“",
+					"en-US": "PREMIER V26A6 CHAMPION // OPN Title",
+					"es-ES": "Título CAMP. PREMIER V26A6 // ABRT",
+					"es-MX": "Título V26A6: ABIERTO // CAMPEONES PREMIER",
+					"fr-FR": "Titre CHAMPION DE PREMIER V26A6 // OUV",
+					"id-ID": "Gelar PREMIER V26A6 CHAMPION // OPN",
+					"it-IT": "Titolo CAMPIONE PREMIER V26A6 // APR",
+					"ja-JP": "PREMIER V26A6 チャンピオン // OPN タイトル",
+					"ko-KR": "프리미어 V26A6 챔피언 // 초급 칭호",
+					"pl-PL": "Tytuł „BOHATER V26A6 PREMIER // OTW”",
+					"pt-BR": "Título CAMPEÃO PREMIER V26A6 // ABR",
+					"ru-RU": "Звание \"ЧЕМПИОН V26A6 PREMIER // ОТКР\"",
+					"th-TH": "ฉายา PREMIER V26A6 CHAMPION // OPN",
+					"tr-TR": "PREMIER V26K6 ŞAMP. // AÇK Unvanı",
+					"vi-VN": "Danh Hiệu VĐ PREMIER V26P6 // TD",
+					"zh-CN": "超级赛//V26第六幕冠军//初级 称号",
+					"zh-TW": "Premier V26第六章冠軍 // 初階 稱號"
+				}
+			}
+		},
+		{
+			"titleText":
+			{
 				"defaultText": "Proud",
 				"localizedByCulture":
 				{
@@ -295813,7 +297501,7 @@
 					"tr-TR": "VLT/R Uğuru",
 					"vi-VN": "Phụ Kiện VLT/R",
 					"zh-CN": "VLT/R 挂饰",
-					"zh-TW": "兀鷹 吊飾"
+					"zh-TW": "魚鷹 吊飾"
 				}
 			}
 		},
@@ -302051,7 +303739,7 @@
 					"ru-RU": "Брелок \"Прайм\"",
 					"th-TH": "บัดดี้ Prime",
 					"tr-TR": "Asil Uğuru",
-					"vi-VN": "Phụ Kiện Hoàng Gia",
+					"vi-VN": "Phụ Kiện Prime",
 					"zh-CN": "紫阙金琅 挂饰",
 					"zh-TW": "紫金狂潮 吊飾"
 				}
@@ -302111,9 +303799,69 @@
 					"ru-RU": "Брелок \"Прайм//2.0\"",
 					"th-TH": "บัดดี้ Prime//2.0 ",
 					"tr-TR": "Asil//2.0 Uğuru",
-					"vi-VN": "Phụ Kiện Hoàng Gia//2.0",
+					"vi-VN": "Phụ Kiện Prime//2.0",
 					"zh-CN": "紫阙金琅//2.0 挂饰",
 					"zh-TW": "紫金狂潮//2.0 吊飾"
+				}
+			}
+		},
+		{
+			"levels": [
+				{
+					"id": "D006F170-4A43-799D-323C-02A130D9B01A",
+					"label": "D006F170-4A43-799D-323C-02A130D9B01A",
+					"name":
+					{
+						"defaultText": "Hypebeast3",
+						"localizedByCulture":
+						{
+							"ar-AE": "Hypebeast3",
+							"de-DE": "Hypebeast3",
+							"en-US": "Hypebeast3",
+							"es-ES": "Hypebeast3",
+							"es-MX": "Hypebeast3",
+							"fr-FR": "Hypebeast3",
+							"id-ID": "Hypebeast3",
+							"it-IT": "Hypebeast3",
+							"ja-JP": "Hypebeast3",
+							"ko-KR": "Hypebeast3",
+							"pl-PL": "Hypebeast3",
+							"pt-BR": "Hypebeast3",
+							"ru-RU": "Hypebeast3",
+							"th-TH": "Hypebeast3",
+							"tr-TR": "Hypebeast3",
+							"vi-VN": "Hypebeast3",
+							"zh-CN": "Hypebeast3",
+							"zh-TW": "Hypebeast3"
+						}
+					}
+				}
+			],
+			"id": "C865BEB1-4ED7-4A29-52C2-2FBDCA5657FB",
+			"label": "C865BEB1-4ED7-4A29-52C2-2FBDCA5657FB",
+			"name":
+			{
+				"defaultText": "Prime, V26 Buddy",
+				"localizedByCulture":
+				{
+					"ar-AE": "ملحق برايم، V26",
+					"de-DE": "Talisman „Prime, V26“",
+					"en-US": "Prime, V26 Buddy",
+					"es-ES": "Amuleto Prime V26",
+					"es-MX": "Buddy V26: Supremo",
+					"fr-FR": "Porte-bonheur Primordial, V26",
+					"id-ID": "Buddy Prime, V26",
+					"it-IT": "Accessorio Prime V26",
+					"ja-JP": "プライム V26 バディー",
+					"ko-KR": "프라임, V26 총기 장식",
+					"pl-PL": "Przywieszka „Prime, V26”",
+					"pt-BR": "Chaveiro Sublime V26",
+					"ru-RU": "Брелок \"Прайм, V26\"",
+					"th-TH": "บัดดี้ Prime, V26",
+					"tr-TR": "Asil, V26 Uğuru",
+					"vi-VN": "Prime, Phụ Kiện V26",
+					"zh-CN": "紫阙金琅//3.0 挂饰",
+					"zh-TW": "紫金狂潮 V26 吊飾"
 				}
 			}
 		},
@@ -317360,6 +319108,366 @@
 		{
 			"levels": [
 				{
+					"id": "5C7C14F7-4A0D-31AE-08C6-91B5698236DB",
+					"label": "5C7C14F7-4A0D-31AE-08C6-91B5698236DB",
+					"name":
+					{
+						"defaultText": "PremierV26A6_Advanced",
+						"localizedByCulture":
+						{
+							"ar-AE": "PremierV26A6_Advanced",
+							"de-DE": "PremierV26A6_Advanced",
+							"en-US": "PremierV26A6_Advanced",
+							"es-ES": "PremierV26A6_Advanced",
+							"es-MX": "PremierV26A6_Advanced",
+							"fr-FR": "PremierV26A6_Advanced",
+							"id-ID": "PremierV26A6_Advanced",
+							"it-IT": "PremierV26A6_Advanced",
+							"ja-JP": "PremierV26A6_Advanced",
+							"ko-KR": "PremierV26A6_Advanced",
+							"pl-PL": "PremierV26A6_Advanced",
+							"pt-BR": "PremierV26A6_Advanced",
+							"ru-RU": "PremierV26A6_Advanced",
+							"th-TH": "PremierV26A6_Advanced",
+							"tr-TR": "PremierV26A6_Advanced",
+							"vi-VN": "PremierV26A6_Advanced",
+							"zh-CN": "PremierV26A6_Advanced",
+							"zh-TW": "PremierV26A6_Advanced"
+						}
+					}
+				}
+			],
+			"id": "325DDE96-4175-D7A9-AE82-149D43F9A2CF",
+			"label": "325DDE96-4175-D7A9-AE82-149D43F9A2CF",
+			"name":
+			{
+				"defaultText": "PREMIER V26A6 CHAMPION // ADV Buddy",
+				"localizedByCulture":
+				{
+					"ar-AE": "ملحق بطل بريمير V26م6 // متقدم",
+					"de-DE": "Talisman „PREMIER V26A6 CHAMPION // PRF“",
+					"en-US": "PREMIER V26A6 CHAMPION // ADV Buddy",
+					"es-ES": "Amuleto CAMP. PREMIER V26A6 // AVNZ",
+					"es-MX": "Buddy V26A6: AVAN. // CAMPEONES PREMIER",
+					"fr-FR": "Porte-bonheur CHAMPION DE PREMIER V26A6 // AVN",
+					"id-ID": "Buddy PREMIER V26A6 CHAMPION // ADV",
+					"it-IT": "Accessorio CAMPIONE PREMIER V26A6 // AVZ",
+					"ja-JP": "PREMIER V26A6 チャンピオン // ADV バディー",
+					"ko-KR": "프리미어 V26A6 챔피언 // 중상급 총기 장식",
+					"pl-PL": "Przywieszka „BOHATER V26A6 PREMIER // ZWN”",
+					"pt-BR": "Chaveiro CAMPEÃO PREMIER V26A6 // AV",
+					"ru-RU": "Брелок \"ЧЕМПИОН V26A6 PREMIER // АС\"",
+					"th-TH": "บัดดี้ PREMIER V26A6 CHAMPION // ADV",
+					"tr-TR": "PREMIER V26K6 ŞAMPİYONU // İLR DZY Uğuru",
+					"vi-VN": "Phụ Kiện VĐ PREMIER V26P6 // CC",
+					"zh-CN": "超级赛//V26第六幕冠军//高级 挂饰",
+					"zh-TW": "Premier V26第六章冠軍 // 高階 吊飾"
+				}
+			}
+		},
+		{
+			"levels": [
+				{
+					"id": "1ABFA8F1-45E8-738D-0EE1-9FA028B85DE1",
+					"label": "1ABFA8F1-45E8-738D-0EE1-9FA028B85DE1",
+					"name":
+					{
+						"defaultText": "PremierV26A6_Contender",
+						"localizedByCulture":
+						{
+							"ar-AE": "PremierV26A6_Contender",
+							"de-DE": "PremierV26A6_Contender",
+							"en-US": "PremierV26A6_Contender",
+							"es-ES": "PremierV26A6_Contender",
+							"es-MX": "PremierV26A6_Contender",
+							"fr-FR": "PremierV26A6_Contender",
+							"id-ID": "PremierV26A6_Contender",
+							"it-IT": "PremierV26A6_Contender",
+							"ja-JP": "PremierV26A6_Contender",
+							"ko-KR": "PremierV26A6_Contender",
+							"pl-PL": "PremierV26A6_Contender",
+							"pt-BR": "PremierV26A6_Contender",
+							"ru-RU": "PremierV26A6_Contender",
+							"th-TH": "PremierV26A6_Contender",
+							"tr-TR": "PremierV26A6_Contender",
+							"vi-VN": "PremierV26A6_Contender",
+							"zh-CN": "PremierV26A6_Contender",
+							"zh-TW": "PremierV26A6_Contender"
+						}
+					}
+				}
+			],
+			"id": "B51AC62E-407B-2F2D-B52A-B5BAABCFF50A",
+			"label": "B51AC62E-407B-2F2D-B52A-B5BAABCFF50A",
+			"name":
+			{
+				"defaultText": "PREMIER V26A6 CHAMPION // CTD Buddy",
+				"localizedByCulture":
+				{
+					"ar-AE": "ملحق بطل بريمير V26م6 // منافس",
+					"de-DE": "Talisman „PREMIER V26A6 CHAMPION // KNDT“",
+					"en-US": "PREMIER V26A6 CHAMPION // CTD Buddy",
+					"es-ES": "Amuleto CAMP. PREMIER V26A6 // CNTD",
+					"es-MX": "Buddy V26A6: CONT. // CAMPEONES PREMIER",
+					"fr-FR": "Porte-bonheur CHAMPION DE PREMIER V26A6 // CCR",
+					"id-ID": "Buddy PREMIER V26A6 CHAMPION // CTD",
+					"it-IT": "Accessorio CAMPIONE PREMIER V26A6 // SFD",
+					"ja-JP": "PREMIER V26A6 チャンピオン // CTD バディー",
+					"ko-KR": "프리미어 V26A6 챔피언 // 최상급 총기 장식",
+					"pl-PL": "Przywieszka „BOHATER V26A6 PREMIER // ZDK”",
+					"pt-BR": "Chaveiro CAMPEÃO PREMIER V26A6 // DES",
+					"ru-RU": "Брелок \"ЧЕМПИОН V26A6 PREMIER // БОЕЦ\"",
+					"th-TH": "บัดดี้ PREMIER V26A6 CHAMPION // CTD",
+					"tr-TR": "PREMIER V26K6 ŞAMPİYONU // TTKÇİ Uğuru",
+					"vi-VN": "Phụ Kiện VĐ PREMIER V26P6 // UVNK",
+					"zh-CN": "超级赛//V26第六幕冠军//竞争者 挂饰",
+					"zh-TW": "Premier V26第六章冠軍 // 競爭者 吊飾"
+				}
+			}
+		},
+		{
+			"levels": [
+				{
+					"id": "0932E5FC-4301-1FF3-6BD6-6D857670443B",
+					"label": "0932E5FC-4301-1FF3-6BD6-6D857670443B",
+					"name":
+					{
+						"defaultText": "PremierV26A6_Elite",
+						"localizedByCulture":
+						{
+							"ar-AE": "PremierV26A6_Elite",
+							"de-DE": "PremierV26A6_Elite",
+							"en-US": "PremierV26A6_Elite",
+							"es-ES": "PremierV26A6_Elite",
+							"es-MX": "PremierV26A6_Elite",
+							"fr-FR": "PremierV26A6_Elite",
+							"id-ID": "PremierV26A6_Elite",
+							"it-IT": "PremierV26A6_Elite",
+							"ja-JP": "PremierV26A6_Elite",
+							"ko-KR": "PremierV26A6_Elite",
+							"pl-PL": "PremierV26A6_Elite",
+							"pt-BR": "PremierV26A6_Elite",
+							"ru-RU": "PremierV26A6_Elite",
+							"th-TH": "PremierV26A6_Elite",
+							"tr-TR": "PremierV26A6_Elite",
+							"vi-VN": "PremierV26A6_Elite",
+							"zh-CN": "PremierV26A6_Elite",
+							"zh-TW": "PremierV26A6_Elite"
+						}
+					}
+				}
+			],
+			"id": "1C75C529-460E-AAAE-EB46-9FBC4FA8F536",
+			"label": "1C75C529-460E-AAAE-EB46-9FBC4FA8F536",
+			"name":
+			{
+				"defaultText": "PREMIER V26A6 CHAMPION // ELT Buddy",
+				"localizedByCulture":
+				{
+					"ar-AE": "ملحق بطل بريمير V26م6 // نخبة",
+					"de-DE": "Talisman „PREMIER V26A6 CHAMPION // ELT“",
+					"en-US": "PREMIER V26A6 CHAMPION // ELT Buddy",
+					"es-ES": "Amuleto CAMP. PREMIER V26A6 // ÉLT",
+					"es-MX": "Buddy V26A6: ÉLITE // CAMPEONES PREMIER",
+					"fr-FR": "Porte-bonheur CHAMPION DE PREMIER V26A6 // ÉLT",
+					"id-ID": "Buddy PREMIER V26A6 CHAMPION // ELT",
+					"it-IT": "Accessorio CAMPIONE PREMIER V26A6 // ÉLT",
+					"ja-JP": "PREMIER V26A6 チャンピオン // ELT バディー",
+					"ko-KR": "프리미어 V26A6 챔피언 // 상급 총기 장식",
+					"pl-PL": "Przywieszka „BOHATER V26A6 PREMIER // ELT”",
+					"pt-BR": "Chaveiro CAMPEÃO PREMIER V26A6 // ELT",
+					"ru-RU": "Брелок \"ЧЕМПИОН V26A6 PREMIER // ЭЛИТА\"",
+					"th-TH": "บัดดี้ PREMIER V26A6 CHAMPION // ELT",
+					"tr-TR": "PREMIER V26K6 ŞAMPİYONU // SÇKN DZY Uğuru",
+					"vi-VN": "Phụ Kiện VĐ PREMIER V26P6 // TN",
+					"zh-CN": "超级赛//V26第六幕冠军//精英 挂饰",
+					"zh-TW": "Premier V26第六章冠軍 // 菁英 吊飾"
+				}
+			}
+		},
+		{
+			"levels": [
+				{
+					"id": "9F89A26C-416E-16A3-BA2E-9CAFACF2FBA4",
+					"label": "9F89A26C-416E-16A3-BA2E-9CAFACF2FBA4",
+					"name":
+					{
+						"defaultText": "PremierV26A6_Intermediate",
+						"localizedByCulture":
+						{
+							"ar-AE": "PremierV26A6_Intermediate",
+							"de-DE": "PremierV26A6_Intermediate",
+							"en-US": "PremierV26A6_Intermediate",
+							"es-ES": "PremierV26A6_Intermediate",
+							"es-MX": "PremierV26A6_Intermediate",
+							"fr-FR": "PremierV26A6_Intermediate",
+							"id-ID": "PremierV26A6_Intermediate",
+							"it-IT": "PremierV26A6_Intermediate",
+							"ja-JP": "PremierV26A6_Intermediate",
+							"ko-KR": "PremierV26A6_Intermediate",
+							"pl-PL": "PremierV26A6_Intermediate",
+							"pt-BR": "PremierV26A6_Intermediate",
+							"ru-RU": "PremierV26A6_Intermediate",
+							"th-TH": "PremierV26A6_Intermediate",
+							"tr-TR": "PremierV26A6_Intermediate",
+							"vi-VN": "PremierV26A6_Intermediate",
+							"zh-CN": "PremierV26A6_Intermediate",
+							"zh-TW": "PremierV26A6_Intermediate"
+						}
+					}
+				}
+			],
+			"id": "9AF6B29D-48DF-30A0-FB5B-619E684B1C68",
+			"label": "9AF6B29D-48DF-30A0-FB5B-619E684B1C68",
+			"name":
+			{
+				"defaultText": "PREMIER V26A6 CHAMPION // INT Buddy",
+				"localizedByCulture":
+				{
+					"ar-AE": "ملحق بطل بريمير V26م6 // متوسط",
+					"de-DE": "Talisman „PREMIER V26A6 CHAMPION // FRTG“",
+					"en-US": "PREMIER V26A6 CHAMPION // INT Buddy",
+					"es-ES": "Amuleto CAMP. PREMIER V26A6 // INTM",
+					"es-MX": "Buddy V26A6: INT. // CAMPEONES PREMIER",
+					"fr-FR": "Porte-bonheur CHAMPION DE PREMIER V26A6 // INT",
+					"id-ID": "Buddy PREMIER V26A6 CHAMPION // INT",
+					"it-IT": "Accessorio CAMPIONE PREMIER V26A6 // INT",
+					"ja-JP": "PREMIER V26A6 チャンピオン // INT バディー",
+					"ko-KR": "프리미어 V26A6 챔피언 // 중급 총기 장식",
+					"pl-PL": "Przywieszka „BOHATER V26A6 PREMIER // ŚRD”",
+					"pt-BR": "Chaveiro CAMPEÃO PREMIER V26A6 // INT",
+					"ru-RU": "Брелок \"ЧЕМПИОН V26A6 PREMIER // СРЕД\"",
+					"th-TH": "บัดดี้ PREMIER V26A6 CHAMPION // INT",
+					"tr-TR": "PREMIER V26K6 ŞAMPİYONU // ORT DZY Uğuru",
+					"vi-VN": "Phụ Kiện VĐ PREMIER V26P6 // TC",
+					"zh-CN": "超级赛//V26第六幕冠军//中级 挂饰",
+					"zh-TW": "Premier V26第六章冠軍 // 中階 吊飾"
+				}
+			}
+		},
+		{
+			"levels": [
+				{
+					"id": "B1B6AF97-4A65-5BC4-DFD2-EF94BCDA602E",
+					"label": "B1B6AF97-4A65-5BC4-DFD2-EF94BCDA602E",
+					"name":
+					{
+						"defaultText": "PremierV26A6_Invite",
+						"localizedByCulture":
+						{
+							"ar-AE": "PremierV26A6_Invite",
+							"de-DE": "PremierV26A6_Invite",
+							"en-US": "PremierV26A6_Invite",
+							"es-ES": "PremierV26A6_Invite",
+							"es-MX": "PremierV26A6_Invite",
+							"fr-FR": "PremierV26A6_Invite",
+							"id-ID": "PremierV26A6_Invite",
+							"it-IT": "PremierV26A6_Invite",
+							"ja-JP": "PremierV26A6_Invite",
+							"ko-KR": "PremierV26A6_Invite",
+							"pl-PL": "PremierV26A6_Invite",
+							"pt-BR": "PremierV26A6_Invite",
+							"ru-RU": "PremierV26A6_Invite",
+							"th-TH": "PremierV26A6_Invite",
+							"tr-TR": "PremierV26A6_Invite",
+							"vi-VN": "PremierV26A6_Invite",
+							"zh-CN": "PremierV26A6_Invite",
+							"zh-TW": "PremierV26A6_Invite"
+						}
+					}
+				}
+			],
+			"id": "AEB8702D-4B6E-B94B-9F63-B1B608DDB21D",
+			"label": "AEB8702D-4B6E-B94B-9F63-B1B608DDB21D",
+			"name":
+			{
+				"defaultText": "PREMIER V26A6 GRAND CHAMP Buddy",
+				"localizedByCulture":
+				{
+					"ar-AE": "ملحق البطل الأعظم بريمير V26م6",
+					"de-DE": "Talisman „PREMIER V26A6 GROSSMEISTER“",
+					"en-US": "PREMIER V26A6 GRAND CHAMP Buddy",
+					"es-ES": "Amuleto GRAN CAMP. PREMIER V26A6",
+					"es-MX": "Buddy V26A6: MEGACAMPEONES PREMIER",
+					"fr-FR": "Porte-bonheur GRAND CHAMPION DE PREMIER V26A6",
+					"id-ID": "Buddy PREMIER V26A6 GRAND CHAMP",
+					"it-IT": "Accessorio CAMPIONE ASSOLUTO PREMIER V26A6",
+					"ja-JP": "PREMIER V26A6 グランドチャンピオン バディー",
+					"ko-KR": "프리미어 V26A6 그랜드 챔피언 총기 장식",
+					"pl-PL": "Przywieszka „NAJWIĘKSZY BOHATER V26A6 PREMIER”",
+					"pt-BR": "Chaveiro GRANDE CAMPEÃO PREMIER V26A6",
+					"ru-RU": "Брелок \"ГРАНД-ЧЕМПИОН V26A6 PREMIER\"",
+					"th-TH": "บัดดี้ PREMIER V26A6 GRAND CHAMP",
+					"tr-TR": "PREMIER V26K6 BÜYÜK ŞAMPİYONU Uğuru",
+					"vi-VN": "Phụ Kiện NHÀ VĐ PREMIER V26P6",
+					"zh-CN": "超级赛//V26第六幕总冠军 挂饰",
+					"zh-TW": "Premier V26第六章總冠軍 吊飾"
+				}
+			}
+		},
+		{
+			"levels": [
+				{
+					"id": "ED2E0972-455D-D01C-FCDA-2086C1D7EED4",
+					"label": "ED2E0972-455D-D01C-FCDA-2086C1D7EED4",
+					"name":
+					{
+						"defaultText": "PremierV26A6_Open",
+						"localizedByCulture":
+						{
+							"ar-AE": "PremierV26A6_Open",
+							"de-DE": "PremierV26A6_Open",
+							"en-US": "PremierV26A6_Open",
+							"es-ES": "PremierV26A6_Open",
+							"es-MX": "PremierV26A6_Open",
+							"fr-FR": "PremierV26A6_Open",
+							"id-ID": "PremierV26A6_Open",
+							"it-IT": "PremierV26A6_Open",
+							"ja-JP": "PremierV26A6_Open",
+							"ko-KR": "PremierV26A6_Open",
+							"pl-PL": "PremierV26A6_Open",
+							"pt-BR": "PremierV26A6_Open",
+							"ru-RU": "PremierV26A6_Open",
+							"th-TH": "PremierV26A6_Open",
+							"tr-TR": "PremierV26A6_Open",
+							"vi-VN": "PremierV26A6_Open",
+							"zh-CN": "PremierV26A6_Open",
+							"zh-TW": "PremierV26A6_Open"
+						}
+					}
+				}
+			],
+			"id": "0A467A8E-48F5-1A81-613C-3DB80A1405DC",
+			"label": "0A467A8E-48F5-1A81-613C-3DB80A1405DC",
+			"name":
+			{
+				"defaultText": "PREMIER V26A6 CHAMPION // OPN Buddy",
+				"localizedByCulture":
+				{
+					"ar-AE": "ملحق بطل بريمير V26م6 // مفتوح",
+					"de-DE": "Talisman „PREMIER V26A6 CHAMPION // OFFN“",
+					"en-US": "PREMIER V26A6 CHAMPION // OPN Buddy",
+					"es-ES": "Amuleto CAMP. PREMIER V26A6 // ABRT",
+					"es-MX": "Buddy V26A6: ABIERTO // CAMPEONES PREMIER",
+					"fr-FR": "Porte-bonheur CHAMPION DE PREMIER V26A6 // OUV",
+					"id-ID": "Buddy PREMIER V26A6 CHAMPION // OPN",
+					"it-IT": "Accessorio CAMPIONE PREMIER V26A6 // APR",
+					"ja-JP": "PREMIER V26A6 チャンピオン // OPN バディー",
+					"ko-KR": "프리미어 V26A6 챔피언 // 초급 총기 장식",
+					"pl-PL": "Przywieszka „BOHATER V26A6 PREMIER // OTW”",
+					"pt-BR": "Chaveiro CAMPEÃO PREMIER V26A6 // ABR",
+					"ru-RU": "Брелок \"ЧЕМПИОН V26A6 PREMIER // ОТКР\"",
+					"th-TH": "บัดดี้ PREMIER V26A6 CHAMPION // OPN",
+					"tr-TR": "PREMIER V26K6 ŞAMPİYONU // AÇK Uğuru",
+					"vi-VN": "Phụ Kiện VĐ PREMIER V26P6 // TD",
+					"zh-CN": "超级赛//V26第六幕冠军//初级 挂饰",
+					"zh-TW": "Premier V26第六章冠軍 // 初階 吊飾"
+				}
+			}
+		},
+		{
+			"levels": [
+				{
 					"id": "18A9B76E-43CD-C1DB-62E2-53922112A931",
 					"label": "18A9B76E-43CD-C1DB-62E2-53922112A931",
 					"name":
@@ -324554,6 +326662,546 @@
 					"vi-VN": "Phụ Kiện V26P3: Bạc",
 					"zh-CN": "V26第三幕：白银 挂饰",
 					"zh-TW": "V26第三章：銀牌 吊飾"
+				}
+			}
+		},
+		{
+			"levels": [
+				{
+					"id": "5F3333DF-4BA9-429A-D21A-67A041D90872",
+					"label": "5F3333DF-4BA9-429A-D21A-67A041D90872",
+					"name":
+					{
+						"defaultText": "RankV26A6_Ascendant",
+						"localizedByCulture":
+						{
+							"ar-AE": "RankV26A6_Ascendant",
+							"de-DE": "RankV26A6_Ascendant",
+							"en-US": "RankV26A6_Ascendant",
+							"es-ES": "RankV26A6_Ascendant",
+							"es-MX": "RankV26A6_Ascendant",
+							"fr-FR": "RankV26A6_Ascendant",
+							"id-ID": "RankV26A6_Ascendant",
+							"it-IT": "RankV26A6_Ascendant",
+							"ja-JP": "RankV26A6_Ascendant",
+							"ko-KR": "RankV26A6_Ascendant",
+							"pl-PL": "RankV26A6_Ascendant",
+							"pt-BR": "RankV26A6_Ascendant",
+							"ru-RU": "RankV26A6_Ascendant",
+							"th-TH": "RankV26A6_Ascendant",
+							"tr-TR": "RankV26A6_Ascendant",
+							"vi-VN": "RankV26A6_Ascendant",
+							"zh-CN": "RankV26A6_Ascendant",
+							"zh-TW": "RankV26A6_Ascendant"
+						}
+					}
+				}
+			],
+			"id": "D86719DB-4502-E6DB-6510-47A96E73E1C0",
+			"label": "D86719DB-4502-E6DB-6510-47A96E73E1C0",
+			"name":
+			{
+				"defaultText": "V26A6: Ascendant Buddy",
+				"localizedByCulture":
+				{
+					"ar-AE": "ملحق V26م6: مرتقي",
+					"de-DE": "Talisman „V26A6: Aufgestiegen“",
+					"en-US": "V26A6: Ascendant Buddy",
+					"es-ES": "Amuleto Ascendente V26A6",
+					"es-MX": "Buddy V26A6: Ascendente",
+					"fr-FR": "Porte-bonheur V26A6 : Ascendant",
+					"id-ID": "Buddy V26A6: Ascendant",
+					"it-IT": "Accessorio V26A6: Ascendente",
+					"ja-JP": "V26A6: アセンダント バディー",
+					"ko-KR": "V26A6: 초월자 총기 장식",
+					"pl-PL": "Przywieszka „V26A6: Wschodzący”",
+					"pt-BR": "Chaveiro Ascendente // V26A6",
+					"ru-RU": "Брелок \"V26A6: Расцвет\"",
+					"th-TH": "บัดดี้ V26A6: Ascendant",
+					"tr-TR": "V26K6: Yücelik Uğuru",
+					"vi-VN": "Phụ Kiện V26P6: Thượng Nhân",
+					"zh-CN": "V26第六幕：超凡 挂饰",
+					"zh-TW": "V26第六章：超凡入聖 吊飾"
+				}
+			}
+		},
+		{
+			"levels": [
+				{
+					"id": "61478F02-4777-91F2-8C86-498498551204",
+					"label": "61478F02-4777-91F2-8C86-498498551204",
+					"name":
+					{
+						"defaultText": "RankV26A6_Bronze",
+						"localizedByCulture":
+						{
+							"ar-AE": "RankV26A6_Bronze",
+							"de-DE": "RankV26A6_Bronze",
+							"en-US": "RankV26A6_Bronze",
+							"es-ES": "RankV26A6_Bronze",
+							"es-MX": "RankV26A6_Bronze",
+							"fr-FR": "RankV26A6_Bronze",
+							"id-ID": "RankV26A6_Bronze",
+							"it-IT": "RankV26A6_Bronze",
+							"ja-JP": "RankV26A6_Bronze",
+							"ko-KR": "RankV26A6_Bronze",
+							"pl-PL": "RankV26A6_Bronze",
+							"pt-BR": "RankV26A6_Bronze",
+							"ru-RU": "RankV26A6_Bronze",
+							"th-TH": "RankV26A6_Bronze",
+							"tr-TR": "RankV26A6_Bronze",
+							"vi-VN": "RankV26A6_Bronze",
+							"zh-CN": "RankV26A6_Bronze",
+							"zh-TW": "RankV26A6_Bronze"
+						}
+					}
+				}
+			],
+			"id": "73160A6D-47E1-3241-10E6-B0BA73DE117B",
+			"label": "73160A6D-47E1-3241-10E6-B0BA73DE117B",
+			"name":
+			{
+				"defaultText": "V26A6: Bronze Buddy",
+				"localizedByCulture":
+				{
+					"ar-AE": "ملحق V26م6: برونزي",
+					"de-DE": "Talisman „V26A6: Bronze“",
+					"en-US": "V26A6: Bronze Buddy",
+					"es-ES": "Amuleto Bronce V26A6",
+					"es-MX": "Buddy V26A6: Bronce",
+					"fr-FR": "Porte-bonheur V26A6 : Bronze",
+					"id-ID": "Buddy V26A6: Bronze",
+					"it-IT": "Accessorio V26A6: Bronzo",
+					"ja-JP": "V26A6: ブロンズ バディー",
+					"ko-KR": "V26A6: 브론즈 총기 장식",
+					"pl-PL": "Przywieszka „V26A6: Brąz”",
+					"pt-BR": "Chaveiro Bronze // V26A6",
+					"ru-RU": "Брелок \"V26A6: Бронза\"",
+					"th-TH": "บัดดี้ V26A6: Bronze",
+					"tr-TR": "V26K6: Bronz Uğuru",
+					"vi-VN": "Phụ Kiện V26P6: Đồng",
+					"zh-CN": "V26第六幕：青铜 挂饰",
+					"zh-TW": "V26第六章：銅牌 吊飾"
+				}
+			}
+		},
+		{
+			"levels": [
+				{
+					"id": "30DE15FB-403A-6F01-9682-E5A70CCE7441",
+					"label": "30DE15FB-403A-6F01-9682-E5A70CCE7441",
+					"name":
+					{
+						"defaultText": "RankV26A6_Diamond",
+						"localizedByCulture":
+						{
+							"ar-AE": "RankV26A6_Diamond",
+							"de-DE": "RankV26A6_Diamond",
+							"en-US": "RankV26A6_Diamond",
+							"es-ES": "RankV26A6_Diamond",
+							"es-MX": "RankV26A6_Diamond",
+							"fr-FR": "RankV26A6_Diamond",
+							"id-ID": "RankV26A6_Diamond",
+							"it-IT": "RankV26A6_Diamond",
+							"ja-JP": "RankV26A6_Diamond",
+							"ko-KR": "RankV26A6_Diamond",
+							"pl-PL": "RankV26A6_Diamond",
+							"pt-BR": "RankV26A6_Diamond",
+							"ru-RU": "RankV26A6_Diamond",
+							"th-TH": "RankV26A6_Diamond",
+							"tr-TR": "RankV26A6_Diamond",
+							"vi-VN": "RankV26A6_Diamond",
+							"zh-CN": "RankV26A6_Diamond",
+							"zh-TW": "RankV26A6_Diamond"
+						}
+					}
+				}
+			],
+			"id": "BADE3D7A-4300-6C1C-D661-1CB20BF51CD5",
+			"label": "BADE3D7A-4300-6C1C-D661-1CB20BF51CD5",
+			"name":
+			{
+				"defaultText": "V26A6: Diamond Buddy",
+				"localizedByCulture":
+				{
+					"ar-AE": "ملحق V26م6: ألماسي",
+					"de-DE": "Talisman „V26A6: Diamant“",
+					"en-US": "V26A6: Diamond Buddy",
+					"es-ES": "Amuleto Diamante V26A6",
+					"es-MX": "Buddy V26A6: Diamante",
+					"fr-FR": "Porte-bonheur V26A6 : Diamant",
+					"id-ID": "Buddy V26A6: Diamond",
+					"it-IT": "Accessorio V26A6: Diamante",
+					"ja-JP": "V26A6: ダイヤモンド バディー",
+					"ko-KR": "V26A6: 다이아몬드 총기 장식",
+					"pl-PL": "Przywieszka „V26A6: Diament”",
+					"pt-BR": "Chaveiro Diamante // V26A6",
+					"ru-RU": "Брелок \"V26A6: Алмаз\"",
+					"th-TH": "บัดดี้ V26A6: Diamond",
+					"tr-TR": "V26K6: Elmas Uğuru",
+					"vi-VN": "Phụ Kiện V26P6: Kim Cương",
+					"zh-CN": "V26第六幕：钻石 挂饰",
+					"zh-TW": "V26第六章：鑽石 吊飾"
+				}
+			}
+		},
+		{
+			"levels": [
+				{
+					"id": "10643E5F-4048-35D4-98EE-26A07E3804CB",
+					"label": "10643E5F-4048-35D4-98EE-26A07E3804CB",
+					"name":
+					{
+						"defaultText": "RankV26A6_Gold",
+						"localizedByCulture":
+						{
+							"ar-AE": "RankV26A6_Gold",
+							"de-DE": "RankV26A6_Gold",
+							"en-US": "RankV26A6_Gold",
+							"es-ES": "RankV26A6_Gold",
+							"es-MX": "RankV26A6_Gold",
+							"fr-FR": "RankV26A6_Gold",
+							"id-ID": "RankV26A6_Gold",
+							"it-IT": "RankV26A6_Gold",
+							"ja-JP": "RankV26A6_Gold",
+							"ko-KR": "RankV26A6_Gold",
+							"pl-PL": "RankV26A6_Gold",
+							"pt-BR": "RankV26A6_Gold",
+							"ru-RU": "RankV26A6_Gold",
+							"th-TH": "RankV26A6_Gold",
+							"tr-TR": "RankV26A6_Gold",
+							"vi-VN": "RankV26A6_Gold",
+							"zh-CN": "RankV26A6_Gold",
+							"zh-TW": "RankV26A6_Gold"
+						}
+					}
+				}
+			],
+			"id": "27D5ECA1-4FE4-586E-B3F3-C7B9292ABA64",
+			"label": "27D5ECA1-4FE4-586E-B3F3-C7B9292ABA64",
+			"name":
+			{
+				"defaultText": "V26A6: Gold Buddy",
+				"localizedByCulture":
+				{
+					"ar-AE": "ملحق V26م6: ذهبي",
+					"de-DE": "Talisman „V26A6: Gold“",
+					"en-US": "V26A6: Gold Buddy",
+					"es-ES": "Amuleto Oro V26A6",
+					"es-MX": "Buddy V26A6: Oro",
+					"fr-FR": "Porte-bonheur V26A6 : Or",
+					"id-ID": "Buddy V26A6: Gold",
+					"it-IT": "Accessorio V26A6: Oro",
+					"ja-JP": "V26A6: ゴールド バディー",
+					"ko-KR": "V26A6: 골드 총기 장식",
+					"pl-PL": "Przywieszka „V26A6: Złoto”",
+					"pt-BR": "Chaveiro Ouro // V26A6",
+					"ru-RU": "Брелок \"V26A6: Золото\"",
+					"th-TH": "บัดดี้ V26A6: Gold",
+					"tr-TR": "V26K6: Altın Uğuru",
+					"vi-VN": "Phụ Kiện V26P6: Vàng",
+					"zh-CN": "V26第六幕：黄金 挂饰",
+					"zh-TW": "V26第六章：金牌 吊飾"
+				}
+			}
+		},
+		{
+			"levels": [
+				{
+					"id": "4E51C624-494D-BF88-B0E2-BEB007B68701",
+					"label": "4E51C624-494D-BF88-B0E2-BEB007B68701",
+					"name":
+					{
+						"defaultText": "RankV26A6_Immortal",
+						"localizedByCulture":
+						{
+							"ar-AE": "RankV26A6_Immortal",
+							"de-DE": "RankV26A6_Immortal",
+							"en-US": "RankV26A6_Immortal",
+							"es-ES": "RankV26A6_Immortal",
+							"es-MX": "RankV26A6_Immortal",
+							"fr-FR": "RankV26A6_Immortal",
+							"id-ID": "RankV26A6_Immortal",
+							"it-IT": "RankV26A6_Immortal",
+							"ja-JP": "RankV26A6_Immortal",
+							"ko-KR": "RankV26A6_Immortal",
+							"pl-PL": "RankV26A6_Immortal",
+							"pt-BR": "RankV26A6_Immortal",
+							"ru-RU": "RankV26A6_Immortal",
+							"th-TH": "RankV26A6_Immortal",
+							"tr-TR": "RankV26A6_Immortal",
+							"vi-VN": "RankV26A6_Immortal",
+							"zh-CN": "RankV26A6_Immortal",
+							"zh-TW": "RankV26A6_Immortal"
+						}
+					}
+				}
+			],
+			"id": "4465715F-4E80-9DD5-BFD5-C0B4A68E6E96",
+			"label": "4465715F-4E80-9DD5-BFD5-C0B4A68E6E96",
+			"name":
+			{
+				"defaultText": "V26A6: Immortal Buddy",
+				"localizedByCulture":
+				{
+					"ar-AE": "ملحق V26م6: أبدي",
+					"de-DE": "Talisman „V26A6: Unsterblich“",
+					"en-US": "V26A6: Immortal Buddy",
+					"es-ES": "Amuleto Inmortal V26A6",
+					"es-MX": "Buddy V26A6: Inmortal",
+					"fr-FR": "Porte-bonheur V26A6 : Immortel",
+					"id-ID": "Buddy V26A6: Immortal",
+					"it-IT": "Accessorio V26A6: Immortale",
+					"ja-JP": "V26A6: イモータル バディー",
+					"ko-KR": "V26A6: 불멸 총기 장식",
+					"pl-PL": "Przywieszka „V26A6: Nieśmiertelny”",
+					"pt-BR": "Chaveiro Imortal // V26A6",
+					"ru-RU": "Брелок \"V26A6: Бессмертный\"",
+					"th-TH": "บัดดี้ V26A6: Immortal",
+					"tr-TR": "V26K6: Ölümsüzlük Uğuru",
+					"vi-VN": "Phụ Kiện V26P6: Bất Tử",
+					"zh-CN": "V26第六幕：神话 挂饰",
+					"zh-TW": "V26第六章：神話 吊飾"
+				}
+			}
+		},
+		{
+			"levels": [
+				{
+					"id": "E12C9E33-4177-F3F3-AAF1-D4BE76F4DF77",
+					"label": "E12C9E33-4177-F3F3-AAF1-D4BE76F4DF77",
+					"name":
+					{
+						"defaultText": "RankV26A6_Iron",
+						"localizedByCulture":
+						{
+							"ar-AE": "RankV26A6_Iron",
+							"de-DE": "RankV26A6_Iron",
+							"en-US": "RankV26A6_Iron",
+							"es-ES": "RankV26A6_Iron",
+							"es-MX": "RankV26A6_Iron",
+							"fr-FR": "RankV26A6_Iron",
+							"id-ID": "RankV26A6_Iron",
+							"it-IT": "RankV26A6_Iron",
+							"ja-JP": "RankV26A6_Iron",
+							"ko-KR": "RankV26A6_Iron",
+							"pl-PL": "RankV26A6_Iron",
+							"pt-BR": "RankV26A6_Iron",
+							"ru-RU": "RankV26A6_Iron",
+							"th-TH": "RankV26A6_Iron",
+							"tr-TR": "RankV26A6_Iron",
+							"vi-VN": "RankV26A6_Iron",
+							"zh-CN": "RankV26A6_Iron",
+							"zh-TW": "RankV26A6_Iron"
+						}
+					}
+				}
+			],
+			"id": "F5EDD95C-4D16-0FE0-7698-CFA09851E453",
+			"label": "F5EDD95C-4D16-0FE0-7698-CFA09851E453",
+			"name":
+			{
+				"defaultText": "V26A6: Iron Buddy",
+				"localizedByCulture":
+				{
+					"ar-AE": "ملحق V26م6: حديدي",
+					"de-DE": "Talisman „V26A6: Eisen“",
+					"en-US": "V26A6: Iron Buddy",
+					"es-ES": "Amuleto Hierro V26A6",
+					"es-MX": "Buddy V26A6: Hierro",
+					"fr-FR": "Porte-bonheur V26A6 : Fer",
+					"id-ID": "Buddy V26A6: Iron",
+					"it-IT": "Accessorio V26A6: Ferro",
+					"ja-JP": "V26A6: アイアン バディー",
+					"ko-KR": "V26A6: 아이언 총기 장식",
+					"pl-PL": "Przywieszka „V26A6: Żelazo”",
+					"pt-BR": "Chaveiro Ferro // V26A6",
+					"ru-RU": "Брелок \"V26A6: Железо\"",
+					"th-TH": "บัดดี้ V26A6: Iron",
+					"tr-TR": "V26K6: Demir Uğuru",
+					"vi-VN": "Phụ Kiện V26P6: Sắt",
+					"zh-CN": "V26第六幕：黑铁 挂饰",
+					"zh-TW": "V26第六章：鐵牌 吊飾"
+				}
+			}
+		},
+		{
+			"levels": [
+				{
+					"id": "550F6EC1-4D11-1D82-6D47-F2A569A8A2AE",
+					"label": "550F6EC1-4D11-1D82-6D47-F2A569A8A2AE",
+					"name":
+					{
+						"defaultText": "RankV26A6_Platinum",
+						"localizedByCulture":
+						{
+							"ar-AE": "RankV26A6_Platinum",
+							"de-DE": "RankV26A6_Platinum",
+							"en-US": "RankV26A6_Platinum",
+							"es-ES": "RankV26A6_Platinum",
+							"es-MX": "RankV26A6_Platinum",
+							"fr-FR": "RankV26A6_Platinum",
+							"id-ID": "RankV26A6_Platinum",
+							"it-IT": "RankV26A6_Platinum",
+							"ja-JP": "RankV26A6_Platinum",
+							"ko-KR": "RankV26A6_Platinum",
+							"pl-PL": "RankV26A6_Platinum",
+							"pt-BR": "RankV26A6_Platinum",
+							"ru-RU": "RankV26A6_Platinum",
+							"th-TH": "RankV26A6_Platinum",
+							"tr-TR": "RankV26A6_Platinum",
+							"vi-VN": "RankV26A6_Platinum",
+							"zh-CN": "RankV26A6_Platinum",
+							"zh-TW": "RankV26A6_Platinum"
+						}
+					}
+				}
+			],
+			"id": "8544B5F0-4497-ED25-86E7-25B99E23914C",
+			"label": "8544B5F0-4497-ED25-86E7-25B99E23914C",
+			"name":
+			{
+				"defaultText": "V26A6: Platinum Buddy",
+				"localizedByCulture":
+				{
+					"ar-AE": "ملحق V26م6: بلاتيني",
+					"de-DE": "Talisman „V26A6: Platin“",
+					"en-US": "V26A6: Platinum Buddy",
+					"es-ES": "Amuleto Platino V26A6",
+					"es-MX": "Buddy V26A6: Platino",
+					"fr-FR": "Porte-bonheur V26A6 : Platine",
+					"id-ID": "Buddy V26A6: Platinum",
+					"it-IT": "Accessorio V26A6: Platino",
+					"ja-JP": "V26A6: プラチナ バディー",
+					"ko-KR": "V26A6: 플래티넘 총기 장식",
+					"pl-PL": "Przywieszka „V26A6: Platyna”",
+					"pt-BR": "Chaveiro Platina // V26A6",
+					"ru-RU": "Брелок \"V26A6: Платина\"",
+					"th-TH": "บัดดี้ V26A6: Platinum",
+					"tr-TR": "V26K6: Platin Uğuru",
+					"vi-VN": "Phụ Kiện V26P6: Bạch Kim",
+					"zh-CN": "V26第六幕：铂金 挂饰",
+					"zh-TW": "V26第六章：白金 吊飾"
+				}
+			}
+		},
+		{
+			"levels": [
+				{
+					"id": "BBABCD6F-4BAF-62D2-2BEC-8A88A3857199",
+					"label": "BBABCD6F-4BAF-62D2-2BEC-8A88A3857199",
+					"name":
+					{
+						"defaultText": "RankV26A6_Radiant",
+						"localizedByCulture":
+						{
+							"ar-AE": "RankV26A6_Radiant",
+							"de-DE": "RankV26A6_Radiant",
+							"en-US": "RankV26A6_Radiant",
+							"es-ES": "RankV26A6_Radiant",
+							"es-MX": "RankV26A6_Radiant",
+							"fr-FR": "RankV26A6_Radiant",
+							"id-ID": "RankV26A6_Radiant",
+							"it-IT": "RankV26A6_Radiant",
+							"ja-JP": "RankV26A6_Radiant",
+							"ko-KR": "RankV26A6_Radiant",
+							"pl-PL": "RankV26A6_Radiant",
+							"pt-BR": "RankV26A6_Radiant",
+							"ru-RU": "RankV26A6_Radiant",
+							"th-TH": "RankV26A6_Radiant",
+							"tr-TR": "RankV26A6_Radiant",
+							"vi-VN": "RankV26A6_Radiant",
+							"zh-CN": "RankV26A6_Radiant",
+							"zh-TW": "RankV26A6_Radiant"
+						}
+					}
+				}
+			],
+			"id": "44E1000C-4E82-FF88-8EAD-EABCAFF6333C",
+			"label": "44E1000C-4E82-FF88-8EAD-EABCAFF6333C",
+			"name":
+			{
+				"defaultText": "V26A6: Radiant Buddy",
+				"localizedByCulture":
+				{
+					"ar-AE": "ملحق V26م6: راديانت",
+					"de-DE": "Talisman „V26A6: Radiant“",
+					"en-US": "V26A6: Radiant Buddy",
+					"es-ES": "Amuleto Radiante V26A6",
+					"es-MX": "Buddy V26A6: Radiante",
+					"fr-FR": "Porte-bonheur V26A6 : Radiant",
+					"id-ID": "Buddy V26A6: Radiant",
+					"it-IT": "Accessorio V26A6: Radiante",
+					"ja-JP": "V26A6: レディアント バディー",
+					"ko-KR": "V26A6: 레디언트 총기 장식",
+					"pl-PL": "Przywieszka „V26A6: Promienisty”",
+					"pt-BR": "Chaveiro Radiante // V26A6",
+					"ru-RU": "Брелок \"V26A6: Радиант\"",
+					"th-TH": "บัดดี้ V26A6: Radiant",
+					"tr-TR": "V26K6: Radyant Uğuru",
+					"vi-VN": "Phụ Kiện V26P6: Radiant",
+					"zh-CN": "V26第六幕：源能战魂 挂饰",
+					"zh-TW": "V26第六章：輻能戰魂 吊飾"
+				}
+			}
+		},
+		{
+			"levels": [
+				{
+					"id": "8C77EE05-4913-E0F3-9650-32B972B414E7",
+					"label": "8C77EE05-4913-E0F3-9650-32B972B414E7",
+					"name":
+					{
+						"defaultText": "RankV26A6_Silver",
+						"localizedByCulture":
+						{
+							"ar-AE": "RankV26A6_Silver",
+							"de-DE": "RankV26A6_Silver",
+							"en-US": "RankV26A6_Silver",
+							"es-ES": "RankV26A6_Silver",
+							"es-MX": "RankV26A6_Silver",
+							"fr-FR": "RankV26A6_Silver",
+							"id-ID": "RankV26A6_Silver",
+							"it-IT": "RankV26A6_Silver",
+							"ja-JP": "RankV26A6_Silver",
+							"ko-KR": "RankV26A6_Silver",
+							"pl-PL": "RankV26A6_Silver",
+							"pt-BR": "RankV26A6_Silver",
+							"ru-RU": "RankV26A6_Silver",
+							"th-TH": "RankV26A6_Silver",
+							"tr-TR": "RankV26A6_Silver",
+							"vi-VN": "RankV26A6_Silver",
+							"zh-CN": "RankV26A6_Silver",
+							"zh-TW": "RankV26A6_Silver"
+						}
+					}
+				}
+			],
+			"id": "539B486D-4C89-9BB5-FE40-9A9849835483",
+			"label": "539B486D-4C89-9BB5-FE40-9A9849835483",
+			"name":
+			{
+				"defaultText": "V26A6: Silver Buddy",
+				"localizedByCulture":
+				{
+					"ar-AE": "ملحق V26م6: فضي",
+					"de-DE": "Talisman „V26A6: Silber“",
+					"en-US": "V26A6: Silver Buddy",
+					"es-ES": "Amuleto Plata V26A6",
+					"es-MX": "Buddy V26A6: Plata",
+					"fr-FR": "Porte-bonheur V26A6 : Argent",
+					"id-ID": "Buddy V26A6: Silver",
+					"it-IT": "Accessorio V26A6: Argento",
+					"ja-JP": "V26A6: シルバー バディー",
+					"ko-KR": "V26A6: 실버 총기 장식",
+					"pl-PL": "Przywieszka „V26A6: Srebro”",
+					"pt-BR": "Chaveiro Prata // V26A6",
+					"ru-RU": "Брелок \"V26A6: Серебро\"",
+					"th-TH": "บัดดี้ V26A6: Silver",
+					"tr-TR": "V26K6: Gümüş Uğuru",
+					"vi-VN": "Phụ Kiện V26P6: Bạc",
+					"zh-CN": "V26第六幕：白银 挂饰",
+					"zh-TW": "V26第六章：銀牌 吊飾"
 				}
 			}
 		},
@@ -368324,7 +370972,7 @@
 							"ru-RU": "Граффити \"Мощный кирпич\"",
 							"th-TH": "สเปรย์ Prime Brick",
 							"tr-TR": "Asil Tuğla Spreyi",
-							"vi-VN": "Hình Phun Sơn Gạch Hoàng Gia",
+							"vi-VN": "Hình Phun Sơn Gạch Prime",
 							"zh-CN": "紫阙金琅 板砖 喷漆",
 							"zh-TW": "紫金狂潮 磚塊 塗鴉"
 						}
@@ -368353,9 +371001,69 @@
 					"ru-RU": "Граффити \"Мощный кирпич\"",
 					"th-TH": "สเปรย์ Prime Brick",
 					"tr-TR": "Asil Tuğla Spreyi",
-					"vi-VN": "Hình Phun Sơn Gạch Hoàng Gia",
+					"vi-VN": "Hình Phun Sơn Gạch Prime",
 					"zh-CN": "紫阙金琅 板砖 喷漆",
 					"zh-TW": "紫金狂潮 磚塊 塗鴉"
+				}
+			}
+		},
+		{
+			"levels": [
+				{
+					"id": "206DEBF3-4300-CD64-D73A-B4A1F6567F1C",
+					"label": "206DEBF3-4300-CD64-D73A-B4A1F6567F1C",
+					"name":
+					{
+						"defaultText": "HypeBeast3",
+						"localizedByCulture":
+						{
+							"ar-AE": "HypeBeast3",
+							"de-DE": "HypeBeast3",
+							"en-US": "HypeBeast3",
+							"es-ES": "HypeBeast3",
+							"es-MX": "HypeBeast3",
+							"fr-FR": "HypeBeast3",
+							"id-ID": "HypeBeast3",
+							"it-IT": "HypeBeast3",
+							"ja-JP": "HypeBeast3",
+							"ko-KR": "HypeBeast3",
+							"pl-PL": "HypeBeast3",
+							"pt-BR": "HypeBeast3",
+							"ru-RU": "HypeBeast3",
+							"th-TH": "HypeBeast3",
+							"tr-TR": "HypeBeast3",
+							"vi-VN": "HypeBeast3",
+							"zh-CN": "HypeBeast3",
+							"zh-TW": "HypeBeast3"
+						}
+					}
+				}
+			],
+			"id": "AC866571-4BB8-B627-A36A-92AF8278644C",
+			"label": "AC866571-4BB8-B627-A36A-92AF8278644C",
+			"name":
+			{
+				"defaultText": "Prime, V26 Spray",
+				"localizedByCulture":
+				{
+					"ar-AE": "رسمة برايم، V26",
+					"de-DE": "Graffiti „Prime, V26“",
+					"en-US": "Prime, V26 Spray",
+					"es-ES": "Grafiti Prime V26",
+					"es-MX": "Spray V26: Supremo",
+					"fr-FR": "Graffiti Primordial, V26",
+					"id-ID": "Spray Prime, V26",
+					"it-IT": "Spray Prime V26",
+					"ja-JP": "プライム V26 スプレー",
+					"ko-KR": "프라임, V26 스프레이",
+					"pl-PL": "Graffiti „Prime, V26”",
+					"pt-BR": "Spray Sublime V26",
+					"ru-RU": "Граффити \"Прайм, V26\"",
+					"th-TH": "สเปรย์ Prime, V26",
+					"tr-TR": "Asil, V26 Spreyi",
+					"vi-VN": "Prime, Hình Phun Sơn V26",
+					"zh-CN": "紫阙金琅//3.0 喷漆",
+					"zh-TW": "紫金狂潮 V26 塗鴉"
 				}
 			}
 		},
@@ -376812,7 +379520,7 @@
 					"pt-BR": "Spray Preciso Recarregar",
 					"ru-RU": "Граффити \"Нужно перезарядить\"",
 					"th-TH": "สเปรย์ Need To Reload",
-					"tr-TR": "Mermi Değiştiriyorum Spreyi",
+					"tr-TR": "Mermi Dolduruyorum Spreyi",
 					"vi-VN": "Hình Phun Sơn Cần Thay Đạn",
 					"zh-CN": "子弹告急 喷漆",
 					"zh-TW": "需要填彈 塗鴉"
@@ -382064,7 +384772,7 @@
 							"ru-RU": "Граффити \"Прайм//2.0\"",
 							"th-TH": "สเปรย์ Prime//2.0",
 							"tr-TR": "Asil//2.0 Spreyi",
-							"vi-VN": "Hình Phun Sơn Hoàng Gia//2.0",
+							"vi-VN": "Hình Phun Sơn Prime//2.0",
 							"zh-CN": "紫阙金琅//2.0 喷漆",
 							"zh-TW": "紫金狂潮//2.0 塗鴉"
 						}
@@ -382093,7 +384801,7 @@
 					"ru-RU": "Граффити \"Прайм//2.0\"",
 					"th-TH": "สเปรย์ Prime//2.0",
 					"tr-TR": "Asil//2.0 Spreyi",
-					"vi-VN": "Hình Phun Sơn Hoàng Gia//2.0",
+					"vi-VN": "Hình Phun Sơn Prime//2.0",
 					"zh-CN": "紫阙金琅//2.0 喷漆",
 					"zh-TW": "紫金狂潮//2.0 塗鴉"
 				}
@@ -395630,6 +398338,60 @@
 		{
 			"duration":
 			{
+				"defaultText": "10-15 MINS",
+				"localizedByCulture":
+				{
+					"ar-AE": "10 - 15 دقيقة",
+					"de-DE": "10 BIS 15 MIN.",
+					"en-US": "10-15 MINS",
+					"es-ES": "10-15 MIN.",
+					"es-MX": "10-15 MIN",
+					"fr-FR": "10-15 MIN",
+					"id-ID": "10–15 MNT",
+					"it-IT": "10-15 MIN",
+					"ja-JP": "10-15 分",
+					"ko-KR": "10~15분",
+					"pl-PL": "10-15 MIN",
+					"pt-BR": "10 A 15 MIN",
+					"ru-RU": "10–15 МИН.",
+					"th-TH": "10-15 นาที",
+					"tr-TR": "10-15 DK.",
+					"vi-VN": "10 - 15 PHÚT",
+					"zh-CN": "10-15分钟",
+					"zh-TW": "10-15分鐘"
+				}
+			},
+			"id": "D7A1DBCA-4C9D-A55F-633D-7AACCEC323FF",
+			"label": "D7A1DBCA-4C9D-A55F-633D-7AACCEC323FF",
+			"name":
+			{
+				"defaultText": "All Random One Site: Replication",
+				"localizedByCulture":
+				{
+					"ar-AE": "الكل عشوائي في موقع واحد: الاستنساخ",
+					"de-DE": "Alle zufällig, ein Areal: Klonprogramm",
+					"en-US": "All Random One Site: Replication",
+					"es-ES": "All Random One Site: Copia",
+					"es-MX": "All Random One Site: Replication",
+					"fr-FR": "All Random One Site : Réplication",
+					"id-ID": "All Random One Site: Replication",
+					"it-IT": "All Random One Site: Replicazione",
+					"ja-JP": "オールランダム ワンサイト: レプリケーション",
+					"ko-KR": "무작위 총격전: 복제",
+					"pl-PL": "Wszyscy losowo, jeden punkt: Replikacja",
+					"pt-BR": "Tudo Aleatório Um Ponto: Replicação",
+					"ru-RU": "Случайные агенты, одна точка: репликация",
+					"th-TH": "All Random One Site: Replication",
+					"tr-TR": "Tek Bölgede Hepsi Rasgele: Kopya Modu",
+					"vi-VN": "Tất Cả Ngẫu Nhiên Một Khu Đặt Spike: Nhân Bản",
+					"zh-CN": "爆能大乱斗：克隆模式",
+					"zh-TW": "隨機單點：複製亂戰"
+				}
+			}
+		},
+		{
+			"duration":
+			{
 				"defaultText": "30-40 MINS",
 				"localizedByCulture":
 				{
@@ -396493,6 +399255,254 @@
 		}
 	],
 	"acts": [
+		{
+			"type": "episode",
+			"competitiveTierTableId": "3440D3AC-1038-3894-FF78-A1DFCD94C0CB",
+			"id": "2B5128CC-41AB-7ED5-DC93-D6A0B0E38EBC",
+			"label": "2B5128CC-41AB-7ED5-DC93-D6A0B0E38EBC",
+			"name":
+			{
+				"defaultText": "V27",
+				"localizedByCulture":
+				{
+					"ar-AE": "V27",
+					"de-DE": "V27",
+					"en-US": "V27",
+					"es-ES": "V27",
+					"es-MX": "V27",
+					"fr-FR": "V27",
+					"id-ID": "V27",
+					"it-IT": "V27",
+					"ja-JP": "V27",
+					"ko-KR": "V27",
+					"pl-PL": "V27",
+					"pt-BR": "V27",
+					"ru-RU": "V27",
+					"th-TH": "V27",
+					"tr-TR": "V27",
+					"vi-VN": "V27",
+					"zh-CN": "V27",
+					"zh-TW": "V27"
+				}
+			}
+		},
+		{
+			"type": "act",
+			"competitiveTierTableId": "3440D3AC-1038-3894-FF78-A1DFCD94C0CB",
+			"id": "2D099191-4E48-453E-EC6A-0B809A8DDC70",
+			"label": "2D099191-4E48-453E-EC6A-0B809A8DDC70",
+			"name":
+			{
+				"defaultText": "ACT VI",
+				"localizedByCulture":
+				{
+					"ar-AE": "المشهد VI",
+					"de-DE": "AKT VI",
+					"en-US": "ACT VI",
+					"es-ES": "ACTO VI",
+					"es-MX": "ACTO VI",
+					"fr-FR": "ACTE VI",
+					"id-ID": "ACT VI",
+					"it-IT": "ATTO VI",
+					"ja-JP": "ACT VI",
+					"ko-KR": "액트 VI",
+					"pl-PL": "AKT VI",
+					"pt-BR": "ATO VI",
+					"ru-RU": "АКТ 6",
+					"th-TH": "ACT VI",
+					"tr-TR": "KISIM 06",
+					"vi-VN": "PHẦN VI",
+					"zh-CN": "第六幕",
+					"zh-TW": "第六章"
+				}
+			}
+		},
+		{
+			"type": "act",
+			"competitiveTierTableId": "3440D3AC-1038-3894-FF78-A1DFCD94C0CB",
+			"id": "21716848-4D71-7C2A-048E-7BB1A0C65B42",
+			"label": "21716848-4D71-7C2A-048E-7BB1A0C65B42",
+			"name":
+			{
+				"defaultText": "ACT V",
+				"localizedByCulture":
+				{
+					"ar-AE": "المشهد V",
+					"de-DE": "AKT V",
+					"en-US": "ACT V",
+					"es-ES": "ACTO V",
+					"es-MX": "ACTO V",
+					"fr-FR": "ACTE V",
+					"id-ID": "ACT V",
+					"it-IT": "ATTO V",
+					"ja-JP": "ACT V",
+					"ko-KR": "액트 V",
+					"pl-PL": "AKT V",
+					"pt-BR": "ATO V",
+					"ru-RU": "АКТ 5",
+					"th-TH": "ACT V",
+					"tr-TR": "KISIM 05",
+					"vi-VN": "PHẦN V",
+					"zh-CN": "第五幕",
+					"zh-TW": "第五章"
+				}
+			}
+		},
+		{
+			"type": "act",
+			"competitiveTierTableId": "3440D3AC-1038-3894-FF78-A1DFCD94C0CB",
+			"id": "F4C74863-4A2C-3AF2-8032-07A2043280C7",
+			"label": "F4C74863-4A2C-3AF2-8032-07A2043280C7",
+			"name":
+			{
+				"defaultText": "ACT IV",
+				"localizedByCulture":
+				{
+					"ar-AE": "المشهد IV",
+					"de-DE": "AKT IV",
+					"en-US": "ACT IV",
+					"es-ES": "ACTO IV",
+					"es-MX": "ACTO IV",
+					"fr-FR": "ACTE IV",
+					"id-ID": "ACT IV",
+					"it-IT": "ATTO IV",
+					"ja-JP": "ACT IV",
+					"ko-KR": "액트 IV",
+					"pl-PL": "AKT IV",
+					"pt-BR": "ATO IV",
+					"ru-RU": "АКТ 4",
+					"th-TH": "ACT IV",
+					"tr-TR": "KISIM 04",
+					"vi-VN": "PHẦN IV",
+					"zh-CN": "第四幕",
+					"zh-TW": "第四章"
+				}
+			}
+		},
+		{
+			"type": "episode",
+			"competitiveTierTableId": "3440D3AC-1038-3894-FF78-A1DFCD94C0CB",
+			"id": "7AC29E8F-4AB6-18CE-4D69-6B8C59FC3E2B",
+			"label": "7AC29E8F-4AB6-18CE-4D69-6B8C59FC3E2B",
+			"name":
+			{
+				"defaultText": "V27",
+				"localizedByCulture":
+				{
+					"ar-AE": "V27",
+					"de-DE": "V27",
+					"en-US": "V27",
+					"es-ES": "V27",
+					"es-MX": "V27",
+					"fr-FR": "V27",
+					"id-ID": "V27",
+					"it-IT": "V27",
+					"ja-JP": "V27",
+					"ko-KR": "V27",
+					"pl-PL": "V27",
+					"pt-BR": "V27",
+					"ru-RU": "V27",
+					"th-TH": "V27",
+					"tr-TR": "V27",
+					"vi-VN": "V27",
+					"zh-CN": "V27",
+					"zh-TW": "V27"
+				}
+			}
+		},
+		{
+			"type": "act",
+			"competitiveTierTableId": "3440D3AC-1038-3894-FF78-A1DFCD94C0CB",
+			"id": "CD767359-4DA0-4904-837B-01A7F45E9FAF",
+			"label": "CD767359-4DA0-4904-837B-01A7F45E9FAF",
+			"name":
+			{
+				"defaultText": "ACT III",
+				"localizedByCulture":
+				{
+					"ar-AE": "المشهد III",
+					"de-DE": "AKT III",
+					"en-US": "ACT III",
+					"es-ES": "ACTO III",
+					"es-MX": "ACTO III",
+					"fr-FR": "ACTE III",
+					"id-ID": "ACT III",
+					"it-IT": "ATTO III",
+					"ja-JP": "ACT III",
+					"ko-KR": "액트 III",
+					"pl-PL": "AKT III",
+					"pt-BR": "ATO III",
+					"ru-RU": "АКТ 3",
+					"th-TH": "ACT III",
+					"tr-TR": "KISIM 03",
+					"vi-VN": "PHẦN III",
+					"zh-CN": "第三幕",
+					"zh-TW": "第三章"
+				}
+			}
+		},
+		{
+			"type": "act",
+			"competitiveTierTableId": "3440D3AC-1038-3894-FF78-A1DFCD94C0CB",
+			"id": "3E2A2204-42B3-88AA-239A-D8ABF3BF895B",
+			"label": "3E2A2204-42B3-88AA-239A-D8ABF3BF895B",
+			"name":
+			{
+				"defaultText": "ACT II",
+				"localizedByCulture":
+				{
+					"ar-AE": "المشهد II",
+					"de-DE": "AKT II",
+					"en-US": "ACT II",
+					"es-ES": "ACTO II",
+					"es-MX": "ACTO II",
+					"fr-FR": "ACTE II",
+					"id-ID": "ACT II",
+					"it-IT": "ATTO II",
+					"ja-JP": "ACT II",
+					"ko-KR": "액트 II",
+					"pl-PL": "AKT II",
+					"pt-BR": "ATO II",
+					"ru-RU": "АКТ 2",
+					"th-TH": "ACT II",
+					"tr-TR": "KISIM 02",
+					"vi-VN": "PHẦN II",
+					"zh-CN": "第二幕",
+					"zh-TW": "第二章"
+				}
+			}
+		},
+		{
+			"type": "act",
+			"competitiveTierTableId": "3440D3AC-1038-3894-FF78-A1DFCD94C0CB",
+			"id": "94BA7507-4DC9-ECD0-C20F-4584271B6B00",
+			"label": "94BA7507-4DC9-ECD0-C20F-4584271B6B00",
+			"name":
+			{
+				"defaultText": "ACT I",
+				"localizedByCulture":
+				{
+					"ar-AE": "المشهد I",
+					"de-DE": "AKT I",
+					"en-US": "ACT I",
+					"es-ES": "ACTO I",
+					"es-MX": "ACTO I",
+					"fr-FR": "ACTE I",
+					"id-ID": "ACT I",
+					"it-IT": "ATTO I",
+					"ja-JP": "ACT I",
+					"ko-KR": "액트 I",
+					"pl-PL": "AKT I",
+					"pt-BR": "ATO I",
+					"ru-RU": "АКТ 1",
+					"th-TH": "ACT I",
+					"tr-TR": "KISIM 01",
+					"vi-VN": "PHẦN I",
+					"zh-CN": "第一幕",
+					"zh-TW": "第一章"
+				}
+			}
+		},
 		{
 			"type": "episode",
 			"competitiveTierTableId": "3440D3AC-1038-3894-FF78-A1DFCD94C0CB",
@@ -403177,6 +406187,60 @@
 					"zh-TW": "限時：安裝/拆除模式。單一據點、隨機特務、免費裝備，以及超多大絕。率先贏得5回合的一方獲勝。"
 				}
 			},
+			"id": "8C7A714E-4637-E91D-44F3-DC8317456265",
+			"label": "8C7A714E-4637-E91D-44F3-DC8317456265",
+			"name":
+			{
+				"defaultText": "All Random One Site: Replication",
+				"localizedByCulture":
+				{
+					"ar-AE": "الكل عشوائي في موقع واحد: الاستنساخ",
+					"de-DE": "Alle zufällig, ein Areal: Klonprogramm",
+					"en-US": "All Random One Site: Replication",
+					"es-ES": "All Random One Site: Copia",
+					"es-MX": "All Random One Site: Replication",
+					"fr-FR": "All Random One Site : Réplication",
+					"id-ID": "All Random One Site: Replication",
+					"it-IT": "All Random One Site: Replicazione",
+					"ja-JP": "オールランダム ワンサイト: レプリケーション",
+					"ko-KR": "무작위 총격전: 복제",
+					"pl-PL": "Wszyscy losowo, jeden punkt: Replikacja",
+					"pt-BR": "Tudo Aleatório Um Ponto: Replicação",
+					"ru-RU": "Случайные агенты, одна точка: репликация",
+					"th-TH": "All Random One Site: Replication",
+					"tr-TR": "Tek Bölgede Hepsi Rasgele: Kopya Modu",
+					"vi-VN": "Tất Cả Ngẫu Nhiên Một Khu Đặt Spike: Nhân Bản",
+					"zh-CN": "爆能大乱斗：克隆模式",
+					"zh-TW": "隨機單點：複製亂戰"
+				}
+			}
+		},
+		{
+			"description":
+			{
+				"defaultText": "LIMITED TIME: Plant/defuse mode. One site, random agents, free loadouts, way more ultimates. First to 5 wins.",
+				"localizedByCulture":
+				{
+					"ar-AE": "نمط محدود المدة: الزرع/التعطيل. موقع واحد وعملاء عشوائيون وعتاد مجاني وقدرات خارقة أكثر من أي وقت مضى. الفوز لأول من يربح 5 جولات.",
+					"de-DE": "ZEITLICH BEGRENZT: „Platzieren/Entschärfen“-Modus. Ein Areal, zufällige Agenten, kostenlose Ausrüstung, viel mehr Ults. Wer zuerst 5 gewonnene Runden verbuchen kann, gewinnt.",
+					"en-US": "LIMITED TIME: Plant/defuse mode. One site, random agents, free loadouts, way more ultimates. First to 5 wins.",
+					"es-ES": "TIEMPO LIMITADO: Modo colocar/desactivar. Un único site, agentes aleatorios, equipamiento sin restricciones y una barbaridad de definitivas. Quien gane 5 rondas se hace con la victoria.",
+					"es-MX": "POR TIEMPO LIMITADO: Modo plantar/desactivar. Un sitio, agentes aleatorios, equipamientos gratis y muchas más definitivas. El primer equipo en ganar cinco rondas obtiene la victoria.",
+					"fr-FR": "DURÉE LIMITÉE : mode Désamorçage/Activation. Un seul site, des agents aléatoires, un équipement libre, des ultimes à gogo. La première équipe qui remporte 5 manches gagne.",
+					"id-ID": "PERIODE TERBATAS: Mode plant/defuse. Satu site, agen random, loadout gratis, dan banyak ultima. Yang pertama menang 5 ronde jadi pemenang.",
+					"it-IT": "Modalità piazza/disinnesca a TEMPO LIMITATO. Un solo Punto, agenti casuali, dotazioni gratuite, molte più abilità Ultima. Vince chi arriva prima a 5 round.",
+					"ja-JP": "期間限定: 設置/解除モード。ワンサイト、ランダムなエージェント、無料のロードアウト、大量のアルティメット。5ラウンド先取で勝利。",
+					"ko-KR": "기간 한정 설치/해체 모드입니다. 한 개의 지점, 무작위 요원, 무료 장비, 훨씬 더 많은 궁극기가 있습니다. 5라운드를 먼저 이기면 승리합니다.",
+					"pl-PL": "TYMCZASOWO DOSTĘPNE: Tryb podłóż/rozbrój. Jeden punkt, losowi agenci, darmowe zestawy wyposażenia, dużo więcej ultów. Zwycięża drużyna, która pierwsza wygra 5 rund.",
+					"pt-BR": "TEMPO LIMITADO: modo plantar/desarmar. Um ponto, Agentes aleatórios, equipamentos grátis, muito mais Ultimates. Vence quem ganhar 5 rodadas primeiro.",
+					"ru-RU": "ВРЕМЕННЫЙ РЕЖИМ: установка/обезвреживание. Одна точка, случайные агенты, бесплатное снаряжение, возможность чаще применять ультимейты. До 5 побед.",
+					"th-TH": "จำกัดเวลา: โหมดติดตั้ง/ปลดชนวน หนึ่งไซต์ พร้อมเอเจนท์แบบสุ่ม ชุดอุปกรณ์ฟรี และใช้อัลติเมทได้อย่างจุใจ ทีมแรกที่ชนะครบ 5 รอบจะเป็นผู้ชนะ",
+					"tr-TR": "SINIRLI SÜRELİ: Yerleştir/İmha Et modu. Tek bir bölge, rasgele ajanlar, ücretsiz mühimmatlar, çok daha fazla ulti. 5 tur kazanan takım galibiyeti alır.",
+					"vi-VN": "GIỚI HẠN THỜI GIAN: Chế độ đặt/gỡ spike. Một khu đặt Spike, đặc vụ ngẫu nhiên, trang bị miễn phí và nhiều chiêu cuối hơn. Đội thắng 5 vòng trước sẽ chiến thắng.",
+					"zh-CN": "限时：部署/拆除模式。一个部署区，全随机英雄，免费装备，更多终极技能。率先赢得5回合即可获胜。",
+					"zh-TW": "限時：安裝/拆除模式。單一據點、隨機特務、免費裝備，以及超多大絕。率先贏得5回合的一方獲勝。"
+				}
+			},
 			"id": "441FEC0A-445C-07DB-9237-389F050C73CF",
 			"label": "441FEC0A-445C-07DB-9237-389F050C73CF",
 			"name":
@@ -403310,6 +406374,60 @@
 					"vi-VN": "Thi đấu xếp hạng",
 					"zh-CN": "竞技模式",
 					"zh-TW": "競技模式"
+				}
+			}
+		},
+		{
+			"description":
+			{
+				"defaultText": "LIMITED TIME: Plant/defuse mode. One site, random agents, free loadouts, way more ultimates. First to 5 wins.",
+				"localizedByCulture":
+				{
+					"ar-AE": "نمط محدود المدة: الزرع/التعطيل. موقع واحد وعملاء عشوائيون وعتاد مجاني وقدرات خارقة أكثر من أي وقت مضى. الفوز لأول من يربح 5 جولات.",
+					"de-DE": "ZEITLICH BEGRENZT: „Platzieren/Entschärfen“-Modus. Ein Areal, zufällige Agenten, kostenlose Ausrüstung, viel mehr Ults. Wer zuerst 5 gewonnene Runden verbuchen kann, gewinnt.",
+					"en-US": "LIMITED TIME: Plant/defuse mode. One site, random agents, free loadouts, way more ultimates. First to 5 wins.",
+					"es-ES": "TIEMPO LIMITADO: Modo colocar/desactivar. Un único site, agentes aleatorios, equipamiento sin restricciones y una barbaridad de definitivas. Quien gane 5 rondas se hace con la victoria.",
+					"es-MX": "POR TIEMPO LIMITADO: Modo plantar/desactivar. Un sitio, agentes aleatorios, equipamientos gratis y muchas más definitivas. El primer equipo en ganar cinco rondas obtiene la victoria.",
+					"fr-FR": "DURÉE LIMITÉE : mode Désamorçage/Activation. Un seul site, des agents aléatoires, un équipement libre, des ultimes à gogo. La première équipe qui remporte 5 manches gagne.",
+					"id-ID": "PERIODE TERBATAS: Mode plant/defuse. Satu site, agen random, loadout gratis, dan banyak ultima. Yang pertama menang 5 ronde jadi pemenang.",
+					"it-IT": "Modalità piazza/disinnesca a TEMPO LIMITATO. Un solo Punto, agenti casuali, dotazioni gratuite, molte più abilità Ultima. Vince chi arriva prima a 5 round.",
+					"ja-JP": "期間限定: 設置/解除モード。ワンサイト、ランダムなエージェント、無料のロードアウト、大量のアルティメット。5ラウンド先取で勝利。",
+					"ko-KR": "기간 한정 설치/해체 모드입니다. 한 개의 지점, 무작위 요원, 무료 장비, 훨씬 더 많은 궁극기가 있습니다. 5라운드를 먼저 이기면 승리합니다.",
+					"pl-PL": "TYMCZASOWO DOSTĘPNE: Tryb podłóż/rozbrój. Jeden punkt, losowi agenci, darmowe zestawy wyposażenia, dużo więcej ultów. Zwycięża drużyna, która pierwsza wygra 5 rund.",
+					"pt-BR": "TEMPO LIMITADO: modo plantar/desarmar. Um ponto, Agentes aleatórios, equipamentos grátis, muito mais Ultimates. Vence quem ganhar 5 rodadas primeiro.",
+					"ru-RU": "ВРЕМЕННЫЙ РЕЖИМ: установка/обезвреживание. Одна точка, случайные агенты, бесплатное снаряжение, возможность чаще применять ультимейты. До 5 побед.",
+					"th-TH": "จำกัดเวลา: โหมดติดตั้ง/ปลดชนวน หนึ่งไซต์ พร้อมเอเจนท์แบบสุ่ม ชุดอุปกรณ์ฟรี และใช้อัลติเมทได้อย่างจุใจ ทีมแรกที่ชนะครบ 5 รอบจะเป็นผู้ชนะ",
+					"tr-TR": "SINIRLI SÜRELİ: Yerleştir/İmha Et modu. Tek bir bölge, rasgele ajanlar, ücretsiz mühimmatlar, çok daha fazla ulti. 5 tur kazanan takım galibiyeti alır.",
+					"vi-VN": "GIỚI HẠN THỜI GIAN: Chế độ đặt/gỡ spike. Một khu đặt Spike, đặc vụ ngẫu nhiên, trang bị miễn phí và nhiều chiêu cuối hơn. Đội thắng 5 vòng trước sẽ chiến thắng.",
+					"zh-CN": "限时：部署/拆除模式。一个部署区，全随机英雄，免费装备，更多终极技能。率先赢得5回合即可获胜。",
+					"zh-TW": "限時：安裝/拆除模式。單一據點、隨機特務、免費裝備，以及超多大絕。率先贏得5回合的一方獲勝。"
+				}
+			},
+			"id": "44160281-43B3-F85B-4A6F-1BBEDE596FC9",
+			"label": "44160281-43B3-F85B-4A6F-1BBEDE596FC9",
+			"name":
+			{
+				"defaultText": "All Random One Site: Replication",
+				"localizedByCulture":
+				{
+					"ar-AE": "الكل عشوائي في موقع واحد: الاستنساخ",
+					"de-DE": "Alle zufällig, ein Areal: Klonprogramm",
+					"en-US": "All Random One Site: Replication",
+					"es-ES": "All Random One Site: Copia",
+					"es-MX": "All Random One Site: Replication",
+					"fr-FR": "All Random One Site : Réplication",
+					"id-ID": "All Random One Site: Replication",
+					"it-IT": "All Random One Site: Replicazione",
+					"ja-JP": "オールランダム ワンサイト: レプリケーション",
+					"ko-KR": "무작위 총격전: 복제",
+					"pl-PL": "Wszyscy losowo, jeden punkt: Replikacja",
+					"pt-BR": "Tudo Aleatório Um Ponto: Replicação",
+					"ru-RU": "Случайные агенты, одна точка: репликация",
+					"th-TH": "All Random One Site: Replication",
+					"tr-TR": "Tek Bölgede Hepsi Rasgele: Kopya Modu",
+					"vi-VN": "Tất Cả Ngẫu Nhiên Một Khu Đặt Spike: Nhân Bản",
+					"zh-CN": "爆能大乱斗：克隆模式",
+					"zh-TW": "隨機單點：複製亂戰"
 				}
 			}
 		},
@@ -404932,6 +408050,35 @@
 			}
 		},
 		{
+			"id": "A14E4F06-4E80-2D87-48B5-3A81B5679B5C",
+			"label": "A14E4F06-4E80-2D87-48B5-3A81B5679B5C",
+			"name":
+			{
+				"defaultText": "Run It Back // Year End",
+				"localizedByCulture":
+				{
+					"ar-AE": "استحضار الماضي // نهاية العام",
+					"de-DE": "Auf ein Neues // Jahresende",
+					"en-US": "Run It Back // Year End",
+					"es-ES": "Cenizas // Fin de año",
+					"es-MX": "Va de Fuego // Fin de Año",
+					"fr-FR": "Revanche // Fin d'année",
+					"id-ID": "Run It Back // Year End",
+					"it-IT": "Ceneri della Fenice // Fine anno",
+					"ja-JP": "ラン・イット・バック // イヤーエンド",
+					"ko-KR": "역습 // 연말",
+					"pl-PL": "Drugie Podejście // Koniec Roku",
+					"pt-BR": "Renascimento // Fim de Ano",
+					"ru-RU": "Воспоминания // Итоги года",
+					"th-TH": "Run It Back // Year End",
+					"tr-TR": "Hatıralar Geçidi // Yıl Sonu",
+					"vi-VN": "Ngược Thời Gian // Tổng Kết Năm",
+					"zh-CN": "回火礼包//新年馈礼",
+					"zh-TW": "再來一局 // 年終回顧"
+				}
+			}
+		},
+		{
 			"id": "E2C2F38C-49C5-55C1-E0D1-1FBB3AABDE3F",
 			"label": "E2C2F38C-49C5-55C1-E0D1-1FBB3AABDE3F",
 			"name":
@@ -406288,8 +409435,37 @@
 					"ru-RU": "Прайм",
 					"th-TH": "Prime",
 					"tr-TR": "Asil",
-					"vi-VN": "Hoàng Gia",
+					"vi-VN": "Prime",
 					"zh-CN": "紫阙金琅",
+					"zh-TW": "紫金狂潮"
+				}
+			}
+		},
+		{
+			"id": "CE704BAE-498D-61D1-76A7-66AC82BB2B88",
+			"label": "CE704BAE-498D-61D1-76A7-66AC82BB2B88",
+			"name":
+			{
+				"defaultText": "Prime",
+				"localizedByCulture":
+				{
+					"ar-AE": "برايم",
+					"de-DE": "Prime",
+					"en-US": "Prime",
+					"es-ES": "Prime",
+					"es-MX": "Supremo",
+					"fr-FR": "Primordial",
+					"id-ID": "Prime",
+					"it-IT": "Prime",
+					"ja-JP": "プライム",
+					"ko-KR": "프라임",
+					"pl-PL": "Prime",
+					"pt-BR": "Sublime",
+					"ru-RU": "Прайм",
+					"th-TH": "Prime",
+					"tr-TR": "Asil",
+					"vi-VN": "Prime",
+					"zh-CN": "紫阙金琅//3.0",
 					"zh-TW": "紫金狂潮"
 				}
 			}
@@ -406317,7 +409493,7 @@
 					"ru-RU": "Прайм//2.0",
 					"th-TH": "Prime//2.0",
 					"tr-TR": "ASİL//2.0",
-					"vi-VN": "Hoàng Gia//2.0",
+					"vi-VN": "Prime//2.0",
 					"zh-CN": "紫阙金琅//2.0",
 					"zh-TW": "紫金狂潮//2.0"
 				}
